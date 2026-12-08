@@ -1,0 +1,248 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import TourCard from '../../components/TourCard.astro';
+import { FLAGSHIP_TOURS } from '../../data/tours';
+import { SITE, buildWhatsAppUrl } from '../../data/site';
+
+export function getStaticPaths() {
+  return FLAGSHIP_TOURS.map((tour) => ({
+    params: { slug: tour.slug },
+    props: { tour },
+  }));
+}
+
+const { tour } = Astro.props;
+const relatedTours = FLAGSHIP_TOURS.filter((t) => t.slug !== tour.slug).slice(0, 3);
+const cardUrl = tour.cardPaymentUrl || SITE.integrations.defaultCardPaymentUrl;
+const waUrl = buildWhatsAppUrl(
+  `Hi Wilton! I'm interested in booking "${tour.name}" (starting at $${tour.startingPriceUsd}/pp). Can you confirm availability and send a direct card payment link?`
+);
+
+const tripSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'TouristTrip',
+  name: tour.name,
+  description: tour.metaDescription,
+  touristType: ['Adventure Travelers', 'Families', 'Couples', 'Private Groups'],
+  image: `${SITE.domain}${tour.heroImage}`,
+  provider: {
+    '@type': 'TravelAgency',
+    name: `${SITE.name} (${SITE.shortName})`,
+    url: SITE.domain,
+  },
+  offers: {
+    '@type': 'Offer',
+    priceCurrency: 'USD',
+    price: String(tour.startingPriceUsd),
+    availability: 'https://schema.org/InStock',
+    url: `${SITE.domain}/tours/${tour.slug}/`,
+  },
+};
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: tour.faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.question,
+    acceptedAnswer: { '@type': 'Answer', text: f.answer },
+  })),
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: SITE.domain },
+    { '@type': 'ListItem', position: 2, name: 'Tours', item: `${SITE.domain}/tours/` },
+    { '@type': 'ListItem', position: 3, name: tour.shortTitle, item: `${SITE.domain}/tours/${tour.slug}/` },
+  ],
+};
+---
+
+<BaseLayout
+  title={tour.metaTitle}
+  description={tour.metaDescription}
+  canonicalPath={`/tours/${tour.slug}/`}
+  ogImage={tour.heroImage}
+  schema={[tripSchema, faqSchema, breadcrumbSchema]}
+>
+  <section class="page-hero">
+    <img src={tour.heroImage} alt={tour.imageAlt} class="hero-bg" />
+    <div class="container">
+      <div class="breadcrumbs">
+        <a href="/">Home</a> <span>/</span> <a href="/tours/">Tours</a> <span>/</span> <span>{tour.shortTitle}</span>
+      </div>
+      <span class="eyebrow" style="color: #f4b783;">{tour.privacyBadge}</span>
+      <h1>{tour.name}</h1>
+      <p>{tour.tagline}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container detail-layout">
+      <!-- Left Main Content -->
+      <div>
+        <div class="quick-facts" style="margin-top: 0;">
+          <div class="fact-item">
+            <div class="fact-label">Prices Start At</div>
+            <div class="fact-val">${tour.startingPriceUsd} USD / person</div>
+          </div>
+          <div class="fact-item">
+            <div class="fact-label">Duration</div>
+            <div class="fact-val">{tour.duration}</div>
+          </div>
+          <div class="fact-item">
+            <div class="fact-label">Difficulty</div>
+            <div class="fact-val">{tour.difficulty}</div>
+          </div>
+          <div class="fact-item">
+            <div class="fact-label">Departure</div>
+            <div class="fact-val">{tour.departureTime}</div>
+          </div>
+        </div>
+
+        <div class:list={['policy-callout', { emerald: !tour.isSemiPrivate }]}>
+          <strong>{tour.isSemiPrivate ? 'Important ATM Cave Privacy & Pre-Booking Notice:' : '100% Private Experience Guarantee:'}</strong>{' '}
+          {tour.privacyNote}
+        </div>
+
+        <h2>Tour Overview</h2>
+        {tour.overview.map((para) => <p>{para}</p>)}
+
+        <!-- Authentic Photo Strip -->
+        <div class="grid-3" style="margin: 2rem 0; gap: 0.9rem;">
+          {tour.galleryImages.map((img, i) => (
+            <div style="border-radius: var(--radius-sm); overflow: hidden; aspect-ratio: 4 / 3;">
+              <img src={img} alt={`${tour.shortTitle} Belize photo ${i + 1}`} style="width: 100%; height: 100%; object-fit: cover;" loading="lazy" />
+            </div>
+          ))}
+        </div>
+
+        <h2>Tour Highlights</h2>
+        <ul class="check-list">
+          {tour.highlights.map((h) => <li>{h}</li>)}
+        </ul>
+
+        <h2>Sample Step-by-Step Itinerary</h2>
+        <div class="timeline">
+          {tour.itinerary.map((step) => (
+            <div class="timeline-step">
+              <div class="timeline-time">{step.time}</div>
+              <h4 style="margin: 0.15rem 0 0.25rem;">{step.title}</h4>
+              <p style="margin: 0; font-size: 0.94rem;">{step.detail}</p>
+            </div>
+          ))}
+        </div>
+
+        <div class="grid-2" style="margin: 2rem 0;">
+          <div class="value-box">
+            <h3>What&rsquo;s Included</h3>
+            <ul class="check-list" style="margin-bottom: 0;">
+              {tour.included.map((item) => <li>{item}</li>)}
+            </ul>
+          </div>
+          <div class="value-box">
+            <h3>What to Wear &amp; Bring</h3>
+            <ul class="check-list" style="margin-bottom: 0;">
+              {tour.whatToBring.map((item) => <li>{item}</li>)}
+            </ul>
+          </div>
+        </div>
+
+        <h2>Frequently Asked Questions</h2>
+        <div style="margin-bottom: 2rem;">
+          {tour.faqs.map((faq, idx) => (
+            <details class="faq-item" open={idx === 0}>
+              <summary>{faq.question}</summary>
+              <p>{faq.answer}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+
+      <!-- Right Sticky Pricing & Direct Booking Sidebar -->
+      <aside class="sidebar-sticky">
+        <div class="sidebar-card">
+          <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem;">
+            <div>
+              <div class="price-label">Direct Prices Start At</div>
+              <div class="price-value" style="font-size: 2rem;">
+                ${tour.startingPriceUsd} <span class="price-unit">USD / person</span>
+              </div>
+            </div>
+            <span style="font-size: 0.8rem; color: var(--terracotta); font-weight: 700;">
+              vs. ~${tour.otaTypicalUsd} on OTAs
+            </span>
+          </div>
+
+          <p style="font-size: 0.86rem; color: var(--ink-600); margin: 0.5rem 0 0;">
+            Private group rates adjust by party size (final rate confirmed for your exact pickup &amp; dates):
+          </p>
+
+          <ul class="tier-list">
+            {tour.priceTiers.map((tier) => (
+              <li class="tier-row">
+                <div>
+                  <strong>{tier.label}</strong>
+                  {tier.note && <div style="font-size: 0.76rem; color: var(--ink-600);">{tier.note}</div>}
+                </div>
+                <strong>From ${tier.perPersonFrom}/pp</strong>
+              </li>
+            ))}
+            <li class="tier-row">
+              <div><strong>7+ Guests / Custom Pickup</strong></div>
+              <strong>Custom Quote</strong>
+            </li>
+          </ul>
+
+          <div style="display: grid; gap: 0.65rem;">
+            {cardUrl ? (
+              <a href={cardUrl} target="_blank" rel="noopener" class="btn btn-primary btn-block">
+                Book &amp; Pay Securely by Card
+              </a>
+            ) : (
+              <button type="button" class="btn btn-primary btn-block" data-open-booking data-tour={tour.slug}>
+                Check Dates &amp; Request Card Link
+              </button>
+            )}
+            <a href={waUrl} target="_blank" rel="noopener" class="btn btn-whatsapp btn-block">
+              WhatsApp Wilton (+501 673-8687)
+            </a>
+            <a href="/packages/#trip-builder" class="btn btn-outline btn-block btn-sm">
+              Bundle 2+ Tours &amp; Save {SITE.promoSavings} ({SITE.promoCode})
+            </a>
+          </div>
+
+          <div class="policy-callout" style="margin-bottom: 0; font-size: 0.83rem;">
+            <strong>Deposit &amp; Cancellation:</strong><br />
+            {tour.cancellationNote}
+          </div>
+        </div>
+
+        <div class="value-box" style="margin-top: 1.25rem;">
+          <h4 style="margin-bottom: 0.5rem;">Why Book Direct with CMATours?</h4>
+          <ul class="check-list" style="margin: 0; font-size: 0.88rem;">
+            <li>Zero 20–30% Viator / Booking.com markups</li>
+            <li>Direct WhatsApp access to Wilton &amp; your local guides</li>
+            <li>BTB Gold Standard Certified · Spotless AC 4x4s</li>
+            <li>100% Weather / River-Closure Guarantee</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Related Tours -->
+  <section class="section section-stone">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Pair Another Day in Cayo &amp; Unlock Bundle Savings</span>
+        <h2>More Private Inland Tours from San Ignacio</h2>
+      </div>
+      <div class="grid-3">
+        {relatedTours.map((rt) => <TourCard tour={rt} />)}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

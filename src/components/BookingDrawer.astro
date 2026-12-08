@@ -1,0 +1,296 @@
+---
+import { SITE } from '../data/site';
+import { FLAGSHIP_TOURS } from '../data/tours';
+import { MAINLAND_PACKAGES } from '../data/packages';
+
+const bookingOptions = [
+  ...FLAGSHIP_TOURS.map((t) => ({
+    id: t.slug,
+    label: `${t.shortTitle} (From $${t.startingPriceUsd}/pp)`,
+    isAtm: Boolean(t.isSemiPrivate),
+    tiers: t.priceTiers,
+    baseFrom: t.startingPriceUsd,
+    cardUrl: t.cardPaymentUrl || SITE.integrations.defaultCardPaymentUrl,
+  })),
+  ...MAINLAND_PACKAGES.map((p) => ({
+    id: p.id,
+    label: `${p.name} (From $${p.startingPriceUsd}/pp)`,
+    isAtm: true,
+    tiers: [
+      { label: '2 Guests', guests: '2', perPersonFrom: p.startingPriceUsd + 40 },
+      { label: '3–4 Guests', guests: '3–4', perPersonFrom: p.startingPriceUsd + 15 },
+      { label: '5+ Guests', guests: '5+', perPersonFrom: p.startingPriceUsd },
+    ],
+    baseFrom: p.startingPriceUsd,
+    cardUrl: SITE.integrations.defaultCardPaymentUrl,
+  })),
+  {
+    id: 'bze-airport-transfer',
+    label: 'Private BZE Airport ↔ San Ignacio Transfer (From $145/vehicle)',
+    isAtm: false,
+    tiers: [
+      { label: '1–3 Guests (Flat Vehicle)', guests: '1–3', perPersonFrom: 145 },
+      { label: '4–6 Guests (Private Van)', guests: '4–6', perPersonFrom: 185 },
+    ],
+    baseFrom: 145,
+    cardUrl: SITE.integrations.defaultCardPaymentUrl,
+  },
+];
+---
+
+<div class="drawer-backdrop" id="booking-drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="booking-drawer-title">
+  <div class="drawer-panel">
+    <div class="drawer-header">
+      <div>
+        <span class="eyebrow" style="margin-bottom: 0.25rem;">Book Direct · Save vs. OTAs</span>
+        <h3 id="booking-drawer-title" style="margin: 0;">Check Private Rates &amp; Reserve</h3>
+      </div>
+      <button type="button" class="close-btn" id="booking-drawer-close" aria-label="Close booking drawer">&times;</button>
+    </div>
+
+    <form id="cma-booking-form">
+      <div class="form-group">
+        <label class="form-label" for="bk-tour">Select Tour, Package, or Transfer</label>
+        <select id="bk-tour" class="form-control" required>
+          {bookingOptions.map((opt) => (
+            <option value={opt.id}>{opt.label}</option>
+          ))}
+        </select>
+      </div>
+
+      <div class="grid-2" style="gap: 0.8rem;">
+        <div class="form-group">
+          <label class="form-label" for="bk-guests">Private Group Size</label>
+          <select id="bk-guests" class="form-control">
+            <option value="2" selected>2 Guests (Couple / Pair)</option>
+            <option value="3">3 Guests</option>
+            <option value="4">4 Guests (Family / Friends)</option>
+            <option value="5">5 Guests</option>
+            <option value="6">6 Guests</option>
+            <option value="7">7+ Guests (Custom Group Rate)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="bk-date">Preferred Date</label>
+          <input type="date" id="bk-date" class="form-control" required />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="bk-pickup">Pickup Hotel / Location</label>
+        <select id="bk-pickup" class="form-control">
+          <option value="San Ignacio / Santa Elena">San Ignacio / Santa Elena Hotel (Included)</option>
+          <option value="Cayo Jungle Lodge">Cayo Jungle Lodge (Chaa Creek / Ka'ana / Table Rock)</option>
+          <option value="BZE Airport">Belize International Airport (BZE) — En-Route</option>
+          <option value="Other / Custom">Other Belize District (Custom Quote)</option>
+        </select>
+      </div>
+
+      <div class="grid-2" style="gap: 0.8rem;">
+        <div class="form-group">
+          <label class="form-label" for="bk-name">Your Full Name</label>
+          <input type="text" id="bk-name" class="form-control" placeholder="e.g., Sarah Miller" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="bk-email">Email Address</label>
+          <input type="email" id="bk-email" class="form-control" placeholder="you@example.com" required />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="bk-promo">Direct Promo Code (Optional)</label>
+        <input type="text" id="bk-promo" class="form-control" placeholder="Try DIRECTBELIZE for $25–$50 bundle credit" />
+      </div>
+
+      <div class="estimate-box">
+        <div class="estimate-row">
+          <span style="font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.08em; opacity: 0.85;">Estimated Starting Rate</span>
+          <span id="bk-rate-badge" style="font-size: 0.76rem; background: rgba(255,255,255,0.16); padding: 0.2rem 0.55rem; border-radius: 4px;">100% Private</span>
+        </div>
+        <div class="estimate-row" style="margin-top: 0.4rem;">
+          <strong id="bk-price-display" style="font-family: var(--font-display); font-size: 1.65rem;">From $145 USD / pp</strong>
+          <span id="bk-total-display" style="font-size: 0.88rem; opacity: 0.9;">Est. from $290 total</span>
+        </div>
+        <p id="bk-policy-note" style="font-size: 0.78rem; color: rgba(255,255,255,0.85); margin: 0.55rem 0 0;">
+          Group rates improve with larger parties. Out-of-district pickups quoted custom.
+        </p>
+      </div>
+
+      <div style="display: grid; gap: 0.65rem;">
+        <button type="submit" class="btn btn-primary btn-block" id="bk-submit-btn">
+          Lock Date &amp; Request Direct Card Payment Link
+        </button>
+        <button type="button" class="btn btn-whatsapp btn-block" id="bk-whatsapp-btn">
+          Send Instant Details via WhatsApp (+501 673-8687)
+        </button>
+      </div>
+
+      <p id="bk-feedback" style="display: none; margin-top: 0.85rem; font-size: 0.88rem; padding: 0.8rem; border-radius: 8px; background: var(--emerald-100); color: var(--emerald-950);"></p>
+
+      <p style="font-size: 0.78rem; color: var(--ink-600); margin-top: 0.9rem; margin-bottom: 0;">
+        Direct card checkout supported (30% deposit or full payment). Standard inland tours: free 48-hr cancellation. ATM Cave: advance pre-booking required, 50% refund upon cancellation.
+      </p>
+    </form>
+  </div>
+</div>
+
+<script is:inline define:vars={{ bookingOptions, siteConfig: SITE }}>
+  (() => {
+    const backdrop = document.getElementById('booking-drawer');
+    const closeBtn = document.getElementById('booking-drawer-close');
+    const tourSel = document.getElementById('bk-tour');
+    const guestsSel = document.getElementById('bk-guests');
+    const dateInput = document.getElementById('bk-date');
+    const pickupSel = document.getElementById('bk-pickup');
+    const nameInput = document.getElementById('bk-name');
+    const emailInput = document.getElementById('bk-email');
+    const promoInput = document.getElementById('bk-promo');
+    const rateBadge = document.getElementById('bk-rate-badge');
+    const priceDisplay = document.getElementById('bk-price-display');
+    const totalDisplay = document.getElementById('bk-total-display');
+    const policyNote = document.getElementById('bk-policy-note');
+    const form = document.getElementById('cma-booking-form');
+    const waBtn = document.getElementById('bk-whatsapp-btn');
+    const feedback = document.getElementById('bk-feedback');
+
+    if (!backdrop || !tourSel || !guestsSel) return;
+
+    // Default date to 14 days from today
+    const d = new Date();
+    d.setDate(d.getDate() + 14);
+    if (dateInput && !dateInput.value) {
+      dateInput.value = d.toISOString().split('T')[0];
+    }
+
+    function getCurrentSelection() {
+      const opt = bookingOptions.find((o) => o.id === tourSel.value) || bookingOptions[0];
+      const guests = parseInt(guestsSel.value, 10) || 2;
+      const isTransfer = opt.id === 'bze-airport-transfer';
+      let unitRate = opt.baseFrom;
+
+      if (isTransfer) {
+        unitRate = guests <= 3 ? 145 : 185;
+      } else if (opt.tiers && opt.tiers.length >= 3) {
+        if (guests <= 2) unitRate = opt.tiers[0].perPersonFrom;
+        else if (guests <= 4) unitRate = opt.tiers[1].perPersonFrom;
+        else unitRate = opt.tiers[2].perPersonFrom;
+      }
+
+      const promoValid = (promoInput?.value || '').trim().toUpperCase() === siteConfig.promoCode;
+      const total = isTransfer ? unitRate : unitRate * guests;
+      const credit = promoValid && !isTransfer ? (guests >= 4 ? 50 : 25) : 0;
+
+      return { opt, guests, isTransfer, unitRate, total: Math.max(0, total - credit), promoValid, credit };
+    }
+
+    function updateEstimate() {
+      const s = getCurrentSelection();
+      if (s.isTransfer) {
+        rateBadge.textContent = 'Private AC Vehicle';
+        priceDisplay.textContent = `From $${s.unitRate} USD flat`;
+        totalDisplay.textContent = `${s.guests <= 3 ? '1–3 guests' : 'Private van'} · En-route stops optional`;
+        policyNote.textContent = 'Free 48-hr cancellation. Optional Belize Zoo or Cave Tubing stop can be added on your drive!';
+      } else {
+        rateBadge.textContent = s.opt.id === 'atm-cave-tour-belize' ? 'Private Transport · Max-6 Cave' : '100% Private Tour';
+        priceDisplay.textContent = `From $${s.unitRate} USD / pp`;
+        totalDisplay.textContent = s.guests >= 7
+          ? `Custom 7+ group rate · Est. from $${s.total}`
+          : `Est. from $${s.total} USD (${s.guests} guests)${s.credit ? ` incl. -$${s.credit} credit` : ''}`;
+        policyNote.textContent = s.opt.id === 'atm-cave-tour-belize'
+          ? 'ATM Cave requires advance pre-booking (100% private transport + max-6 cave group). 50% refund upon cancellation; 100% weather-closure guarantee.'
+          : '100% private guide & AC vehicle—priced like regular tours. Free 48-hr cancellation (72 hrs for Tikal). Group rates improve with larger parties.';
+      }
+    }
+
+    function buildSummaryMessage() {
+      const s = getCurrentSelection();
+      return [
+        `Hi Wilton (CMATours)! I'd like to reserve / request a direct card payment link:`,
+        `• Tour/Package: ${s.opt.label}`,
+        `• Private Group Size: ${s.guests >= 7 ? '7+ Guests' : s.guests + ' Guests'}`,
+        `• Preferred Date: ${dateInput?.value || 'Flexible'}`,
+        `• Pickup: ${pickupSel?.value || 'San Ignacio'}`,
+        `• Name: ${nameInput?.value || 'Guest'}`,
+        `• Email: ${emailInput?.value || 'Not provided'}`,
+        s.promoValid ? `• Promo Code Applied: ${siteConfig.promoCode} (-$${s.credit} direct bundle credit)` : '',
+        `• Estimated Starting Rate: From $${s.total} USD`,
+      ].filter(Boolean).join('\n');
+    }
+
+    function openDrawer(tourSlug) {
+      if (tourSlug && bookingOptions.some((o) => o.id === tourSlug)) {
+        tourSel.value = tourSlug;
+      }
+      updateEstimate();
+      if (feedback) feedback.style.display = 'none';
+      backdrop.classList.add('open');
+      backdrop.setAttribute('aria-hidden', 'false');
+    }
+
+    function closeDrawer() {
+      backdrop.classList.remove('open');
+      backdrop.setAttribute('aria-hidden', 'true');
+    }
+
+    document.addEventListener('click', (e) => {
+      const trigger = e.target.closest('[data-open-booking]');
+      if (trigger) {
+        e.preventDefault();
+        openDrawer(trigger.getAttribute('data-tour') || '');
+      }
+    });
+
+    closeBtn?.addEventListener('click', closeDrawer);
+    backdrop.addEventListener('click', (e) => {
+      if (e.target === backdrop) closeDrawer();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && backdrop.classList.contains('open')) closeDrawer();
+    });
+
+    [tourSel, guestsSel, promoInput].forEach((el) => el?.addEventListener('input', updateEstimate));
+    [tourSel, guestsSel].forEach((el) => el?.addEventListener('change', updateEstimate));
+
+    waBtn?.addEventListener('click', () => {
+      const msg = buildSummaryMessage();
+      window.open(`https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+    });
+
+    form?.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const s = getCurrentSelection();
+      const msg = buildSummaryMessage();
+
+      // If owner configured a direct card payment URL, open it immediately!
+      if (s.opt.cardUrl) {
+        window.open(s.opt.cardUrl, '_blank', 'noopener');
+      }
+
+      // Optional background webhook via Web3Forms if configured
+      if (siteConfig.integrations.web3formsAccessKey) {
+        try {
+          await fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              access_key: siteConfig.integrations.web3formsAccessKey,
+              subject: `Direct Booking Inquiry: ${s.opt.label}`,
+              from_name: nameInput?.value || 'Website Guest',
+              email: emailInput?.value || '',
+              message: msg,
+            }),
+          });
+        } catch (_) {}
+      }
+
+      const waUrl = `https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent(msg)}`;
+      const mailtoUrl = `mailto:${siteConfig.email}?subject=${encodeURIComponent('Direct Booking Request: ' + s.opt.label)}&body=${encodeURIComponent(msg)}`;
+      if (feedback) {
+        feedback.innerHTML = `<strong>Request ready!</strong> To get your confirmed date &amp; direct card payment link right away from Wilton, tap <a href="${waUrl}" target="_blank" rel="noopener" style="text-decoration: underline; font-weight: 700;">WhatsApp (+501 673-8687)</a> or <a href="${mailtoUrl}" style="text-decoration: underline; font-weight: 700;">send via Email</a>.`;
+        feedback.style.display = 'block';
+      }
+    });
+
+    updateEstimate();
+  })();
+</script>

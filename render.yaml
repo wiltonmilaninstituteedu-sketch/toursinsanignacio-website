@@ -1,0 +1,77 @@
+services:
+  - type: web
+    name: toursinsanignacio-website
+    runtime: static
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./dist
+    headers:
+      - path: /images/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
+      - path: /downloads/*
+        name: Cache-Control
+        value: public, max-age=86400
+    routes:
+      - type: redirect
+        source: /covid19updates
+        destination: /belize-travel-guides/
+      - type: redirect
+        source: /aboutus
+        destination: /about/
+      - type: redirect
+        source: /san-ignacio-belize-tours
+        destination: /tours/
+      - type: redirect
+        source: /booknow
+        destination: /contact/
+      - type: redirect
+        source: /contactus
+        destination: /contact/
+      - type: redirect
+        source: /termsconditions
+        destination: /terms/
+      - type: redirect
+        source: /gallery
+        destination: /about/#gallery
+      - type: redirect
+        source: /blog
+        destination: /belize-travel-guides/
+      - type: redirect
+        source: /thingstodo-belize-tours/atm-cave-
+        destination: /tours/atm-cave-tour-belize/
+      - type: redirect
+        source: /thingstodo-belize-tours/caracol-
+        destination: /tours/caracol-maya-ruins-tour/
+      - type: redirect
+        source: /thingstodo-belize-tours/tikal-in-guatemala
+        destination: /tours/tikal-day-tour-from-san-ignacio/
+      - type: redirect
+        source: /thingstodo-belize-tours/xunantunich-
+        destination: /tours/xunantunich-maya-ruins-tour/
+      - type: redirect
+        source: /thingstodo-belize-tours/cahal-pech-
+        destination: /tours/xunantunich-maya-ruins-tour/
+      - type: redirect
+        source: /thingstodo-belize-tours/cave-tubing-
+        destination: /tours/belize-cave-tubing-zipline-tour/
+      - type: redirect
+        source: /thingstodo-belize-tours/zip-lining-
+        destination: /tours/belize-cave-tubing-zipline-tour/
+      - type: redirect
+        source: /thingstodo-belize-tours/barton-creek-
+        destination: /tours/barton-creek-cave-butterfly-tour/
+      - type: redirect
+        source: /thingstodo-belize-tours/crystal-cave-
+        destination: /tours/crystal-cave-belize-tour/
+      - type: redirect
+        source: /thingstodo-belize-tours/iguana-exhibit-
+        destination: /tours/san-ignacio-culture-chocolate-tour/
+      - type: redirect
+        source: /thingstodo-belize-tours/shuttles-
+        destination: /belize-airport-transfers/
+      - type: redirect
+        source: /thingstodo-belize-tours/*
+        destination: /tours/
+      - type: redirect
+        source: /post/*
+        destination: /belize-travel-guides/

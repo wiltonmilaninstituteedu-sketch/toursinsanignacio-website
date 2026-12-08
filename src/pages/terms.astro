@@ -1,0 +1,52 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../data/site';
+---
+
+<BaseLayout
+  title="Booking, Cancellation & Weather Policies | Classic Maya Adventure Tours Belize"
+  description="Clear, fair booking policies for Classic Maya Adventure Tours (CMATours) in San Ignacio, Belize: direct card deposits, 48-hour free cancellation, ATM Cave 50% refund policy, and 100% weather closure guarantee."
+  canonicalPath="/terms/"
+>
+  <section class="page-hero">
+    <img src="/images/hero-river-valley-aerial.webp" alt="Belize jungle valley" class="hero-bg" />
+    <div class="container">
+      <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>Policies &amp; Terms</span></div>
+      <h1>Booking, Cancellation &amp; Weather Policies</h1>
+      <p>Plain-English terms designed to be fair to travelers while transparently explaining Belize&rsquo;s archaeological park rules.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container" style="max-width: 860px;">
+      <div class="policy-callout emerald">
+        <strong>1. Private Tour Guarantee &amp; ATM Cave Transparency</strong><br />
+        {SITE.policies.privateRule}
+      </div>
+
+      <h2>2. Deposits &amp; Direct Card Payments</h2>
+      <p>{SITE.policies.deposit} Remaining balances may be settled 48 hours prior to departure via card link or in USD/BZD cash upon arrival. All quoted prices are in US Dollars (USD) and include San Ignacio / Santa Elena hotel pickups unless otherwise noted for out-of-district transfers.</p>
+
+      <h2>3. Standard Inland Tours &amp; Transfers Cancellation Policy</h2>
+      <p>{SITE.policies.standardCancel} Cancellations within 48 hours of departure (or no-shows) are non-refundable unless caused by official park/weather closure.</p>
+
+      <div class="policy-callout">
+        <strong>4. ATM Cave (Actun Tunichil Muknal) Special Cancellation Policy</strong><br />
+        {SITE.policies.atmCancel}
+      </div>
+
+      <h2>5. 100% Weather &amp; River-Closure Guarantee</h2>
+      <p>{SITE.policies.weatherGuarantee}</p>
+
+      <h2>6. Cross-Border Tikal (Guatemala) Requirements</h2>
+      <p>Guests joining our private Tikal day trip must carry an original valid passport (minimum 6 months validity) and $20 USD ($40 BZD) cash per person for the Belize border exit fee paid directly to Belize immigration officials.</p>
+
+      <h2>7. Scope of Operations</h2>
+      <p>Classic Maya Adventure Tours ({SITE.shortName}) specializes exclusively in inland Belize adventures (San Ignacio, Cayo District, Mountain Pine Ridge, Nohoch Che&rsquo;en, St. Herman&rsquo;s, and Tikal cross-border) plus private countrywide ground transfers. We do not operate coastal or caye boat excursions.</p>
+
+      <p style="margin-top: 2rem; font-size: 0.9rem; color: var(--ink-600);">
+        Questions? Contact Wilton directly at <a href={`mailto:${SITE.email}`} style="text-decoration: underline;">{SITE.email}</a> or WhatsApp <a href={SITE.phoneHref} style="text-decoration: underline;">{SITE.phoneDisplay}</a> · Main Office: {SITE.address.full}.
+      </p>
+    </div>
+  </section>
+</BaseLayout>

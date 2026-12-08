@@ -1,0 +1,169 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE, buildWhatsAppUrl } from '../data/site';
+
+const waContact = buildWhatsAppUrl(
+  "Hi Wilton! I'm planning a trip to San Ignacio, Belize and would love to discuss private tours or airport transfers."
+);
+---
+
+<BaseLayout
+  title="Contact Classic Maya Adventure Tours | WhatsApp & Direct Quote | San Ignacio Belize"
+  description="Contact Wilton, Damian & Agusto Ixtecoc directly at #87 George Price Highway, Santa Elena, Cayo, Belize. WhatsApp +501 673-8687 or email bookings@toursinsanignacio.com for fast private tour quotes."
+  canonicalPath="/contact/"
+>
+  <section class="page-hero">
+    <img src="/images/xunantunich-maya-ruins.webp" alt="Contact Classic Maya Adventure Tours in San Ignacio Belize" class="hero-bg" />
+    <div class="container">
+      <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>Contact &amp; Custom Quote</span></div>
+      <span class="eyebrow" style="color: #f4b783;">Talk Directly to Our Local San Ignacio Family Team</span>
+      <h1>Contact Us &amp; Request a Custom Private Quote</h1>
+      <p>
+        Have questions about ATM Cave pre-booking, BZE airport transfers, or building a 3–5 day inland itinerary? Reach Wilton directly on WhatsApp or send your trip details below—we respond fast, 7 days a week.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container detail-layout">
+      <!-- Custom Inquiry Form -->
+      <div class="sidebar-card" style="box-shadow: var(--shadow-sm);">
+        <h2>Send Your Trip Details</h2>
+        <p style="font-size: 0.94rem;">
+          Share your dates, group size, and wishlist—we&rsquo;ll reply with exact private rates, availability, and a secure direct card payment link when you&rsquo;re ready.
+        </p>
+
+        <form id="contact-quote-form">
+          <div class="grid-2" style="gap: 0.9rem;">
+            <div class="form-group">
+              <label class="form-label" for="ct-name">Full Name *</label>
+              <input type="text" id="ct-name" class="form-control" required placeholder="e.g., David & Emily Carter" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="ct-email">Email Address *</label>
+              <input type="email" id="ct-email" class="form-control" required placeholder="you@example.com" />
+            </div>
+          </div>
+
+          <div class="grid-2" style="gap: 0.9rem;">
+            <div class="form-group">
+              <label class="form-label" for="ct-dates">Arrival &amp; Departure Dates</label>
+              <input type="text" id="ct-dates" class="form-control" placeholder="e.g., March 12 – March 16" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="ct-guests">Number of Guests</label>
+              <input type="text" id="ct-guests" class="form-control" placeholder="e.g., 2 adults, 2 kids" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="ct-hotel">San Ignacio Hotel / Villa (or BZE Arrival Flight)</label>
+            <input type="text" id="ct-hotel" class="form-control" placeholder="e.g., San Ignacio Resort Hotel or Flying into BZE" />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="ct-message">Tours, Packages, or Transfers You&rsquo;re Interested In *</label>
+            <textarea
+              id="ct-message"
+              class="form-control"
+              rows="5"
+              required
+              placeholder="Tell us which tours you're excited about (ATM Cave, Caracol, Tikal, Cave Tubing, BZE transfer...) and any questions!"
+            ></textarea>
+          </div>
+
+          <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+            <button type="submit" class="btn btn-primary">Send Direct Inquiry</button>
+            <a href={waContact} target="_blank" rel="noopener" class="btn btn-whatsapp">Chat Now on WhatsApp</a>
+          </div>
+
+          <div id="ct-feedback" style="display: none; margin-top: 1rem; padding: 0.9rem; border-radius: 8px; background: var(--emerald-100); color: var(--emerald-950); font-size: 0.9rem;"></div>
+        </form>
+      </div>
+
+      <!-- Direct Office & NAP Details -->
+      <aside class="sidebar-sticky">
+        <div class="sidebar-card">
+          <span class="eyebrow">Direct Contact Information</span>
+          <h3 style="margin-bottom: 1rem;">Main Office · Santa Elena / San Ignacio</h3>
+
+          <div style="display: grid; gap: 0.9rem; font-size: 0.94rem;">
+            <div>
+              <div class="fact-label">Main Office Address</div>
+              <strong>{SITE.address.full}</strong>
+            </div>
+            <div>
+              <div class="fact-label">Phone &amp; WhatsApp (Fastest Reply)</div>
+              <a href={SITE.phoneHref} style="font-weight: 700; color: var(--emerald-900);">{SITE.phoneDisplay}</a>
+            </div>
+            <div>
+              <div class="fact-label">Direct Reservations Email</div>
+              <a href={`mailto:${SITE.email}`} style="font-weight: 700; color: var(--emerald-900);">{SITE.email}</a>
+            </div>
+            <div>
+              <div class="fact-label">Hours of Operation</div>
+              <div>{SITE.hours.office}</div>
+              <div style="color: var(--emerald-800); font-weight: 600;">{SITE.hours.reservations}</div>
+            </div>
+          </div>
+
+          <div style="margin-top: 1.35rem; display: grid; gap: 0.65rem;">
+            <a href={waContact} target="_blank" rel="noopener" class="btn btn-whatsapp btn-block">
+              WhatsApp Wilton ({SITE.phoneDisplay})
+            </a>
+            <a href={SITE.address.mapsUrl} target="_blank" rel="noopener" class="btn btn-outline btn-block btn-sm">
+              Open #87 George Price Hwy in Google Maps
+            </a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+</BaseLayout>
+
+<script is:inline define:vars={{ siteConfig: SITE }}>
+  (() => {
+    const form = document.getElementById('contact-quote-form');
+    const fb = document.getElementById('ct-feedback');
+    form?.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const name = document.getElementById('ct-name').value;
+      const email = document.getElementById('ct-email').value;
+      const dates = document.getElementById('ct-dates').value;
+      const guests = document.getElementById('ct-guests').value;
+      const hotel = document.getElementById('ct-hotel').value;
+      const message = document.getElementById('ct-message').value;
+
+      const text = [
+        `Hi Wilton (CMATours)! New direct quote inquiry from toursinsanignacio.com:`,
+        `• Name: ${name}`,
+        `• Email: ${email}`,
+        dates ? `• Dates: ${dates}` : '',
+        guests ? `• Guests: ${guests}` : '',
+        hotel ? `• Hotel / Flight: ${hotel}` : '',
+        `• Message: ${message}`,
+      ].filter(Boolean).join('\n');
+
+      if (siteConfig.integrations.web3formsAccessKey) {
+        try {
+          await fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              access_key: siteConfig.integrations.web3formsAccessKey,
+              subject: `New Contact Inquiry from ${name}`,
+              from_name: name,
+              email,
+              message: text,
+            }),
+          });
+        } catch (_) {}
+      }
+
+      const waHref = `https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent(text)}`;
+      const mailHref = `mailto:${siteConfig.email}?subject=${encodeURIComponent('Belize Tour Quote Request - ' + name)}&body=${encodeURIComponent(text)}`;
+      fb.innerHTML = `<strong>Message prepared for Wilton!</strong> Tap <a href="${waHref}" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">Send via WhatsApp</a> for the fastest reply, or <a href="${mailHref}" style="text-decoration:underline;font-weight:700;">open in your email app</a>.`;
+      fb.style.display = 'block';
+    });
+  })();
+</script>

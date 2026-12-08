@@ -1,0 +1,40 @@
+---
+import type { TourItem } from '../data/tours';
+
+interface Props {
+  tour: TourItem;
+}
+
+const { tour } = Astro.props;
+---
+
+<article class="card" data-category={tour.category}>
+  <a href={`/tours/${tour.slug}/`} class="card-media">
+    <img src={tour.heroImage} alt={tour.imageAlt} loading="lazy" width="600" height="375" />
+    <span class:list={['card-badge', { warn: Boolean(tour.isSemiPrivate) }]}>
+      {tour.privacyBadge}
+    </span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta">
+      <span>{tour.duration}</span>
+      <span>·</span>
+      <span>{tour.difficulty}</span>
+    </div>
+    <h3 class="card-title">
+      <a href={`/tours/${tour.slug}/`}>{tour.shortTitle}</a>
+    </h3>
+    <p class="card-excerpt">{tour.tagline}</p>
+    <div class="card-footer">
+      <div class="price-block">
+        <span class="price-label">Prices start at</span>
+        <span class="price-value">
+          ${tour.startingPriceUsd} <span class="price-unit">USD / pp</span>
+        </span>
+      </div>
+      <a href={`/tours/${tour.slug}/`} class="btn btn-emerald btn-sm">
+        View Rates &rarr;
+      </a>
+    </div>
+  </div>
+</article>

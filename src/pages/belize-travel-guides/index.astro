@@ -1,0 +1,54 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import LeadMagnetBanner from '../../components/LeadMagnetBanner.astro';
+import { TRAVEL_GUIDES } from '../../data/guides';
+---
+
+<BaseLayout
+  title="San Ignacio & Inland Belize Travel Guides (2026) | CMATours"
+  description="Practical local Belize travel guides written by San Ignacio family guides: ATM Cave footwear & rules, BZE Airport transfer costs, Tikal border crossing steps, and 3–5 day itineraries."
+  canonicalPath="/belize-travel-guides/"
+>
+  <section class="page-hero">
+    <img src="/images/tikal-temple-pyramids.webp" alt="Ancient Maya ruins and Belize travel planning guides" class="hero-bg" />
+    <div class="container">
+      <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>Belize Travel Guides</span></div>
+      <span class="eyebrow" style="color: #f4b783;">Honest Local Advice · Written by Your Guides in Cayo</span>
+      <h1>Inland Belize &amp; San Ignacio Travel Planning Guides</h1>
+      <p>
+        Real answers to every question American travelers ask before booking ATM Cave, Caracol, Tikal, private BZE airport transfers, and Cayo adventures.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-3">
+        {TRAVEL_GUIDES.map((guide) => (
+          <article class="card">
+            <a href={`/belize-travel-guides/${guide.slug}/`} class="card-media">
+              <img src={guide.heroImage} alt={guide.imageAlt} loading="lazy" width="600" height="375" />
+              <span class="card-badge">{guide.category}</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <span>{guide.readTime}</span>
+                <span>·</span>
+                <span>By {guide.author}</span>
+              </div>
+              <h2 class="card-title" style="font-size: 1.25rem;">
+                <a href={`/belize-travel-guides/${guide.slug}/`}>{guide.title}</a>
+              </h2>
+              <p class="card-excerpt">{guide.excerpt}</p>
+              <a href={`/belize-travel-guides/${guide.slug}/`} class="btn btn-outline btn-sm">
+                Read Full Guide &rarr;
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <LeadMagnetBanner compact={true} />
+</BaseLayout>

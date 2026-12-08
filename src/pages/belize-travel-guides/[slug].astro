@@ -1,0 +1,123 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import LeadMagnetBanner from '../../components/LeadMagnetBanner.astro';
+import { TRAVEL_GUIDES } from '../../data/guides';
+import { SITE, buildWhatsAppUrl } from '../../data/site';
+
+export function getStaticPaths() {
+  return TRAVEL_GUIDES.map((guide) => ({
+    params: { slug: guide.slug },
+    props: { guide },
+  }));
+}
+
+const { guide } = Astro.props;
+const otherGuides = TRAVEL_GUIDES.filter((g) => g.slug !== guide.slug).slice(0, 3);
+const waGuide = buildWhatsAppUrl(`Hi Wilton! I just read "${guide.title}" on your website and have a quick question about planning our San Ignacio trip.`);
+
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: guide.title,
+  description: guide.metaDescription,
+  image: `${SITE.domain}${guide.heroImage}`,
+  datePublished: guide.publishedDate,
+  dateModified: guide.publishedDate,
+  author: { '@type': 'Person', name: guide.author },
+  publisher: {
+    '@type': 'Organization',
+    name: SITE.name,
+    logo: { '@type': 'ImageObject', url: `${SITE.domain}/images/cmatours-logo.png` },
+  },
+};
+---
+
+<BaseLayout
+  title={guide.metaTitle}
+  description={guide.metaDescription}
+  canonicalPath={`/belize-travel-guides/${guide.slug}/`}
+  ogImage={guide.heroImage}
+  schema={articleSchema}
+>
+  <section class="page-hero">
+    <img src={guide.heroImage} alt={guide.imageAlt} class="hero-bg" />
+    <div class="container">
+      <div class="breadcrumbs">
+        <a href="/">Home</a> <span>/</span> <a href="/belize-travel-guides/">Travel Guides</a> <span>/</span> <span>{guide.category}</span>
+      </div>
+      <span class="eyebrow" style="color: #f4b783;">{guide.category} · {guide.readTime}</span>
+      <h1>{guide.title}</h1>
+      <p>Written by {guide.author} · Classic Maya Adventure Tours (San Ignacio, Belize)</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container detail-layout">
+      <article>
+        <p class="lead" style="color: var(--ink-900); font-weight: 500;">{guide.excerpt}</p>
+
+        {guide.sections.map((sec) => (
+          <div style="margin: 2rem 0;">
+            <h2>{sec.heading}</h2>
+            {sec.paragraphs.map((p) => <p>{p}</p>)}
+            {sec.bullets && (
+              <ul class="check-list">
+                {sec.bullets.map((b) => <li>{b}</li>)}
+              </ul>
+            )}
+          </div>
+        ))}
+
+        <div class="policy-callout emerald" style="margin-top: 2.25rem;">
+          <strong>Ready to experience this with a local Ixtecoc family guide?</strong><br />
+          Book directly on ToursInSanIgnacio.com for 100% private Cayo adventures at regular-tour rates (zero OTA commissions).
+          <div style="margin-top: 0.9rem; display: flex; flex-wrap: wrap; gap: 0.65rem;">
+            <a href={`/tours/${guide.relatedTourSlug}/`} class="btn btn-primary btn-sm">{guide.relatedTourLabel}</a>
+            <a href={waGuide} target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">Ask Wilton on WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+      <aside class="sidebar-sticky">
+        <div class="sidebar-card">
+          <span class="eyebrow">Direct San Ignacio Concierge</span>
+          <h3 style="margin-bottom: 0.5rem;">Need Help Planning Your Cayo Days?</h3>
+          <p style="font-size: 0.92rem;">
+            Tell Wilton your arrival date, hotel, and must-do list—he&rsquo;ll map out a seamless private inland itinerary and transfer plan at regular-tour value.
+          </p>
+          <div style="display: grid; gap: 0.6rem;">
+            <a href="/packages/#trip-builder" class="btn btn-primary btn-block btn-sm">Open Interactive Trip Builder</a>
+            <a href={waGuide} target="_blank" rel="noopener" class="btn btn-whatsapp btn-block btn-sm">WhatsApp +501 673-8687</a>
+            <a href="/free-belize-trip-planner/" class="btn btn-outline btn-block btn-sm">Download Free 6-Page PDF</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section section-stone">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Keep Planning</span>
+        <h2>More Inland Belize Guides</h2>
+      </div>
+      <div class="grid-3">
+        {otherGuides.map((g) => (
+          <article class="card">
+            <a href={`/belize-travel-guides/${g.slug}/`} class="card-media">
+              <img src={g.heroImage} alt={g.imageAlt} loading="lazy" />
+            </a>
+            <div class="card-body">
+              <h3 class="card-title" style="font-size: 1.15rem;">
+                <a href={`/belize-travel-guides/${g.slug}/`}>{g.title}</a>
+              </h3>
+              <a href={`/belize-travel-guides/${g.slug}/`} style="color: var(--terracotta); font-weight: 700; font-size: 0.9rem;">Read Guide &rarr;</a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <LeadMagnetBanner compact={true} />
+</BaseLayout>
