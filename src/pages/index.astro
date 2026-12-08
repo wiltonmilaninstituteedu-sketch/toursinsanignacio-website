@@ -175,7 +175,7 @@ const featuredTours = FLAGSHIP_TOURS.slice(0, 6);
         {MAINLAND_PACKAGES.map((pkg) => (
           <article class="card">
             <a href="/packages/" class="card-media">
-              <img src={pkg.image} alt={pkg.imageAlt} loading="lazy" width="600" height="375" />
+              <img src={pkg.image} alt={pkg.imageAlt} decoding="async" width="600" height="375" />
               <span class="card-badge">{pkg.badge}</span>
             </a>
             <div class="card-body">
@@ -223,7 +223,7 @@ const featuredTours = FLAGSHIP_TOURS.slice(0, 6);
           <img
             src="/images/belize-airport-private-transfer.webp"
             alt="Private air-conditioned transfer from Belize Airport BZE to San Ignacio with CMATours"
-            loading="lazy"
+            decoding="async"
             width="800"
             height="533"
           />
@@ -278,7 +278,7 @@ const featuredTours = FLAGSHIP_TOURS.slice(0, 6);
               <img
                 src={founder.image}
                 alt={`${founder.name} — ${founder.role} at Classic Maya Adventure Tours Belize`}
-                loading="lazy"
+                decoding="async"
                 width="600"
                 height="450"
               />

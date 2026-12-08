@@ -197,8 +197,8 @@ const bookingOptions = [
           ? `Custom 7+ group rate · Est. from $${s.total}`
           : `Est. from $${s.total} USD (${s.guests} guests)${s.credit ? ` incl. -$${s.credit} credit` : ''}`;
         policyNote.textContent = s.opt.id === 'atm-cave-tour-belize'
-          ? 'ATM Cave requires advance pre-booking (100% private transport + max-6 cave group). 50% refund upon cancellation; 100% weather-closure guarantee.'
-          : '100% private guide & AC vehicle—priced like regular tours. Free 48-hr cancellation (72 hrs for Tikal). Group rates improve with larger parties.';
+          ? `Rate shown for ${s.guests} guests (drops to From $${s.opt.baseFrom}/pp for 5–6 guests). ATM Cave requires advance pre-booking (100% private transport + max-6 cave group) with a 50% refund upon cancellation.`
+          : `Rate shown for ${s.guests} guests (drops to From $${s.opt.baseFrom}/pp for 5+ guests). 100% private guide & AC vehicle. Free 48-hr cancellation (72 hrs for Tikal).`;
       }
     }
 
