@@ -33,8 +33,15 @@ const navLinks = [
   { href: '/group-tours-belize/', label: 'Groups' },
   { href: '/reviews/', label: 'Reviews' },
   { href: '/belize-travel-guides/', label: 'Guides' },
-  { href: '/about/', label: 'About' },
-  { href: '/faq/', label: 'FAQs' },
+  {
+    href: '/about/',
+    label: 'About',
+    children: [
+      { href: '/about/', label: 'About Us & Guides' },
+      { href: '/faq/', label: 'Belize Tour FAQs' },
+      { href: '/terms/', label: 'Policies & Terms' },
+    ],
+  },
   { href: '/contact/', label: 'Contact' },
 ];
 
@@ -131,23 +138,48 @@ const quickWaHref = buildWhatsAppUrl(
         </a>
 
         <nav class="nav-desktop" aria-label="Primary Navigation">
-          {navLinks.map((link) => (
-            <a
-              href={link.href}
-              class:list={[
-                'nav-link',
-                { active: link.href === '/' ? currentPath === '/' : currentPath.startsWith(link.href) },
-              ]}
-            >
-              {link.label}
-            </a>
-          ))}
+          {navLinks.map((link) =>
+            link.children ? (
+              <div class="nav-dropdown">
+                <a
+                  href={link.href}
+                  class:list={[
+                    'nav-link nav-dropdown-trigger',
+                    { active: currentPath.startsWith('/about') || currentPath.startsWith('/faq') || currentPath.startsWith('/terms') },
+                  ]}
+                >
+                  {link.label} <span class="nav-caret" aria-hidden="true">▾</span>
+                </a>
+                <div class="nav-dropdown-menu" role="menu">
+                  {link.children.map((sub) => (
+                    <a
+                      href={sub.href}
+                      role="menuitem"
+                      class:list={['nav-dropdown-item', { active: currentPath.startsWith(sub.href) }]}
+                    >
+                      {sub.label}
+                    </a>
+                  ))}
+                </div>
+              </div>
+            ) : (
+              <a
+                href={link.href}
+                class:list={[
+                  'nav-link',
+                  { active: link.href === '/' ? currentPath === '/' : currentPath.startsWith(link.href) },
+                ]}
+              >
+                {link.label}
+              </a>
+            )
+          )}
         </nav>
 
         <div class="nav-actions">
           <button
             type="button"
-            class="btn btn-primary btn-sm header-book-desktop"
+            class="btn btn-primary header-book-desktop"
             data-open-booking
           >
             Book Now
@@ -175,10 +207,17 @@ const quickWaHref = buildWhatsAppUrl(
           <button type="button" class="close-btn" id="mobile-menu-close" aria-label="Close menu">&times;</button>
         </div>
         {navLinks.map((link) => (
-          <a href={link.href} class="mobile-nav-link">{link.label}</a>
+          <>
+            <a href={link.href} class="mobile-nav-link">{link.label}</a>
+            {link.children &&
+              link.children
+                .filter((sub) => sub.href !== link.href)
+                .map((sub) => (
+                  <a href={sub.href} class="mobile-nav-link mobile-nav-sublink">&mdash; {sub.label}</a>
+                ))}
+          </>
         ))}
         <a href="/free-belize-trip-planner/" class="mobile-nav-link">Free Belize Planner (PDF)</a>
-        <a href="/terms/" class="mobile-nav-link">Policies &amp; Terms</a>
 
         <div style="margin-top: 1.15rem; display: grid; gap: 0.6rem;">
           <button type="button" class="btn btn-primary btn-block" data-open-booking>
