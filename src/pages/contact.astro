@@ -3,23 +3,23 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { SITE, buildWhatsAppUrl } from '../data/site';
 
 const waContact = buildWhatsAppUrl(
-  "Hi Wilton! I'm planning a trip to San Ignacio, Belize and would love to discuss private tours or airport transfers."
+  "Hi CMATours team! I'm planning a trip to San Ignacio, Belize and would love a custom quote for private tours or airport transfers."
 );
 ---
 
 <BaseLayout
-  title="Contact Classic Maya Adventure Tours | WhatsApp & Direct Quote | San Ignacio Belize"
-  description="Contact Wilton, Damian & Agusto Ixtecoc directly at #87 George Price Highway, Santa Elena, Cayo, Belize. WhatsApp +501 673-8687 or email bookings@toursinsanignacio.com for fast private tour quotes."
+  title="Contact & Free Belize Tour Quote | Classic Maya Adventure Tours (CMATours)"
+  description="Contact Classic Maya Adventure Tours directly at #87 George Price Highway, Santa Elena, Cayo, Belize. WhatsApp +501 673-8687 or email bookings@toursinsanignacio.com for fast, honest private Belize tour quotes."
   canonicalPath="/contact/"
 >
   <section class="page-hero">
     <img src="/images/xunantunich-maya-ruins.webp" alt="Contact Classic Maya Adventure Tours in San Ignacio Belize" class="hero-bg" />
     <div class="container">
-      <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>Contact &amp; Custom Quote</span></div>
-      <span class="eyebrow" style="color: #f4b783;">Talk Directly to Our Local San Ignacio Family Team</span>
-      <h1>Contact Us &amp; Request a Custom Private Quote</h1>
+      <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>Contact &amp; Free Quote</span></div>
+      <span class="eyebrow" style="color: #f4b783;">Talk Directly to Our Local San Ignacio Team · Zero Call Centers</span>
+      <h1>Contact Us &amp; Get a Free Custom Quote</h1>
       <p>
-        Have questions about ATM Cave pre-booking, BZE airport transfers, or building a 3–5 day inland itinerary? Reach Wilton directly on WhatsApp or send your trip details below—we respond fast, 7 days a week.
+        Have questions about ATM Cave permits, Belize Airport (BZE) transfers, or planning a 3–5 day private itinerary? Message our local San Ignacio team on WhatsApp or share your trip details below—we respond fast, 7 days a week.
       </p>
     </div>
   </section>
@@ -28,9 +28,9 @@ const waContact = buildWhatsAppUrl(
     <div class="container detail-layout">
       <!-- Custom Inquiry Form -->
       <div class="sidebar-card" style="box-shadow: var(--shadow-sm);">
-        <h2>Send Your Trip Details</h2>
+        <h2>Request Your Custom Belize Quote</h2>
         <p style="font-size: 0.94rem;">
-          Share your dates, group size, and wishlist—we&rsquo;ll reply with exact private rates, availability, and a secure direct card payment link when you&rsquo;re ready.
+          Share your travel dates, group size, and must-see spots—we&rsquo;ll reply with transparent private USD rates, live availability, and a secure direct card payment link whenever you&rsquo;re ready.
         </p>
 
         <form id="contact-quote-form">
@@ -68,12 +68,12 @@ const waContact = buildWhatsAppUrl(
               class="form-control"
               rows="5"
               required
-              placeholder="Tell us which tours you're excited about (ATM Cave, Caracol, Tikal, Cave Tubing, BZE transfer...) and any questions!"
+              placeholder="Tell us which tours you're excited about (Caracol, ATM Cave, Tikal, Cave Tubing, BZE Airport transfer...) and any questions!"
             ></textarea>
           </div>
 
           <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
-            <button type="submit" class="btn btn-primary">Send Direct Inquiry</button>
+            <button type="submit" class="btn btn-primary">Get My Free Quote</button>
             <a href={waContact} target="_blank" rel="noopener" class="btn btn-whatsapp">Chat Now on WhatsApp</a>
           </div>
 
@@ -135,7 +135,7 @@ const waContact = buildWhatsAppUrl(
       const message = document.getElementById('ct-message').value;
 
       const text = [
-        `Hi Wilton (CMATours)! New direct quote inquiry from toursinsanignacio.com:`,
+        `Hi CMATours team! New direct quote inquiry from toursinsanignacio.com:`,
         `• Name: ${name}`,
         `• Email: ${email}`,
         dates ? `• Dates: ${dates}` : '',

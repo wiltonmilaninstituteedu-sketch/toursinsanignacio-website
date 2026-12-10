@@ -6,18 +6,18 @@ import { SITE } from '../data/site';
 ---
 
 <BaseLayout
-  title="San Ignacio Mainland Belize Packages (3, 4 & 5 Days) + Trip Estimator | CMATours"
-  description="All-in-one private inland Belize packages from San Ignacio: BZE Airport pickup ($150 for 1–4), 3–5 days of private Cayo tours (Caracol, Barton Creek, ATM Cave, Tikal, Cave Tubing), and coastal/water taxi transfers."
+  title="All-In-One Belize Adventure Packages (3, 4 & 5 Days) + Trip Builder | CMATours"
+  description="Plan your San Ignacio, Belize adventure end-to-end: private Belize Airport (BZE) pickup ($150 for 1–4), 3–5 days of private Mayan ruins & cave tours, and onward transfer to the Water Taxi, Hopkins, or Placencia."
   canonicalPath="/packages/"
 >
   <section class="page-hero">
-    <img src="/images/caracol-caana-temple.webp" alt="Caracol Maya ruins and inland Belize multi-day packages" class="hero-bg" />
+    <img src="/images/caracol-caana-temple.webp" alt="Caracol Mayan ruins and all-in-one Belize adventure packages" class="hero-bg" />
     <div class="container">
-      <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>Mainland Packages &amp; Estimator</span></div>
-      <span class="eyebrow" style="color: #f4b783;">Strictly Inland Belize Specialist · End-to-End Logistics</span>
-      <h1>All-In-One 3–5 Day Mainland Belize Packages</h1>
+      <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>3–5 Day Belize Packages</span></div>
+      <span class="eyebrow" style="color: #f4b783;">San Ignacio &amp; Inland Belize Specialists · Door-to-Door Private Care</span>
+      <h1>All-In-One 3–5 Day Belize Adventure Packages</h1>
       <p>
-        Let our family team handle your entire Cayo leg seamlessly: private BZE Airport / Water Taxi pickup, daily private tours (with all fees, lunch, water, gear &amp; towels included), and smooth private transfer to your next destination.
+        Let our family team handle your entire San Ignacio vacation from start to finish: private Belize Airport (BZE) or Water Taxi pickup, daily private excursions (all park fees, Belizean lunch, cold water, gear &amp; towels included), and smooth transfer to your next destination.
       </p>
     </div>
   </section>
@@ -26,10 +26,10 @@ import { SITE } from '../data/site';
   <section class="section">
     <div class="container">
       <div class="section-header">
-        <span class="eyebrow">Signature Multi-Day Mainland Bundles</span>
-        <h2>Door-to-Door Inland Itineraries (Tours + Private Transfers)</h2>
+        <span class="eyebrow">Signature Multi-Day Belize Bundles</span>
+        <h2>Door-to-Door Private Itineraries (Tours + Airport Transfers)</h2>
         <p class="lead">
-          Every package is 100% customizable around your flight times, San Ignacio hotel/lodge, and travel style—and automatically includes your <strong>{SITE.promoSavings} Direct Bundle Credit ({SITE.promoCode})</strong>.
+          Every itinerary is 100% tailored around your flight times, San Ignacio hotel or jungle lodge, and travel pace—and automatically includes your <strong>{SITE.promoSavings} Direct Booking Credit ({SITE.promoCode})</strong>.
         </p>
       </div>
 
@@ -74,7 +74,7 @@ import { SITE } from '../data/site';
                     <span class="price-value">${pkg.startingPriceUsd} <span class="price-unit">USD / person</span></span>
                   </div>
                   <button type="button" class="btn btn-primary" data-open-booking data-tour={pkg.id}>
-                    Customize &amp; Lock Rate
+                    Customize &amp; Get Quote
                   </button>
                 </div>
               </div>
@@ -89,10 +89,10 @@ import { SITE } from '../data/site';
   <section class="section section-stone" id="trip-builder">
     <div class="container">
       <div class="section-header centered">
-        <span class="eyebrow">Interactive Mainland Trip Builder</span>
-        <h2>Build &amp; Price Your Custom San Ignacio Itinerary in 60 Seconds</h2>
+        <span class="eyebrow">Interactive Belize Trip Builder</span>
+        <h2>Build &amp; Price Your Custom Belize Itinerary in 60 Seconds</h2>
         <p class="lead">
-          Check the tours and private transfers you want—our calculator uses our real flat transfer rates (1–4 guests + extra pax) and starting tour prices, applies your <strong>{SITE.promoCode} ($25–$50) Direct Bundle Credit</strong>, and sends your itinerary straight to Wilton.
+          Select the private tours and airport transfers you want—our live estimator calculates your transparent USD starting total, applies your <strong>{SITE.promoCode} ($25–$50) Direct Savings Credit</strong>, and sends your custom trip straight to our local San Ignacio team.
         </p>
       </div>
 
@@ -127,11 +127,11 @@ import { SITE } from '../data/site';
           <label style="display: flex; align-items: center; gap: 0.65rem; padding: 0.75rem 0.95rem; margin-bottom: 1.4rem; background: var(--emerald-100); border-radius: var(--radius-sm); cursor: pointer;">
             <input type="checkbox" id="est-zoo-addon" style="width: 18px; height: 18px; accent-color: var(--emerald-900);" />
             <span style="font-size: 0.88rem; color: var(--emerald-950);">
-              <strong>Add The Belize Zoo En-Route Stop (+$45 USD / person)</strong> — Entrance fees included!
+              <strong>Add The Belize Zoo Stop Along the Way (+$45 USD / person)</strong> — Entrance fees included!
             </span>
           </label>
 
-          <h3 style="margin-bottom: 0.75rem;">2. Select Your Private Inland Tours</h3>
+          <h3 style="margin-bottom: 0.75rem;">2. Select Your Private Belize Tours</h3>
           <div style="display: grid; gap: 0.6rem;" id="est-tour-list">
             {FLAGSHIP_TOURS.map((t, i) => (
               <label
@@ -159,7 +159,7 @@ import { SITE } from '../data/site';
 
         <aside class="sidebar-sticky">
           <div class="sidebar-card" style="background: var(--emerald-900); color: #ffffff; border-color: var(--emerald-900);">
-            <span class="eyebrow" style="color: #f4b783;">Your Instant Mainland Estimate</span>
+            <span class="eyebrow" style="color: #f4b783;">Your Instant Belize Trip Estimate</span>
             <h3 style="color: #ffffff; margin-bottom: 0.4rem;">Estimated Starting Total</h3>
             <div id="est-total-usd" style="font-family: var(--font-display); font-size: 2.35rem; font-weight: 700; line-height: 1.1;">
               From $620 USD
@@ -168,7 +168,7 @@ import { SITE } from '../data/site';
               Est. from $310 / person (2 guests)
             </div>
             <div id="est-savings-pill" style="margin-top: 0.85rem; padding: 0.55rem 0.8rem; border-radius: 6px; background: rgba(200, 86, 26, 0.95); font-size: 0.84rem; font-weight: 700;">
-              ✓ $50 DIRECTBELIZE Direct Bundle Credit Included!
+              ✓ $50 DIRECTBELIZE Direct Savings Credit Included!
             </div>
 
             <div style="margin: 1.25rem 0; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,0.18); font-size: 0.87rem;" id="est-summary-items">
@@ -177,14 +177,14 @@ import { SITE } from '../data/site';
 
             <div style="display: grid; gap: 0.65rem;">
               <button type="button" id="est-wa-btn" class="btn btn-whatsapp btn-block">
-                Send This Itinerary on WhatsApp
+                Get Exact Quote on WhatsApp
               </button>
               <a id="est-email-btn" href={`mailto:${SITE.email}`} class="btn btn-outline-light btn-block btn-sm">
-                Email Itinerary &amp; Request Card Link
+                Email My Itinerary &amp; Request Card Link
               </a>
             </div>
             <p style="font-size: 0.76rem; color: rgba(255,255,255,0.75); margin: 0.9rem 0 0;">
-              All tours include entrance fees, authentic Belizean lunch, bottled water &amp; gear/towels. ATM Cave requires advance pre-booking (50% refund upon cancellation).
+              All tours include park entrance fees, authentic Belizean lunch, cold bottled water &amp; gear/towels. ATM Cave requires advance pre-booking (50% refund upon cancellation).
             </p>
           </div>
         </aside>
@@ -286,7 +286,7 @@ import { SITE } from '../data/site';
         : '<div>Select at least one tour or transfer on the left to build your estimate.</div>';
 
       const msg = [
-        `Hi Wilton (CMATours)! Here is the custom inland Belize itinerary I built on toursinsanignacio.com:`,
+        `Hi CMATours team! Here is the custom Belize itinerary I built on toursinsanignacio.com:`,
         `• Group Size: ${guests >= 8 ? '7–8+ Guests' : guests + ' Guests'}`,
         ...lines,
         credit > 0 ? `• Direct Bundle Credit (DIRECTBELIZE): -$${credit} USD` : '',

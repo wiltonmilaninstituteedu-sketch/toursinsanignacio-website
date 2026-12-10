@@ -21,11 +21,11 @@ const faqs = [
   },
   {
     q: 'How much are private transfers from Belize International Airport (BZE) to San Ignacio?',
-    a: 'Private AC transfers between Philip Goldson International Airport (BZE) or the Belize City Water Taxi / Municipal Airport and San Ignacio & surroundings are $150 USD flat for 1–4 guests (+$15 USD per additional guest), vice versa. We also offer scenic private transfers from San Ignacio to Dangriga ($175), Hopkins ($200), and Placencia ($225) for 1–4 guests (+$25 per additional guest).',
+    a: 'Private A/C transfers between Philip Goldson International Airport (BZE) or the Belize City Water Taxi / Municipal Airport and San Ignacio & Cayo lodges are $150 USD flat for 1–4 guests (+$15 USD per additional guest), in either direction. We also run scenic private transfers between San Ignacio and Dangriga ($175), Hopkins ($200), and Placencia ($225) for 1–4 guests (+$25 per additional guest).',
   },
   {
     q: 'Can we visit The Belize Zoo on our airport transfer or with Cave Tubing?',
-    a: 'Yes! The Belize Zoo is offered exclusively as a $45 USD/person add-on paired with either our Cave Tubing tour or a private BZE Airport / Water Taxi transfer (all entrance fees included, and your luggage stays safely locked inside our AC vehicle).',
+    a: 'Yes! The Belize Zoo is offered exclusively as a $45 USD/person add-on paired with either our Cave Tubing tour or a private BZE Airport / Water Taxi transfer (all entrance fees included, and your luggage stays safely locked inside our A/C vehicle).',
   },
   {
     q: 'Can we swim during the Barton Creek Cave Canoeing tour?',
@@ -55,22 +55,22 @@ const faqSchema = {
   })),
 };
 
-const waFaq = buildWhatsAppUrl("Hi Wilton! I have a quick question about planning our San Ignacio Belize tours.");
+const waFaq = buildWhatsAppUrl("Hi CMATours team! I have a quick question about planning our San Ignacio, Belize tours.");
 ---
 
 <BaseLayout
   title="San Ignacio Belize Tour FAQs | ATM Cave, Pricing, Transfers & Safety | CMATours"
-  description="Answers to American travelers' top questions about booking private inland Belize tours from San Ignacio: pricing, inclusions, ATM Cave rules & 50% refund policy, BZE transfers, Tikal border fees, and safety."
+  description="Answers to American travelers' top questions about booking private Belize tours from San Ignacio: pricing, inclusions, ATM Cave rules & 50% refund policy, BZE transfers, Tikal border fees, and safety."
   canonicalPath="/faq/"
   schema={faqSchema}
 >
   <section class="page-hero">
-    <img src="/images/xunantunich-maya-ruins.webp" alt="Xunantunich Maya Ruins Belize FAQs" class="hero-bg" />
+    <img src="/images/xunantunich-maya-ruins.webp" alt="Xunantunich Mayan Ruins Belize FAQs" class="hero-bg" />
     <div class="container">
       <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>Belize Tour FAQs</span></div>
       <span class="eyebrow" style="color: #f4b783;">Honest Local Answers · Plan with Confidence</span>
       <h1>Frequently Asked Questions</h1>
-      <p>Everything American travelers ask before booking private San Ignacio tours, ATM Cave permits, Tikal cross-border day trips, and BZE Airport transfers.</p>
+      <p>Everything American travelers ask before booking private San Ignacio tours, ATM Cave permits, Tikal cross-border day trips, and Belize Airport (BZE) transfers.</p>
     </div>
   </section>
 
@@ -85,10 +85,10 @@ const waFaq = buildWhatsAppUrl("Hi Wilton! I have a quick question about plannin
 
       <div class="policy-callout emerald" style="margin-top: 2rem; text-align: center;">
         <h3 style="margin-bottom: 0.4rem;">Still Have a Question About Your Belize Dates?</h3>
-        <p style="margin-bottom: 1rem;">Message Wilton directly on WhatsApp—you'll talk to our local San Ignacio team, never a call center.</p>
+        <p style="margin-bottom: 1rem;">Chat directly with our local San Ignacio team on WhatsApp—real local guides, never a call center.</p>
         <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem;">
-          <a href={waFaq} target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">WhatsApp {SITE.phoneDisplay}</a>
-          <button type="button" class="btn btn-primary btn-sm" data-open-booking>Check Availability</button>
+          <a href={waFaq} target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">Chat on WhatsApp ({SITE.phoneDisplay})</a>
+          <button type="button" class="btn btn-primary btn-sm" data-open-booking>Book Your Tour</button>
         </div>
       </div>
     </div>

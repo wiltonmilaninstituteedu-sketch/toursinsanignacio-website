@@ -6,21 +6,21 @@ import { FLAGSHIP_TOURS, BELIZE_ZOO_ADDON } from '../../data/tours';
 import { SITE, buildWhatsAppUrl } from '../../data/site';
 
 const categories = ['All Tours', 'Maya Ruins', 'Caving & Underworld', 'Waterfalls & Adventure', 'Birding & Culture'];
-const waCustom = buildWhatsAppUrl("Hi Wilton! I'm browsing your private inland San Ignacio tours and want to put together a custom itinerary.");
+const waCustom = buildWhatsAppUrl("Hi CMATours team! I'm browsing your private Belize tours from San Ignacio and would love to put together a custom itinerary.");
 ---
 
 <BaseLayout
-  title="All 12 Private Tours in San Ignacio, Belize | Inland Cayo Rates | CMATours"
-  description="Browse all 12 private inland Belize tours from San Ignacio: Caracol, Barton Creek & Butterflies, Xunantunich & Cahal Pech, Cave Tubing & Zip Line, Tikal, Birding, ATM Cave, Crystal Cave, Pontoon Boat & more."
+  title="All 12 Private Belize Tours & Excursions from San Ignacio | CMATours"
+  description="Explore all 12 private Belize tours & excursions from San Ignacio: Caracol Mayan ruins, Barton Creek & Butterflies, Xunantunich, Cave Tubing & Zip Line, Tikal, Birding, ATM Cave, Crystal Cave & waterfalls. Park fees, lunch & water included."
   canonicalPath="/tours/"
 >
   <section class="page-hero">
-    <img src="/images/hero-river-valley-aerial.webp" alt="Cayo District jungle rivers and inland Belize tour landscape" class="hero-bg" />
+    <img src="/images/hero-river-valley-aerial.webp" alt="Cayo District jungle rivers and private Belize adventure tours from San Ignacio" class="hero-bg" />
     <div class="container">
-      <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>Private Inland Tours</span></div>
-      <h1>All 12 Private Inland Tours from San Ignacio, Belize</h1>
+      <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>Private Belize Tours</span></div>
+      <h1>All 12 Private Belize Tours &amp; Excursions from San Ignacio</h1>
       <p>
-        Every CMATours excursion includes all park entrance fees, authentic Belizean lunch, cold bottled water, caving equipment, and fresh towels for water activities—priced like regular shared tours.
+        Skip the crowded buses and hidden fees. Every excursion includes your own private A/C vehicle, licensed Belizean guide, park entrance fees, authentic Belizean lunch, cold bottled water, gear, and fresh towels—priced like a regular group tour.
       </p>
     </div>
   </section>
@@ -28,7 +28,7 @@ const waCustom = buildWhatsAppUrl("Hi Wilton! I'm browsing your private inland S
   <section class="section">
     <div class="container">
       <div class="policy-callout emerald" style="margin-top: 0; margin-bottom: 2rem;">
-        <strong>Honest Privacy Note on ATM Cave:</strong> Every tour below is <strong>100% private</strong> except <strong>ATM Cave</strong>, which requires advance pre-booking and runs with <strong>100% private round-trip transportation</strong> + a small capped group (max 6 guests) inside the cave per Belize Institute of Archaeology rules (50% refund upon cancellation).
+        <strong>Good to Know About ATM Cave:</strong> Every tour below is <strong>100% private</strong> except <strong>ATM Cave</strong>, which requires advance pre-booking and includes <strong>100% private round-trip transportation</strong> plus a small capped group (max 6 guests) inside the cave per Belize Institute of Archaeology rules (50% refund upon cancellation).
       </div>
 
       <div class="filter-bar" id="tour-filters" role="tablist" aria-label="Filter tours by category">
@@ -58,14 +58,14 @@ const waCustom = buildWhatsAppUrl("Hi Wilton! I'm browsing your private inland S
         <div class="grid-2" style="gap: 0; align-items: center;">
           <div class="card-media" style="aspect-ratio: auto; min-height: 260px;">
             <img src={BELIZE_ZOO_ADDON.image} alt="The Belize Zoo add-on stop with Cave Tubing or private BZE airport transfer" decoding="async" />
-            <span class="card-badge">+$45 USD / pp Add-On Only</span>
+            <span class="card-badge">+$45 USD / person Add-On</span>
           </div>
           <div class="card-body" style="padding: 1.85rem;">
-            <span class="eyebrow">Highway En-Route &amp; Cave Tubing Add-On</span>
+            <span class="eyebrow">Airport Transfer &amp; Cave Tubing Add-On</span>
             <h2 style="font-size: 1.65rem; margin-bottom: 0.5rem;">{BELIZE_ZOO_ADDON.name}</h2>
             <p>{BELIZE_ZOO_ADDON.summary}</p>
             <div style="display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 0.5rem;">
-              <a href="/belize-airport-transfers/" class="btn btn-primary btn-sm">Add to Private Transfer</a>
+              <a href="/belize-airport-transfers/" class="btn btn-primary btn-sm">Add to Airport Transfer</a>
               <a href="/tours/belize-cave-tubing-zipline-tour/" class="btn btn-outline btn-sm">Pair with Cave Tubing ($170)</a>
             </div>
           </div>
@@ -74,7 +74,7 @@ const waCustom = buildWhatsAppUrl("Hi Wilton! I'm browsing your private inland S
 
       <div style="text-align: center; margin-top: 2.25rem; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.85rem;">
         <a href="/packages/#trip-builder" class="btn btn-primary">Bundle 2+ Tours &amp; Save {SITE.promoSavings} ({SITE.promoCode})</a>
-        <a href={waCustom} target="_blank" rel="noopener" class="btn btn-whatsapp">Chat on WhatsApp for a Custom Combo</a>
+        <a href={waCustom} target="_blank" rel="noopener" class="btn btn-whatsapp">Get a Custom Quote on WhatsApp</a>
       </div>
     </div>
   </section>

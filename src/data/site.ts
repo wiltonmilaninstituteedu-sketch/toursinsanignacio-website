@@ -1,7 +1,7 @@
 export const SITE = {
   name: "Classic Maya Adventure Tours",
   shortName: "CMATours",
-  tagline: "Private Family-Guided Inland Belize Adventures — Priced Like Regular Tours",
+  tagline: "Private Family-Guided Belize Tours from San Ignacio — Priced Like Regular Group Tours",
   domain: "https://www.toursinsanignacio.com",
   email: "bookings@toursinsanignacio.com",
   fallbackEmail: "cmatours.bz@gmail.com",
@@ -19,8 +19,8 @@ export const SITE = {
     mapsUrl: "https://www.google.com/maps/search/?api=1&query=Classic+Maya+Adventure+Tours+87+George+Price+Highway+Santa+Elena+Belize",
   },
   hours: {
-    office: "Mon–Sat: 8:00 AM – 5:00 PM (CST)",
-    reservations: "Daily: 7:00 AM – 9:00 PM (WhatsApp & Email)",
+    office: "Mon–Sat: 8:00 AM – 5:00 PM (Belize / Central Time)",
+    reservations: "Daily: 7:00 AM – 9:00 PM (Fast WhatsApp & Email Replies)",
   },
   foundedYear: 2019,
   yearsExperience: "15+",
@@ -43,18 +43,18 @@ export const SITE = {
     googleReviewUrl: "https://www.google.com/maps/search/?api=1&query=Classic+Maya+Adventure+Tours+Santa+Elena+Belize",
   },
   universalInclusions: [
-    "All park & archaeological entrance fees included on every tour",
-    "Authentic Belizean lunch included on every tour",
-    "Cold bottled water always provided onboard",
-    "All caving helmets, headlamps & safety equipment included",
-    "Fresh towels included for every water, river, cave, or waterfall tour",
+    "All national park & Mayan ruins entrance fees included",
+    "Authentic, freshly prepared Belizean lunch included on every tour",
+    "Ice-cold bottled water provided throughout the day",
+    "All caving helmets, headlamps & safety gear included",
+    "Clean, fresh towels included for every river, cave, or waterfall stop",
   ],
   policies: {
-    deposit: "Pay in full or lock your dates with a 30% direct card deposit.",
-    standardCancel: "Free cancellation or rescheduling up to 48 hours before departure (72 hours for Tikal border logistics).",
-    atmCancel: "ATM Cave requires advance pre-booking and carries a 50% refund upon cancellation because certified ATM cave guides and permits are charged upfront once reserved.",
-    weatherGuarantee: "100% Weather & River-Closure Guarantee: If Belize's Institute of Archaeology closes a cave due to high water, you choose a free reschedule, tour swap, or full refund.",
-    privateRule: "Every CMATours inland excursion is 100% private (your own AC vehicle and local guide) — except ATM Cave, where round-trip transportation is 100% private and you join a small pre-booked cave group capped at 6 guests at the trailhead per park regulations.",
+    deposit: "Pay in full or reserve your dates with a 30% secure card deposit in USD.",
+    standardCancel: "Free cancellation or rescheduling up to 48 hours before your tour (72 hours for Tikal cross-border trips).",
+    atmCancel: "ATM Cave requires advance pre-booking and carries a 50% refund upon cancellation, as certified ATM cave guides and daily permits are paid upfront once reserved.",
+    weatherGuarantee: "100% Weather & Cave-Closure Guarantee: If Belize's Institute of Archaeology closes a cave for high water, you choose a free reschedule, tour swap, or full refund.",
+    privateRule: "Every CMATours excursion is 100% private (your own air-conditioned vehicle and dedicated licensed local guide) — except ATM Cave, where your round-trip hotel transportation stays 100% private and you join a small pre-booked cave group capped at 6 guests at the trailhead per park regulations.",
   },
 } as const;
 

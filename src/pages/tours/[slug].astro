@@ -15,7 +15,7 @@ const { tour } = Astro.props;
 const relatedTours = FLAGSHIP_TOURS.filter((t) => t.slug !== tour.slug).slice(0, 3);
 const cardUrl = tour.cardPaymentUrl || SITE.integrations.defaultCardPaymentUrl;
 const waUrl = buildWhatsAppUrl(
-  `Hi Wilton! I'm interested in booking "${tour.name}" (starting at $${tour.startingPriceUsd}/pp). Can you confirm availability and send a direct card payment link?`
+  `Hi CMATours team! I'm interested in booking "${tour.name}" (starting at $${tour.startingPriceUsd}/person). Can you confirm availability and send a direct card payment link?`
 );
 
 const tripSchema = {
@@ -186,20 +186,20 @@ const breadcrumbSchema = {
       <!-- Right Sticky Pricing & Direct Booking Sidebar -->
       <aside class="sidebar-sticky">
         <div class="sidebar-card">
-          <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem;">
+          <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap;">
             <div>
               <div class="price-label">Direct Prices Start At</div>
               <div class="price-value" style="font-size: 2rem;">
                 ${tour.startingPriceUsd} <span class="price-unit">USD / person</span>
               </div>
             </div>
-            <span style="font-size: 0.8rem; color: var(--terracotta); font-weight: 700;">
-              vs. ~${tour.otaTypicalUsd} on OTAs
+            <span style="font-size: 0.78rem; color: var(--terracotta); font-weight: 700;">
+              vs. ~${tour.otaTypicalUsd} on Viator / Booking Sites
             </span>
           </div>
 
           <p style="font-size: 0.85rem; color: var(--ink-600); margin: 0.5rem 0 0;">
-            All entrance fees, authentic Belizean lunch, cold bottled water &amp; caving/water gear included. Group &amp; combo options:
+            Zero hidden fees—park entrance fees, authentic Belizean lunch, cold bottled water &amp; gear/towels all included:
           </p>
 
           <ul class="tier-list">
@@ -221,15 +221,15 @@ const breadcrumbSchema = {
           <div style="display: grid; gap: 0.65rem;">
             {cardUrl ? (
               <a href={cardUrl} target="_blank" rel="noopener" class="btn btn-primary btn-block">
-                Book &amp; Pay Securely by Card
+                Book Your Tour &amp; Pay by Card
               </a>
             ) : (
               <button type="button" class="btn btn-primary btn-block" data-open-booking data-tour={tour.slug}>
-                Check Availability &amp; Request Card Link
+                Book Your Tour — Check Availability
               </button>
             )}
             <a href={waUrl} target="_blank" rel="noopener" class="btn btn-whatsapp btn-block">
-              WhatsApp Our Local Team (+501 673-8687)
+              Chat on WhatsApp (+501 673-8687)
             </a>
             <a href="/packages/#trip-builder" class="btn btn-outline btn-block btn-sm">
               Bundle 2+ Tours &amp; Save {SITE.promoSavings} ({SITE.promoCode})

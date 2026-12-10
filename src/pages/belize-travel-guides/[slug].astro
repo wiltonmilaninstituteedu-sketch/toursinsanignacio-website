@@ -13,7 +13,7 @@ export function getStaticPaths() {
 
 const { guide } = Astro.props;
 const otherGuides = TRAVEL_GUIDES.filter((g) => g.slug !== guide.slug).slice(0, 3);
-const waGuide = buildWhatsAppUrl(`Hi Wilton! I just read "${guide.title}" on your website and have a quick question about planning our San Ignacio trip.`);
+const waGuide = buildWhatsAppUrl(`Hi CMATours team! I just read "${guide.title}" on your website and have a quick question about planning our San Ignacio, Belize trip.`);
 
 const articleSchema = {
   '@context': 'https://schema.org',
@@ -70,7 +70,7 @@ const articleSchema = {
 
         <div class="policy-callout emerald" style="margin-top: 2.25rem;">
           <strong>Ready to experience this with a local Ixtecoc family guide?</strong><br />
-          Book directly on ToursInSanIgnacio.com for 100% private Cayo adventures at regular-tour rates (zero OTA commissions).
+          Book directly on ToursInSanIgnacio.com for 100% private Belize adventures at regular-tour rates (zero third-party booking markups).
           <div style="margin-top: 0.9rem; display: flex; flex-wrap: wrap; gap: 0.65rem;">
             <a href={`/tours/${guide.relatedTourSlug}/`} class="btn btn-primary btn-sm">{guide.relatedTourLabel}</a>
             <a href={waGuide} target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">Chat on WhatsApp</a>
