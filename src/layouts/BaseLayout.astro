@@ -26,11 +26,15 @@ const ogImageUrl = new URL(ogImage, SITE.domain).toString();
 const currentPath = Astro.url.pathname;
 
 const navLinks = [
+  { href: '/', label: 'Home' },
   { href: '/tours/', label: 'Tours' },
   { href: '/packages/', label: 'Packages' },
   { href: '/belize-airport-transfers/', label: 'Transfers' },
+  { href: '/group-tours-belize/', label: 'Groups' },
+  { href: '/reviews/', label: 'Reviews' },
   { href: '/belize-travel-guides/', label: 'Guides' },
-  { href: '/about/', label: 'About Us' },
+  { href: '/about/', label: 'About' },
+  { href: '/faq/', label: 'FAQs' },
   { href: '/contact/', label: 'Contact' },
 ];
 
@@ -72,7 +76,7 @@ const schemas = schema
   : [orgSchema];
 
 const quickWaHref = buildWhatsAppUrl(
-  "Hi Wilton! I'm planning an inland Belize trip to San Ignacio and would love to check private tour rates & availability."
+  "Hi CMATours team! I'm planning an inland Belize trip to San Ignacio and would love to check private tour rates & availability."
 );
 ---
 
@@ -111,7 +115,7 @@ const quickWaHref = buildWhatsAppUrl(
   <body>
     <!-- Main Sticky / Overlay Header -->
     <header class:list={['site-header', { 'overlay-hero': transparentHeader }]} id="site-header">
-      <div class="container header-inner">
+      <div class="container header-container header-inner">
         <a href="/" class="brand-link" aria-label="Classic Maya Adventure Tours Home">
           <img
             src="/images/cmatours-logo.png"
@@ -121,8 +125,8 @@ const quickWaHref = buildWhatsAppUrl(
             height="50"
           />
           <span class="brand-text">
-            <span class="brand-name">Classic Maya Adventure Tours</span>
-            <span class="brand-sub">San Ignacio · Belize</span>
+            <span class="brand-name">CMATours</span>
+            <span class="brand-sub">Classic Maya Adventure Tours</span>
           </span>
         </a>
 
@@ -130,7 +134,10 @@ const quickWaHref = buildWhatsAppUrl(
           {navLinks.map((link) => (
             <a
               href={link.href}
-              class:list={['nav-link', { active: currentPath.startsWith(link.href) }]}
+              class:list={[
+                'nav-link',
+                { active: link.href === '/' ? currentPath === '/' : currentPath.startsWith(link.href) },
+              ]}
             >
               {link.label}
             </a>
@@ -167,13 +174,9 @@ const quickWaHref = buildWhatsAppUrl(
           <strong style="font-family: var(--font-display); color: var(--emerald-950);">CMATours Menu</strong>
           <button type="button" class="close-btn" id="mobile-menu-close" aria-label="Close menu">&times;</button>
         </div>
-        <a href="/" class="mobile-nav-link">Home</a>
         {navLinks.map((link) => (
           <a href={link.href} class="mobile-nav-link">{link.label}</a>
         ))}
-        <a href="/reviews/" class="mobile-nav-link">5.0★ Guest Reviews</a>
-        <a href="/group-tours-belize/" class="mobile-nav-link">Private Group &amp; Family Tours</a>
-        <a href="/faq/" class="mobile-nav-link">FAQs</a>
         <a href="/free-belize-trip-planner/" class="mobile-nav-link">Free Belize Planner (PDF)</a>
         <a href="/terms/" class="mobile-nav-link">Policies &amp; Terms</a>
 
