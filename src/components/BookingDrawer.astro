@@ -150,7 +150,7 @@ const bookingOptions = [
           Check Live Availability &amp; Request Card Link
         </button>
         <button type="button" class="btn btn-whatsapp btn-block" id="bk-whatsapp-btn">
-          Confirm Instantly via WhatsApp (+501 673-8687)
+          Chat on WhatsApp (+501 673-8687)
         </button>
       </div>
 
@@ -203,11 +203,7 @@ const bookingOptions = [
         total = opt.baseFrom + extra * opt.extraPax;
         unitRate = total;
       } else {
-        if (opt.tiers && opt.tiers.length >= 3 && opt.id !== 'barton-creek-cave-butterfly-tour' && opt.id !== 'xunantunich-maya-ruins-tour' && opt.id !== 'belize-cave-tubing-zipline-tour' && opt.id !== 'belize-birding-tour-san-ignacio') {
-          if (guests <= 2) unitRate = opt.tiers[0].perPersonFrom;
-          else if (guests <= 4) unitRate = opt.tiers[1].perPersonFrom;
-          else unitRate = opt.tiers[2].perPersonFrom;
-        }
+        unitRate = opt.baseFrom;
         total = unitRate * guests;
       }
 
@@ -233,15 +229,15 @@ const bookingOptions = [
           ? `Custom 7+ group rate · Est. from $${s.total}`
           : `Est. from $${s.total} USD (${s.guests} guests)${s.credit ? ` incl. -$${s.credit} credit` : ''}`;
         policyNote.textContent = s.opt.id === 'atm-cave-tour-belize'
-          ? `Starting rate shown for ${s.guests} guests (drops to From $${s.opt.baseFrom}/pp for 5–6). ATM Cave requires advance pre-booking (100% private transport + max-6 cave group) with a 50% refund on cancellation.`
-          : `Prices start at $${s.opt.baseFrom}/pp (group & combo options vary). Includes all entrance fees, lunch, bottled water & gear/towels. Free 48-hr cancel (72 hrs Tikal).`;
+          ? `ATM Cave requires advance pre-booking (100% private transport + max-6 cave group) with a 50% refund upon cancellation. All fees, lunch, gear & towels included.`
+          : `Prices start at $${s.opt.baseFrom}/pp (group & solo/combo rates vary). Includes all entrance fees, authentic Belizean lunch, bottled water & gear/towels. Free 48-hr cancel (72 hrs Tikal).`;
       }
     }
 
     function buildSummaryMessage() {
       const s = getCurrentSelection();
       return [
-        `Hi Wilton (CMATours)! I'd like to check availability & request a direct card payment link:`,
+        `Hi CMATours team! I'd like to check availability & request a direct card payment link:`,
         `• Tour/Service: ${s.opt.label}`,
         `• Private Group Size: ${s.guests >= 7 ? '7+ Guests' : s.guests + ' Guests'}`,
         `• Start Date: ${dateInput?.value || 'Flexible'}`,

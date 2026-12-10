@@ -24,7 +24,14 @@ const { tour } = Astro.props;
     <h3 class="card-title">
       <a href={`/tours/${tour.slug}/`}>{tour.shortTitle}</a>
     </h3>
-    <p class="card-excerpt">{tour.tagline}</p>
+    <p class="card-excerpt">
+      {tour.tagline}
+      {tour.soloNote && (
+        <span style="display:block; margin-top:0.45rem; font-size:0.82rem; font-weight:700; color:var(--emerald-800);">
+          {tour.soloNote}
+        </span>
+      )}
+    </p>
     <div class="card-footer">
       <div class="price-block">
         <span class="price-label">Prices start at</span>

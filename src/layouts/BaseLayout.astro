@@ -171,6 +171,8 @@ const quickWaHref = buildWhatsAppUrl(
         {navLinks.map((link) => (
           <a href={link.href} class="mobile-nav-link">{link.label}</a>
         ))}
+        <a href="/reviews/" class="mobile-nav-link">5.0★ Guest Reviews</a>
+        <a href="/group-tours-belize/" class="mobile-nav-link">Private Group &amp; Family Tours</a>
         <a href="/faq/" class="mobile-nav-link">FAQs</a>
         <a href="/free-belize-trip-planner/" class="mobile-nav-link">Free Belize Planner (PDF)</a>
         <a href="/terms/" class="mobile-nav-link">Policies &amp; Terms</a>
@@ -180,7 +182,7 @@ const quickWaHref = buildWhatsAppUrl(
             Check Availability &amp; Book
           </button>
           <a href={quickWaHref} target="_blank" rel="noopener" class="btn btn-whatsapp btn-block">
-            WhatsApp Wilton ({SITE.phoneDisplay})
+            Chat on WhatsApp ({SITE.phoneDisplay})
           </a>
         </div>
       </div>
@@ -222,16 +224,17 @@ const quickWaHref = buildWhatsAppUrl(
             <h4 class="footer-heading">Company</h4>
             <ul class="footer-links">
               <li><a href="/about/">About Us &amp; Guides</a></li>
+              <li><a href="/reviews/">5.0★ Guest Reviews</a></li>
               <li><a href="/packages/">3–5 Day Packages</a></li>
+              <li><a href="/group-tours-belize/">Private Group Tours</a></li>
               <li><a href="/belize-airport-transfers/">Airport Transfers</a></li>
-              <li><a href="/belize-travel-guides/">Travel Guides</a></li>
-              <li><a href="/contact/">Contact Us</a></li>
             </ul>
           </div>
 
           <div>
             <h4 class="footer-heading">Support</h4>
             <ul class="footer-links">
+              <li><a href="/belize-travel-guides/">Belize Travel Guides</a></li>
               <li><a href="/faq/">Belize Tour FAQs</a></li>
               <li><a href="/free-belize-trip-planner/">Free Trip Planner PDF</a></li>
               <li><a href="/terms/">Cancellation Policies</a></li>
@@ -272,7 +275,7 @@ const quickWaHref = buildWhatsAppUrl(
     <!-- Sticky Mobile Bottom Action Bar -->
     <div class="mobile-sticky-bar" aria-label="Quick booking actions">
       <a href={quickWaHref} target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">
-        WhatsApp Wilton
+        Chat on WhatsApp
       </a>
       <button type="button" class="btn btn-primary btn-sm" data-open-booking>
         Check Availability

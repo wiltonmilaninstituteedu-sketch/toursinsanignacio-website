@@ -1,0 +1,130 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import LeadMagnetBanner from '../components/LeadMagnetBanner.astro';
+import { SITE, VERIFIED_REVIEWS, buildWhatsAppUrl } from '../data/site';
+import { FLAGSHIP_TOURS } from '../data/tours';
+
+const waReviewCta = buildWhatsAppUrl(
+  "Hi CMATours team! I just read your 5-star reviews and would love to plan our private San Ignacio tours."
+);
+
+// Gather unique tour-specific reviews across all tours
+const tourReviewGroups = FLAGSHIP_TOURS.filter((t) => t.reviews && t.reviews.length > 0).map((t) => ({
+  slug: t.slug,
+  tourName: t.shortTitle,
+  startingPriceUsd: t.startingPriceUsd,
+  reviews: t.reviews,
+}));
+---
+
+<BaseLayout
+  title="5.0★ Guest Reviews | Classic Maya Adventure Tours (CMATours) Belize"
+  description="Read verified 5-star TripAdvisor and Peek guest reviews for Classic Maya Adventure Tours in San Ignacio, Belize—covering Caracol, Barton Creek, Xunantunich, Cave Tubing, Birding & multi-day private tours."
+  canonicalPath="/reviews/"
+>
+  <section class="page-hero">
+    <img src="/images/tour-guests-maya-temple.webp" alt="Happy Classic Maya Adventure Tours guests in Belize" class="hero-bg" />
+    <div class="container">
+      <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>Guest Reviews</span></div>
+      <span class="eyebrow" style="color: #f4b783;">5.0 ★ Rated on TripAdvisor &amp; Peek · 15+ Years in Belize Tourism</span>
+      <h1>Verified 5-Star Reviews from Our Belize Guests</h1>
+      <p>
+        See why American couples, families, birders, and private groups consistently rate Damian, Agusto, Wilton, Joe (Jose), Darwin, Philip, Chiko &amp; Pedro 5 out of 5 stars.
+      </p>
+    </div>
+  </section>
+
+  <!-- Featured Overall Highlights -->
+  <section class="section">
+    <div class="container">
+      <div class="stats-strip" style="margin-bottom: 3rem;">
+        <div>
+          <div class="stat-value">5.0 ★</div>
+          <div class="stat-label">TripAdvisor Rating</div>
+        </div>
+        <div>
+          <div class="stat-value">100%</div>
+          <div class="stat-label">Private Tours (Except ATM Max-6)</div>
+        </div>
+        <div>
+          <div class="stat-value">15+ Yrs</div>
+          <div class="stat-label">Belize Guiding Experience</div>
+        </div>
+        <div>
+          <div class="stat-value">BTB</div>
+          <div class="stat-label">Gold Standard Certified</div>
+        </div>
+      </div>
+
+      <div class="section-header">
+        <span class="eyebrow">Featured Verified Testimonials</span>
+        <h2>What Travelers Say About Touring Directly with CMATours</h2>
+      </div>
+
+      <div class="grid-3">
+        {VERIFIED_REVIEWS.map((rev) => (
+          <blockquote class="review-card" style="margin: 0;">
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="review-quote" style="margin-top: 0.6rem;">&ldquo;{rev.quote}&rdquo;</p>
+            </div>
+            <div style="border-top: 1px solid var(--border-subtle); padding-top: 0.75rem;">
+              <div class="review-author">{rev.author}</div>
+              <div class="review-source">{rev.tour} · {rev.source}</div>
+            </div>
+          </blockquote>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Organized by Exact Tour -->
+  <section class="section section-stone">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Browse Feedback by Excursion</span>
+        <h2>Tour-Specific Guest Reviews</h2>
+        <p class="lead">Click any tour to view its full itinerary, starting-at USD pricing, and inclusions.</p>
+      </div>
+
+      <div class="grid-2">
+        {tourReviewGroups.map((grp) => (
+          <div class="value-box" style="display: flex; flex-direction: column; justify-content: space-between; gap: 1rem;">
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 0.75rem; margin-bottom: 0.75rem;">
+                <h3 style="margin: 0; font-size: 1.2rem;">
+                  <a href={`/tours/${grp.slug}/`} style="text-decoration: underline;">{grp.tourName}</a>
+                </h3>
+                <span style="font-weight: 700; font-size: 0.85rem; color: var(--terracotta); white-space: nowrap;">From ${grp.startingPriceUsd}/pp</span>
+              </div>
+              {grp.reviews.map((r) => (
+                <div style="padding-top: 0.65rem; border-top: 1px solid var(--border-subtle); margin-top: 0.65rem;">
+                  <div class="stars" style="font-size: 0.88rem;">★★★★★</div>
+                  <p style="font-size: 0.92rem; margin: 0.35rem 0;">&ldquo;{r.quote}&rdquo;</p>
+                  <div style="font-size: 0.78rem; color: var(--ink-600);"><strong>{r.author}</strong> · {r.source}</div>
+                </div>
+              ))}
+            </div>
+            <div>
+              <a href={`/tours/${grp.slug}/`} class="btn btn-outline btn-sm">View {grp.tourName} &rarr;</a>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <!-- Leave a Review Box (Helps Grow 3 -> 50+ Google Reviews!) -->
+      <div class="policy-callout emerald" style="margin-top: 3rem; text-align: center; padding: 1.75rem;">
+        <h3 style="margin-bottom: 0.4rem;">Recently Toured with Us in San Ignacio?</h3>
+        <p style="margin-bottom: 1.1rem; max-width: 640px; margin-left: auto; margin-right: auto;">
+          As a locally owned Belize family business, your 30-second Google or TripAdvisor review helps American travelers find us directly instead of big commission booking sites. Thank you!
+        </p>
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem;">
+          <a href={SITE.integrations.googleReviewUrl} target="_blank" rel="noopener" class="btn btn-primary btn-sm">Leave a Google Review</a>
+          <a href={waReviewCta} target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">Chat on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <LeadMagnetBanner compact={true} />
+</BaseLayout>

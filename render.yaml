@@ -67,11 +67,41 @@ services:
         source: /thingstodo-belize-tours/iguana-exhibit-
         destination: /tours/san-ignacio-culture-chocolate-tour/
       - type: redirect
+        source: /thingstodo-belize-tours/birding-
+        destination: /tours/belize-birding-tour-san-ignacio/
+      - type: redirect
+        source: /thingstodo-belize-tours/horse-back-riding-
+        destination: /tours/horseback-riding-xunantunich-belize/
+      - type: redirect
+        source: /thingstodo-belize-tours/pontoon-boat-river-tour-
+        destination: /tours/pontoon-boat-river-tour-belize/
+      - type: redirect
         source: /thingstodo-belize-tours/shuttles-
         destination: /belize-airport-transfers/
       - type: redirect
+        source: /thingstodo-belize-tours/belize-zoo
+        destination: /belize-travel-guides/visiting-the-belize-zoo-en-route-guide/
+      - type: redirect
         source: /thingstodo-belize-tours/*
         destination: /tours/
+      - type: redirect
+        source: /post/san-ignacio-market-a-shopping-spree-in-belize
+        destination: /belize-travel-guides/san-ignacio-farmers-market-guide/
+      - type: redirect
+        source: /post/foods-and-drinks-in-belize
+        destination: /belize-travel-guides/traditional-foods-and-drinks-in-belize/
+      - type: redirect
+        source: /post/belize-packing-checklist
+        destination: /belize-travel-guides/belize-packing-checklist-san-ignacio/
+      - type: redirect
+        source: /post/visiting-the-belize-zoo
+        destination: /belize-travel-guides/visiting-the-belize-zoo-en-route-guide/
+      - type: redirect
+        source: /post/san-ignacio-belize-central-america
+        destination: /belize-travel-guides/best-things-to-do-in-san-ignacio-belize/
+      - type: redirect
+        source: /post/belize-travel-guide-10-fascinating-facts-you-need-to-know-before-you-go
+        destination: /belize-travel-guides/10-things-americans-must-know-before-visiting-belize/
       - type: redirect
         source: /post/*
         destination: /belize-travel-guides/

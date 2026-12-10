@@ -1,0 +1,88 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE, buildWhatsAppUrl } from '../data/site';
+
+const waGroup = buildWhatsAppUrl(
+  "Hi CMATours team! We're planning a private group / family trip to San Ignacio, Belize (5+ guests) and would love a custom group quote."
+);
+---
+
+<BaseLayout
+  title="Private Group & Family Reunion Tours in San Ignacio, Belize | CMATours"
+  description="Planning a Belize family reunion, friend trip, or birding club (5–14+ guests)? Enjoy 100% private inland tours, flat-rate BZE transfers ($150 1–4 + $15/extra pax) & custom group discounts."
+  canonicalPath="/group-tours-belize/"
+>
+  <section class="page-hero">
+    <img src="/images/cave-tubing-river-group.webp" alt="Private group and family reunion adventure in San Ignacio Belize" class="hero-bg" />
+    <div class="container">
+      <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>Private Group &amp; Family Tours</span></div>
+      <span class="eyebrow" style="color: #f4b783;">Multi-Gen Families · Friend Groups · Birding Clubs · Retreats (5–14+ Guests)</span>
+      <h1>Private Group &amp; Family Reunion Tours in San Ignacio</h1>
+      <p>
+        Traveling with 5 to 14+ guests? Stop paying inflated per-person OTA prices or splitting your group across separate vans. Our local Cayo fleet and full roster of 8 licensed guides keep your entire group together—with custom group rates and zero middleman fees.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-3" style="margin-bottom: 3rem;">
+        <div class="value-box">
+          <div class="value-num">Save Big</div>
+          <h4>Custom Group Tour Rates</h4>
+          <p style="margin: 0; font-size: 0.92rem;">
+            Group rates drop compared to small-party pricing—plus unlock automatic <strong>{SITE.promoSavings} Direct Bundle Credits ({SITE.promoCode})</strong> when booking 2+ days or airport transfers.
+          </p>
+        </div>
+        <div class="value-box">
+          <div class="value-num">$150 + $15</div>
+          <h4>Unbeatable Group Transfers</h4>
+          <p style="margin: 0; font-size: 0.92rem;">
+            BZE Airport / Water Taxi ↔ San Ignacio is just <strong>$150 USD for the first 4 guests + $15 per extra guest</strong>! For a group of 8, that's only ~$26/person—half the cost of shared shuttles.
+          </p>
+        </div>
+        <div class="value-box">
+          <div class="value-num">All Ages</div>
+          <h4>Tailored Multi-Gen Pacing</h4>
+          <p style="margin: 0; font-size: 0.92rem;">
+            Kids ages 6+, active teens, and grandparents together? Mix low-impact favorites (Barton Creek Cave, Pontoon Boat, Xunantunich, Belize Zoo) with adventure days (Caracol, Cave Tubing &amp; Zip Line, ATM Cave).
+          </p>
+        </div>
+      </div>
+
+      <div class="grid-2" style="align-items: center; gap: 2.5rem;">
+        <div>
+          <span class="eyebrow">Every Detail Handled End-to-End</span>
+          <h2>What&rsquo;s Included for Your Private Group</h2>
+          <ul class="check-list">
+            <li>Private spacious air-conditioned vans / 4x4s keeping your group together</li>
+            <li>Dedicated licensed local Belizean guides (Damian, Agusto, Wilton, Joe/Jose, Darwin, Philip + certified ATM specialists Chiko &amp; Pedro)</li>
+            <li>All archaeological &amp; park entrance fees included on every excursion</li>
+            <li>Authentic Belizean lunches (dietary preferences accommodated!) &amp; cold bottled water</li>
+            <li>All caving equipment &amp; fresh towels for every river, cave, or waterfall stop</li>
+            <li>One simple direct card payment link or split-deposit coordination</li>
+          </ul>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem;">
+            <a href={waGroup} target="_blank" rel="noopener" class="btn btn-whatsapp">Chat on WhatsApp for Group Quote</a>
+            <a href="/packages/#trip-builder" class="btn btn-primary">Estimate Your Group Itinerary</a>
+          </div>
+        </div>
+
+        <div class="sidebar-card">
+          <span class="eyebrow">Real Group Transfer Savings Example</span>
+          <h3 style="margin-bottom: 0.75rem;">Private BZE ↔ San Ignacio Cost per Person</h3>
+          <ul class="tier-list" style="margin-top: 0;">
+            <li class="tier-row"><span><strong>4 Guests</strong> ($150 flat)</span><strong>$37.50 / person</strong></li>
+            <li class="tier-row"><span><strong>6 Guests</strong> ($150 + 2 × $15 = $180)</span><strong>$30.00 / person</strong></li>
+            <li class="tier-row"><span><strong>8 Guests</strong> ($150 + 4 × $15 = $210)</span><strong>$26.25 / person</strong></li>
+            <li class="tier-row"><span><strong>10 Guests</strong> ($150 + 6 × $15 = $240)</span><strong>$24.00 / person</strong></li>
+          </ul>
+          <p style="font-size: 0.84rem; color: var(--ink-600); margin-bottom: 1rem;">
+            Add The Belize Zoo en route for just <strong>+$45 USD/person</strong> (all entrance fees included, luggage safely locked in our private AC van!).
+          </p>
+          <a href="/contact/" class="btn btn-emerald btn-block btn-sm">Request Your Custom Group Proposal &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

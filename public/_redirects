@@ -20,7 +20,7 @@
 /blog/ /belize-travel-guides/ 301
 /blog/* /belize-travel-guides/ 301
 
-# Legacy Wix Dynamic Tour Pages (Mapped 1-to-1 to Dedicated SEO Pages; Rappelling removed -> /tours/)
+# Legacy Wix Dynamic Tour Pages (1-to-1 Mapped; Rappelling removed -> /tours/)
 /thingstodo-belize-tours/atm-cave- /tours/atm-cave-tour-belize/ 301
 /thingstodo-belize-tours/atm-cave /tours/atm-cave-tour-belize/ 301
 /thingstodo-belize-tours/caracol- /tours/caracol-maya-ruins-tour/ 301
@@ -38,15 +38,19 @@
 /thingstodo-belize-tours/horse-back-riding- /tours/horseback-riding-xunantunich-belize/ 301
 /thingstodo-belize-tours/pontoon-boat-river-tour- /tours/pontoon-boat-river-tour-belize/ 301
 /thingstodo-belize-tours/shuttles- /belize-airport-transfers/ 301
-/thingstodo-belize-tours/belize-zoo /belize-airport-transfers/ 301
+/thingstodo-belize-tours/belize-zoo /belize-travel-guides/visiting-the-belize-zoo-en-route-guide/ 301
 /thingstodo-belize-tours/rappelling- /tours/ 301
 /thingstodo-belize-tours/* /tours/ 301
 
-# Legacy Wix Blog Posts
+# Legacy Wix Blog Posts (1-to-1 Mapped to Upgraded 2026 Guides!)
 /post/how-to-get-to-san-ignacio-from-philip-goldson-international-airport /belize-travel-guides/how-to-get-from-belize-airport-to-san-ignacio/ 301
 /post/tikal-national-park-in-guatemala /belize-travel-guides/tikal-day-trip-from-san-ignacio-border-guide/ 301
 /post/explore-the-top-3-ancient-maya-ruins-in-cayo-belize /belize-travel-guides/caracol-vs-xunantunich-belize-maya-ruins/ 301
 /post/tips-for-planning-the-perfect-vacation-in-belize /belize-travel-guides/ultimate-3-to-5-day-san-ignacio-belize-itinerary/ 301
-/post/belize-packing-checklist /belize-travel-guides/atm-cave-belize-complete-guide-rules-footwear/ 301
-/post/san-ignacio-market-a-shopping-spree-in-belize /tours/san-ignacio-culture-chocolate-tour/ 301
+/post/san-ignacio-market-a-shopping-spree-in-belize /belize-travel-guides/san-ignacio-farmers-market-guide/ 301
+/post/foods-and-drinks-in-belize /belize-travel-guides/traditional-foods-and-drinks-in-belize/ 301
+/post/belize-packing-checklist /belize-travel-guides/belize-packing-checklist-san-ignacio/ 301
+/post/visiting-the-belize-zoo /belize-travel-guides/visiting-the-belize-zoo-en-route-guide/ 301
+/post/san-ignacio-belize-central-america /belize-travel-guides/best-things-to-do-in-san-ignacio-belize/ 301
+/post/belize-travel-guide-10-fascinating-facts-you-need-to-know-before-you-go /belize-travel-guides/10-things-americans-must-know-before-visiting-belize/ 301
 /post/* /belize-travel-guides/ 301

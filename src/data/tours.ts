@@ -28,6 +28,7 @@ export interface TourItem {
   privacyNote: string;
   cancellationNote: string;
   startingPriceUsd: number;
+  soloNote?: string;
   otaTypicalUsd: number;
   priceTiers: PriceTier[];
   duration: string;
@@ -48,11 +49,23 @@ export interface TourItem {
   whatToBring: string[];
   faqs: TourFAQ[];
   reviews: TourReview[];
-  // Paste an individual direct card payment link here (Stripe, PayPal, Fygaro, WiPay, etc.) to override SITE.integrations.defaultCardPaymentUrl
   cardPaymentUrl?: string;
 }
 
-// Ordered strictly by owner's Most-Booked priority first (1–6), followed by all remaining inland tours (12 total; Rappelling removed; Belize Zoo is a +$45/pp Transfer/Cave Tubing add-on).
+// Ordered strictly by owner's Most-Booked priority (1–6) followed by all remaining inland tours (12 dedicated pages).
+// Prices verified 100% against owner's submitted sheet:
+// 1. Caracol + Rio Frio Cave & Rio On Pools: From $145/pp
+// 2. Barton Creek & Green Hills Butterfly Package: From $145/pp (Barton Creek solo: From $115/pp)
+// 3. Xunantunich & Cahal Pech ("Maya Day"): From $145/pp (Xunantunich solo: $95 · Cahal Pech solo: $90)
+// 4. Cave Tubing & Zip Lining (Full Day): From $170/pp (Cave Tubing solo: $125 · Zip Line +$45 · Belize Zoo +$45)
+// 5. Tikal in Guatemala: From $165/pp
+// 6. Birding Tour: From $95/pp (depends on locations & hours)
+// 7. ATM Cave: From $160/pp (Private transport + max-6 pre-booked cave group · 50% refund cancellation)
+// 8. Crystal Cave: From $135/pp
+// 9. San Ignacio Day (Iguana / Culture / Chocolate): From $115/pp
+// 10. Pontoon Boat River Tour: From $135/pp
+// 11. Horseback Riding: From $115/pp
+// 12. Mountain Pine Ridge Waterfalls: From $110/pp
 export const FLAGSHIP_TOURS: TourItem[] = [
   {
     slug: "caracol-maya-ruins-tour",
@@ -67,9 +80,8 @@ export const FLAGSHIP_TOURS: TourItem[] = [
     startingPriceUsd: 145,
     otaTypicalUsd: 195,
     priceTiers: [
-      { label: "Couples / 2 Guests", guests: "2", perPersonFrom: 165, note: "100% private AC 4x4, lunch & all fees included" },
-      { label: "Small Private Group", guests: "3–4", perPersonFrom: 155, note: "100% private AC 4x4, lunch & all fees included" },
-      { label: "Private Family / Group", guests: "5+", perPersonFrom: 145, note: "Best per-person private group value" },
+      { label: "Standard Private Rate (2–4 Guests)", guests: "2–4", perPersonFrom: 145, note: "All fees, lunch, bottled water & towels included" },
+      { label: "Private Groups (5+ Guests)", guests: "5+", perPersonFrom: 145, note: "Custom private group discounts available on request" },
     ],
     duration: "8–9 Hours (Full Day)",
     departureTime: "7:30 AM",
@@ -156,12 +168,12 @@ export const FLAGSHIP_TOURS: TourItem[] = [
     privacyNote:
       "100% private AC transport, personal guide steering your canoe inside Barton Creek Cave, optional refreshing creek swim break (towels provided!), and Green Hills Butterfly Ranch.",
     cancellationNote: "Free cancellation or rescheduling up to 48 hours before departure + 100% Weather/River-Closure Guarantee.",
-    startingPriceUsd: 115,
-    otaTypicalUsd: 165,
+    startingPriceUsd: 145,
+    soloNote: "Barton Creek Cave solo starts at $115/pp",
+    otaTypicalUsd: 185,
     priceTiers: [
-      { label: "Barton Creek Cave Only (2–4+ Guests)", guests: "2+", perPersonFrom: 115, note: "Includes entrance fees, lunch, gear, towels & swim break" },
-      { label: "Barton Creek + Green Hills Package", guests: "2–4+", perPersonFrom: 145, note: "Complete combo package — lunch, fees & towels included!" },
-      { label: "Private Family / Group (5+ Guests)", guests: "5+", perPersonFrom: 115, note: "Custom group savings available for larger parties" },
+      { label: "Barton Creek & Green Hills Package (Full Day)", guests: "2+", perPersonFrom: 145, note: "Includes cave, Butterfly Ranch, lunch, fees, towels & swim break" },
+      { label: "Barton Creek Cave Canoeing Only", guests: "2+", perPersonFrom: 115, note: "Includes entrance fees, lunch, gear, towels & optional swim break" },
     ],
     duration: "5–6 Hours (Combo Package) · 4 Hours (Cave Only)",
     departureTime: "8:30 AM or 1:00 PM",
@@ -176,18 +188,18 @@ export const FLAGSHIP_TOURS: TourItem[] = [
     imageAlt: "Private canoeing inside Barton Creek Cave paired with Green Hills Butterfly Ranch in Belize",
     metaTitle: "Private Barton Creek Cave & Green Hills Butterfly Ranch | $145 Package | CMATours",
     metaDescription:
-      "Glide by canoe through ancient Maya chambers at Barton Creek Cave (from $115) or book our signature Barton Creek & Green Hills Butterfly Ranch package ($145, lunch, fees & towels included).",
-    tagline: "Glide silently by canoe through a mile of ancient Maya cave chambers—with an optional creek swim break and Belize's Blue Morpho butterfly sanctuary.",
+      "Book our signature Barton Creek Cave & Green Hills Butterfly Ranch package ($145 USD, lunch, fees & towels included)—or Barton Creek Cave solo from $115 USD with optional creek swim break.",
+    tagline: "Glide silently by canoe through ancient Maya cave chambers with an optional creek swim break, paired with Belize's Blue Morpho butterfly sanctuary.",
     overview: [
       "Want to experience the awe of Belize's ancient Mayan caves without strenuous hiking or tight crawls? Barton Creek Cave is pure magic. Your scenic drive winds right through the traditional horse-and-buggy Mennonite community of Upper Barton Creek before arriving at an emerald jungle creek.",
-      "Your private guide steers your canoe a full mile inside the subterranean river with high-powered spotlights illuminating towering stalactites and ceremonial pottery ledges. Guests can also take a refreshing swim break in the crystal-clear creek either before or after the cave paddle (fresh towels included!). Upgrade to our signature $145 Barton Creek & Green Hills Butterfly Ranch package—complete with all entrance fees, authentic Belizean lunch, and cold water.",
+      "Your private guide steers your canoe a full mile inside the subterranean river with high-powered spotlights illuminating towering stalactites and ceremonial pottery ledges. Guests can also take a refreshing swim break in the crystal-clear creek either before or after the cave paddle (fresh towels included!). Our signature Barton Creek & Green Hills Butterfly Ranch package is $145 USD/person (or $115 USD/person for Barton Creek Cave solo)—always including entrance fees, authentic Belizean lunch, and cold bottled water.",
     ],
     highlights: [
+      "Signature $145 Package: Barton Creek Cave + Green Hills Butterfly Ranch with lunch & fees included",
+      "Barton Creek Cave standalone also available starting at $115/pp",
       "Zero strenuous hiking—ideal for families, couples, seniors & photography lovers (cameras allowed!)",
-      "Scenic drive through an authentic traditional Mennonite farming village",
       "Take a refreshing swim break in the clear creek either before or after your cave canoe tour (towels provided!)",
-      "Signature $145 Package adds Green Hills Butterfly Ranch (30+ native species & wild hummingbirds)",
-      "All entrance fees, canoe/headlamp gear, authentic Belizean lunch & bottled water included",
+      "Scenic drive through an authentic traditional Mennonite farming village",
     ],
     itinerary: [
       { time: "8:30 AM", title: "Scenic Mennonite Community Drive", detail: "Depart San Ignacio past rolling green pastures and horse-drawn buggies in Upper Barton Creek." },
@@ -213,8 +225,8 @@ export const FLAGSHIP_TOURS: TourItem[] = [
         answer: "Yes! Guests are welcome to take a short, refreshing swim break in the clear creek either right before or after paddling inside the cave—and we always bring fresh towels for you.",
       },
       {
-        question: "What is the price difference between Barton Creek alone vs. the Butterfly Ranch package?",
-        answer: "Barton Creek Cave standalone starts at $115 USD/person, while our most popular Barton Creek & Green Hills Butterfly Ranch full package starts at $145 USD/person—with all entrance fees, lunch, water, equipment, and towels included.",
+        question: "What is the price for Barton Creek alone vs. with Green Hills Butterfly Ranch?",
+        answer: "Our complete Barton Creek Cave & Green Hills Butterfly Ranch package is $145 USD/person (lunch, all entrance fees, gear & towels included). Barton Creek Cave standalone starts at $115 USD/person.",
       },
     ],
     reviews: [
@@ -235,21 +247,22 @@ export const FLAGSHIP_TOURS: TourItem[] = [
   {
     slug: "xunantunich-maya-ruins-tour",
     name: "Private Xunantunich & Cahal Pech Maya Ruins ('Maya Day' Package)",
-    shortTitle: "Xunantunich & Cahal Pech",
+    shortTitle: "Xunantunich & Cahal Pech (Maya Day)",
     category: "Maya Ruins",
     mostBookedRank: 3,
     privacyBadge: "100% Private · #3 Most Booked",
     privacyNote:
-      "100% private local guide and AC vehicle. Book Xunantunich standalone (from $95/pp), Cahal Pech standalone (from $90/pp), or combine both into our signature 'Maya Day' Package ($145/pp, lunch & all fees included!).",
+      "100% private local guide and AC vehicle. Our signature 'Maya Day' combo (Xunantunich + Cahal Pech) starts at $145/pp with lunch & all fees included—or book Xunantunich solo from $95/pp or Cahal Pech solo from $90/pp.",
     cancellationNote: "Free cancellation or rescheduling up to 48 hours before departure.",
-    startingPriceUsd: 95,
-    otaTypicalUsd: 165,
+    startingPriceUsd: 145,
+    soloNote: "Xunantunich solo from $95 · Cahal Pech solo from $90",
+    otaTypicalUsd: 185,
     priceTiers: [
-      { label: "Xunantunich Standalone", guests: "2+", perPersonFrom: 95, note: "Includes entrance fees, lunch & bottled water" },
-      { label: "Cahal Pech Standalone", guests: "2+", perPersonFrom: 90, note: "Mainly sold as combo with Xunantunich" },
-      { label: "'Maya Day' Combo (Xunantunich + Cahal Pech)", guests: "2+", perPersonFrom: 145, note: "Our signature 2-ruin package — lunch & all fees included!" },
+      { label: "'Maya Day' Package (Xunantunich + Cahal Pech)", guests: "2+", perPersonFrom: 145, note: "Signature 2-ruin combo — lunch, all fees & water included!" },
+      { label: "Xunantunich Maya Ruins Only", guests: "2+", perPersonFrom: 95, note: "Includes entrance fees, lunch & bottled water" },
+      { label: "Cahal Pech Maya Ruins Only", guests: "2+", perPersonFrom: 90, note: "Mainly booked as our $145 combo with Xunantunich" },
     ],
-    duration: "4 Hours (Single Ruin) · 6 Hours (Maya Day Combo)",
+    duration: "6 Hours (Maya Day Combo) · 4 Hours (Single Ruin)",
     departureTime: "8:00 AM or 1:00 PM (Flexible)",
     difficulty: "Easy",
     pickupArea: "San Ignacio / Santa Elena (15 minutes away)",
@@ -260,19 +273,19 @@ export const FLAGSHIP_TOURS: TourItem[] = [
       "/images/cahal-pech-maya-ruins.webp",
     ],
     imageAlt: "El Castillo pyramid at Xunantunich and hilltop palaces of Cahal Pech Maya Ruins Belize",
-    metaTitle: "Private Xunantunich & Cahal Pech Maya Ruins Tour | San Ignacio Belize",
+    metaTitle: "Private Xunantunich & Cahal Pech Maya Ruins ('Maya Day' $145) | CMATours",
     metaDescription:
-      "Cross the hand-cranked Mopan River ferry to climb El Castillo at Xunantunich (from $95) or book our signature Maya Day combo with Cahal Pech ($145, lunch & fees included).",
+      "Cross the hand-cranked Mopan River ferry to Xunantunich & explore Cahal Pech on our $145 'Maya Day' package (lunch & fees included), or visit Xunantunich solo from $95 USD.",
     tagline: "Cross a hand-cranked river ferry to climb 130-foot El Castillo at Xunantunich, then wander the shaded royal hilltop courtyards of Cahal Pech.",
     overview: [
       "Perched high above the Mopan River just 15 minutes from San Ignacio, Xunantunich ('Maiden of the Rock') begins with a charming crossing on Belize's historic hand-cranked wooden ferry before ascending into ancient plazas crowned by 130-foot El Castillo and its iconic carved stucco astronomical friezes.",
-      "While you can visit Xunantunich ($95/pp) or hilltop Cahal Pech ($90/pp) individually, most travelers pair both into our signature $145 'Maya Day' Private Package—tracing 2,000+ years of Maya architecture from Pre-Classic royal courtyards at Cahal Pech to Classic-era hilltop grandeur at Xunantunich, complete with all entrance fees, authentic Belizean lunch, and cold bottled water.",
+      "While you can visit Xunantunich ($95/pp) or hilltop Cahal Pech ($90/pp) individually, Cahal Pech is mainly booked alongside Xunantunich in our signature $145 USD 'Maya Day' Private Package—tracing 2,000+ years of Maya history in one unhurried day with all entrance fees, authentic Belizean lunch, and cold bottled water included.",
     ],
     highlights: [
+      "Signature $145 'Maya Day' Package: Xunantunich + Cahal Pech with lunch & all fees included",
       "Cross the iconic hand-cranked Mopan River cable ferry in San Jose Succotz",
       "Climb El Castillo (130 ft) for sweeping 360° views across Belize and Guatemala",
-      "Pair with Cahal Pech ('Maya Day' Package — $145/pp) to experience two contrasting Maya cities in one relaxed day",
-      "Authentic Belizean lunch, all archaeological site entrance fees & cold bottled water included",
+      "Solo options available: Xunantunich from $95/pp · Cahal Pech from $90/pp",
       "Flexible morning or afternoon departures tailored to your schedule",
     ],
     itinerary: [
@@ -292,7 +305,7 @@ export const FLAGSHIP_TOURS: TourItem[] = [
     faqs: [
       {
         question: "Should we book Cahal Pech by itself or as the 'Maya Day' combo with Xunantunich?",
-        answer: "We highly recommend combining them into our $145 'Maya Day' package! Because Cahal Pech is right in San Ignacio and Xunantunich is only 15 minutes away, pairing both with lunch gives you two completely different Maya eras in one effortless day.",
+        answer: "We recommend combining them into our $145 'Maya Day' package! Because Cahal Pech is right in San Ignacio and Xunantunich is only 15 minutes away, pairing both with lunch gives you two contrasting Maya eras in one effortless day.",
       },
     ],
     reviews: [
@@ -313,21 +326,22 @@ export const FLAGSHIP_TOURS: TourItem[] = [
   {
     slug: "belize-cave-tubing-zipline-tour",
     name: "Private Belize Cave Tubing & Rainforest Zip Lining (Full-Day Activity)",
-    shortTitle: "Cave Tubing & Zip Lining",
+    shortTitle: "Cave Tubing & Zip Lining (Full Day)",
     category: "Caving & Underworld",
     mostBookedRank: 4,
     privacyBadge: "100% Private · #4 Most Booked",
     privacyNote:
-      "100% private guide & AC vehicle—never tied into a 20-person cruise-ship chain! Book Cave Tubing standalone (from $125/pp) or add Zip Lining (+$45/pp) or Belize Zoo (+$45/pp) for an epic full day.",
+      "100% private guide & AC vehicle—never tied into a 20-person cruise-ship chain! Full-day Cave Tubing ($125) + Zip Lining (+$45) starts at $170/pp—or book Cave Tubing solo from $125/pp or pair with Belize Zoo (+$45/pp).",
     cancellationNote: "Free cancellation or rescheduling up to 48 hours before departure + 100% Weather/River-Closure Guarantee.",
-    startingPriceUsd: 125,
-    otaTypicalUsd: 195,
+    startingPriceUsd: 170,
+    soloNote: "Cave Tubing solo from $125 · Zip Line or Belize Zoo +$45",
+    otaTypicalUsd: 215,
     priceTiers: [
-      { label: "Cave Tubing Standalone", guests: "2+", perPersonFrom: 125, note: "All fees, lunch, tubes, gear, towels & water included" },
-      { label: "Cave Tubing + Zip Lining (Full Day)", guests: "2+", perPersonFrom: 170, note: "Includes +$45/pp Rainforest Zip Line canopy course!" },
-      { label: "Cave Tubing + Belize Zoo Add-On", guests: "2+", perPersonFrom: 170, note: "Includes +$45/pp Belize Zoo wildlife stop!" },
+      { label: "Cave Tubing & Zip Lining (Full Day)", guests: "2+", perPersonFrom: 170, note: "$125 Cave Tubing + $45 Zip Line — lunch, gear, fees & towels included" },
+      { label: "Cave Tubing Only (Nohoch Che'en)", guests: "2+", perPersonFrom: 125, note: "All fees, lunch, tubes, gear, towels & water included" },
+      { label: "Cave Tubing + The Belize Zoo Add-On", guests: "2+", perPersonFrom: 170, note: "$125 Cave Tubing + $45 Belize Zoo wildlife stop (fees included!)" },
     ],
-    duration: "5–6 Hours (Tubing) · 7 Hours (Full Day w/ Zip Line)",
+    duration: "7 Hours (Full Day w/ Zip Line) · 5–6 Hours (Tubing Only)",
     departureTime: "8:00 AM",
     difficulty: "Easy",
     pickupArea: "San Ignacio / Santa Elena (or en route from BZE Airport!)",
@@ -338,30 +352,30 @@ export const FLAGSHIP_TOURS: TourItem[] = [
       "/images/ziplining-belize-rainforest.webp",
     ],
     imageAlt: "Private Belize cave tubing and rainforest ziplining adventure at Nohoch Che'en",
-    metaTitle: "Private Belize Cave Tubing & Zip Lining from San Ignacio | CMATours",
+    metaTitle: "Private Belize Cave Tubing & Zip Lining ($170 Full Day) | CMATours",
     metaDescription:
-      "Float privately through Nohoch Che'en limestone caves (from $125) and add Rainforest Zip Lining (+$45) or Belize Zoo (+$45). All fees, lunch, gear, towels & water included!",
+      "Full-day private Cave Tubing ($125) & Rainforest Zip Lining (+$45) from San Ignacio for $170 USD/pp—or add The Belize Zoo (+$45). All fees, lunch, gear, towels & water included.",
     tagline: "Soar above the jungle canopy on thrilling rainforest ziplines, then drift effortlessly beneath sparkling stalactites in Nohoch Che'en.",
     overview: [
       "\"Butts up!\" calls your guide as the spring-fed Caves Branch River carries your tube beneath cathedral limestone arches into the ancient Mayan underworld of Nohoch Che'en. Unlike crowded cruise excursions that chain 20 strangers together, your CMATours experience is 100% private—giving families, kids, and couples an unhurried float with all entrance fees, authentic Belizean lunch, helmets, headlamps, tubes, water, and fresh towels included.",
-      "Turn it into a full-day adrenaline rush by adding Rainforest Zip Lining (+$45/pp) right at the reserve—or pair Cave Tubing with a stop at The Belize Zoo (+$45/pp) on the way back to San Ignacio or en route from BZE Airport!",
+      "Our full-day Cave Tubing & Rainforest Zip Lining package combines Cave Tubing ($125/pp) with soaring canopy ziplines (+$45/pp) for $170 USD/pp total—or pair Cave Tubing with a $45/pp wildlife stop at The Belize Zoo right off the highway!",
     ],
     highlights: [
-      "100% private guide & AC transport—zero waiting on big cruise groups",
-      "Add Rainforest Zip Lining (+$45/pp) for Belize's ultimate full-day jungle & river combo ($170/pp)",
+      "Full-Day Package ($170/pp): Private Cave Tubing ($125) + Rainforest Canopy Zip Lining (+$45)",
+      "Cave Tubing standalone also available starting at $125/pp",
       "Optional Belize Zoo wildlife add-on (+$45/pp) right off the George Price Highway",
-      "Safe, unforgettable adventure for families with kids (ages 5+) and first-time cavers",
+      "100% private guide & AC transport—zero waiting on big cruise groups",
       "All entrance fees, authentic Belizean lunch, tubes, helmets, headlamps, towels & bottled water included",
     ],
     itinerary: [
       { time: "8:00 AM", title: "Private Pickup from San Ignacio", detail: "Scenic 1-hour drive east along the George Price Highway to Nohoch Che'en Caves Branch Archaeological Reserve." },
-      { time: "9:15 AM", title: "Rainforest Canopy Zip Lining (Full-Day Add-On)", detail: "Harness up with certified canopy rangers and glide across treetop platforms overlooking the river and limestone cliffs." },
+      { time: "9:15 AM", title: "Rainforest Canopy Zip Lining", detail: "Harness up with certified canopy rangers and glide across treetop platforms overlooking the river and limestone cliffs." },
       { time: "10:45 AM", title: "Jungle Walk & Private Cave Tubing Float", detail: "Easy 35-minute shaded rainforest walk, followed by ~1.5 hours drifting gently through glittering illuminated river caves." },
       { time: "1:00 PM", title: "Fresh Towels, Authentic Belizean Lunch & Return", detail: "Dry off with provided towels, enjoy a hot Belizean lunch & cold water, and cruise privately back to San Ignacio." },
     ],
     included: [
       "100% private AC vehicle & licensed local Belizean guide",
-      "All Nohoch Che'en entrance fees (& Zip Line / Belize Zoo fees when added)",
+      "All Nohoch Che'en entrance fees (& Zip Line / Belize Zoo fees when selected)",
       "Heavy-duty inner tubes, life vest, helmet, headlamp & fresh towels",
       "Authentic Belizean lunch & cold bottled water",
     ],
@@ -374,7 +388,7 @@ export const FLAGSHIP_TOURS: TourItem[] = [
     faqs: [
       {
         question: "Can we add the Belize Zoo to our Cave Tubing tour?",
-        answer: "Yes! We offer the Belize Zoo specifically as a $45 USD/person add-on paired with either Cave Tubing or a private BZE Airport / Water Taxi transfer.",
+        answer: "Yes! We offer The Belize Zoo specifically as a $45 USD/person add-on paired with either Cave Tubing ($170 total) or a private BZE Airport / Water Taxi transfer.",
       },
       {
         question: "Is Cave Tubing safe for young kids or non-swimmers?",
@@ -409,9 +423,8 @@ export const FLAGSHIP_TOURS: TourItem[] = [
     startingPriceUsd: 165,
     otaTypicalUsd: 245,
     priceTiers: [
-      { label: "Couples / 2 Guests", guests: "2", perPersonFrom: 195, note: "100% private border escort, Tikal ticket & lunch" },
-      { label: "Small Private Group", guests: "3–4", perPersonFrom: 175, note: "100% private border escort, Tikal ticket & lunch" },
-      { label: "Private Family / Group", guests: "5+", perPersonFrom: 165, note: "Huge savings vs. $250+ OTA private rates" },
+      { label: "Standard Private Rate (2–4 Guests)", guests: "2–4", perPersonFrom: 165, note: "Includes Tikal entrance ticket, private border escort, lunch & water" },
+      { label: "Private Groups (5+ Guests)", guests: "5+", perPersonFrom: 165, note: "Custom private group discounts available on request" },
     ],
     duration: "9–10 Hours (Full Day)",
     departureTime: "6:30 AM – 7:00 AM",
@@ -488,14 +501,14 @@ export const FLAGSHIP_TOURS: TourItem[] = [
     mostBookedRank: 6,
     privacyBadge: "100% Private · #6 Most Booked",
     privacyNote:
-      "100% private birding tailored to your target life-list species, preferred birding habitat, and duration—led by co-founder Agusto Ixtecoc & our specialist birding guides.",
+      "100% private birding tailored to your target species, preferred habitat, and duration—led by co-founder Agusto Ixtecoc & our specialist birding guides.",
     cancellationNote: "Free cancellation or rescheduling up to 48 hours before departure.",
     startingPriceUsd: 95,
+    soloNote: "Price adjusts by birding location & hours requested",
     otaTypicalUsd: 135,
     priceTiers: [
-      { label: "Half-Day Local Cayo Birding (4–5 hrs)", guests: "2+", perPersonFrom: 95, note: "Final price depends on birding sites & hours requested" },
-      { label: "Full-Day Multi-Habitat Birding (7–8 hrs)", guests: "2+", perPersonFrom: 135, note: "Includes entrance fees, lunch & bottled water" },
-      { label: "Custom Avid Birder Multi-Day Route", guests: "1–6", perPersonFrom: 95, note: "WhatsApp Wilton with your target species list!" },
+      { label: "Half-Day Local Cayo Birding", guests: "2+", perPersonFrom: 95, note: "Final price depends on birding locations & hours requested" },
+      { label: "Full-Day / Multi-Habitat Birding", guests: "2+", perPersonFrom: 135, note: "Custom route (Pine Ridge, El Pilar, Aguacate Lagoon, etc.)" },
     ],
     duration: "Custom (Half-Day Dawn to Full-Day)",
     departureTime: "5:30 AM – 6:00 AM (Peak Dawn Chorus)",
@@ -514,7 +527,7 @@ export const FLAGSHIP_TOURS: TourItem[] = [
     tagline: "Track Belize's 590+ bird species—from Keel-Billed Toucans and Collared Aracaris to Scarlet Macaws—at your exact pace and preferred habitats.",
     overview: [
       "Belize's Cayo District is a birder's paradise where lowland broadleaf jungle, river valleys, Mayan ruins, and Mountain Pine Ridge highlands converge within 45 minutes of San Ignacio. Whether you're a casual nature lover hoping for your first Keel-Billed Toucan or a serious life-lister targeting Orange-breasted Falcons, King Vultures, and Scarlet Macaws, our private birding tours adapt completely to you.",
-      "Co-founder Agusto Ixtecoc and our licensed birding guides know the exact morning roosts, fruiting trees, and quiet trails across Cayo. Because every birder has different goals, pricing starts at $95 USD/person and adjusts transparently based on the birding sites you want to explore and how many hours you'd like in the field—with entrance fees, lunch, and bottled water included.",
+      "Co-founder Agusto Ixtecoc and our licensed birding guides know the exact morning roosts, fruiting trees, and quiet trails across Cayo. Because every birder has different goals, pricing starts at $95 USD/person and adjusts transparently based on the birding sites you want to explore and how many hours you'd like in the field—with entrance fees, lunch, and cold bottled water included.",
     ],
     highlights: [
       "100% private birding pace—spend as long as you want photographing each sighting",
@@ -525,7 +538,7 @@ export const FLAGSHIP_TOURS: TourItem[] = [
     itinerary: [
       { time: "5:45 AM", title: "Dawn Pickup in San Ignacio", detail: "Meet your private birding guide right before sunrise to catch the peak rainforest dawn chorus." },
       { time: "6:15 AM", title: "Primary Habitat Birding Walk", detail: "Explore quiet forest edges, riverbanks, or pine ridge overlooks tailored to your target list." },
-      { time: "10:30 AM", title: "Secondary Hotspot / Breakfast or Lunch", detail: "Continue to a second micro-habitat or enjoy authentic Belizean cuisine & cold bottled water before return." },
+      { time: "10:30 AM", title: "Secondary Hotspot / Meal & Return", detail: "Continue to a second micro-habitat or enjoy authentic Belizean cuisine & cold bottled water before return." },
     ],
     included: [
       "100% private AC vehicle & specialist local Belizean birding guide",
@@ -538,13 +551,13 @@ export const FLAGSHIP_TOURS: TourItem[] = [
     faqs: [
       {
         question: "How is the price for a private Birding Tour determined?",
-        answer: "Birding starts at $95 USD/person and adjusts depending on which birding locations you want to visit (e.g., local San Ignacio trails vs. Mountain Pine Ridge or Aguacate Lagoon) and how many hours you'd like to spend birding. Message Wilton with your target birds for an exact custom quote!",
+        answer: "Birding starts at $95 USD/person and depends on which birding locations you want to visit (e.g., local San Ignacio trails vs. Mountain Pine Ridge or Aguacate Lagoon) and how many hours you'd like to spend birding. Message our team with your target birds for an exact custom quote!",
       },
     ],
     reviews: [
       {
         author: "Verified Cayo Birding Guests",
-        source: "CMATours Homepage Review · 5.0★",
+        source: "CMATours Guest Review · 5.0★",
         rating: 5,
         quote: "We found the guides at CMATours to be excellent, with a thorough knowledge of the area, the wildlife, and the Mayan sites. If you are birders, these folks are great guides!",
       },
@@ -558,15 +571,13 @@ export const FLAGSHIP_TOURS: TourItem[] = [
     isSemiPrivate: true,
     privacyBadge: "Private Transport · Max-6 Pre-Booked Cave Group",
     privacyNote:
-      "Your round-trip AC transportation from San Ignacio is 100% private. At the Tapir Mountain trailhead, per Belize Institute of Archaeology rules, you join a small pre-booked cave group capped at 6 guests led by certified ATM specialist guides (including Chiko & Pedro).",
+      "Your round-trip AC transportation from San Ignacio is 100% private. At the Tapir Mountain trailhead, per Belize Institute of Archaeology rules, you join a small pre-booked cave group capped at 6 guests led by certified ATM specialist guides (Chiko & Pedro).",
     cancellationNote:
       "Advance pre-booking is required (daily permits sell out early). Cancellations carry a 50% refund because certified ATM cave guides and park permits are charged upfront upon booking. 100% Weather/River-Closure Guarantee applies if park officials close the cave.",
     startingPriceUsd: 160,
     otaTypicalUsd: 185,
     priceTiers: [
-      { label: "Couples / 2 Guests", guests: "2", perPersonFrom: 170, note: "100% private round-trip transport + max-6 cave group" },
-      { label: "Small Private Party", guests: "3–4", perPersonFrom: 165, note: "100% private round-trip transport + max-6 cave group" },
-      { label: "Family / Group (5–6 Guests)", guests: "5–6", perPersonFrom: 160, note: "Max 6 guests per certified ATM cave permit" },
+      { label: "Pre-Booked ATM Cave (2–6 Guests)", guests: "2–6", perPersonFrom: 160, note: "100% private round-trip transport + max-6 cave permit group" },
     ],
     duration: "7–8 Hours (Full Day)",
     departureTime: "7:30 AM – 8:00 AM",
@@ -649,9 +660,7 @@ export const FLAGSHIP_TOURS: TourItem[] = [
     startingPriceUsd: 135,
     otaTypicalUsd: 175,
     priceTiers: [
-      { label: "Couples / 2 Guests", guests: "2", perPersonFrom: 155 },
-      { label: "Small Private Group", guests: "3–4", perPersonFrom: 145 },
-      { label: "Private Adventure Group", guests: "5+", perPersonFrom: 135, note: "All fees, lunch, gear & towels included" },
+      { label: "Standard Private Rate (2–4+ Guests)", guests: "2+", perPersonFrom: 135, note: "All fees, lunch, caving gear, towels & bottled water included" },
     ],
     duration: "7–8 Hours (Full Day)",
     departureTime: "8:00 AM",
@@ -708,18 +717,16 @@ export const FLAGSHIP_TOURS: TourItem[] = [
   },
   {
     slug: "san-ignacio-culture-chocolate-tour",
-    name: "Private 'San Ignacio Day': Market, Maya Chocolate, Iguanas & Cahal Pech",
-    shortTitle: "San Ignacio Day (Chocolate & Culture)",
+    name: "Private 'San Ignacio Day': Iguana Exhibit, Farmers Market, Maya Chocolate & Culture",
+    shortTitle: "San Ignacio Day (Culture & Chocolate)",
     category: "Birding & Culture",
     privacyBadge: "100% Private Local Immersion",
-    privacyNote: "100% private cultural day in the heart of San Ignacio—all entrance fees, chocolate workshop, lunch & bottled water included.",
+    privacyNote: "100% private cultural day in the heart of San Ignacio—all entrance fees, chocolate workshop, authentic Belizean lunch & bottled water included.",
     cancellationNote: "Free cancellation or rescheduling up to 48 hours before departure.",
     startingPriceUsd: 115,
     otaTypicalUsd: 145,
     priceTiers: [
-      { label: "Couples / 2 Guests", guests: "2", perPersonFrom: 125 },
-      { label: "Small Private Group", guests: "3–4", perPersonFrom: 120 },
-      { label: "Private Family / Group", guests: "5+", perPersonFrom: 115, note: "All fees, chocolate making & lunch included" },
+      { label: "Standard Private Rate (2–4+ Guests)", guests: "2+", perPersonFrom: 115, note: "All fees, chocolate making, Iguana Exhibit, lunch & water included" },
     ],
     duration: "5–6 Hours (Full Culture Day)",
     departureTime: "8:30 AM",
@@ -763,7 +770,7 @@ export const FLAGSHIP_TOURS: TourItem[] = [
     faqs: [
       {
         question: "Can we also do a traditional Maya Village Culture Day?",
-        answer: "Yes! Ask Wilton about our San Antonio Maya Village option where you can make corn tortillas over a hearth and try traditional Maya pottery.",
+        answer: "Yes! Ask our team about adding a San Antonio Maya Village option where you can make corn tortillas over a hearth and try traditional Maya pottery.",
       },
     ],
     reviews: [
@@ -778,17 +785,15 @@ export const FLAGSHIP_TOURS: TourItem[] = [
   {
     slug: "pontoon-boat-river-tour-belize",
     name: "Private Jungle Pontoon Boat Waterfall River Tour (Vaca Lake)",
-    shortTitle: "Pontoon Boat Waterfall Tour",
+    shortTitle: "Pontoon Boat River Tour",
     category: "Waterfalls & Adventure",
     privacyBadge: "100% Private River Cruise",
-    privacyNote: "Relaxing 100% private pontoon cruise along scenic Vaca Lake canyon—hidden waterfalls, wildlife spotting, grilled lunch, fees & towels included.",
+    privacyNote: "Relaxing 100% private pontoon cruise along scenic Vaca Lake canyon—hidden waterfalls, wildlife spotting, lunch, fees & towels included.",
     cancellationNote: "Free cancellation or rescheduling up to 48 hours before departure.",
     startingPriceUsd: 135,
     otaTypicalUsd: 175,
     priceTiers: [
-      { label: "Couples / 2 Guests", guests: "2", perPersonFrom: 150 },
-      { label: "Small Private Group", guests: "3–4", perPersonFrom: 140 },
-      { label: "Private Family / Group", guests: "5+", perPersonFrom: 135, note: "All fees, lunch, towels & water included" },
+      { label: "Standard Private Rate (2–4+ Guests)", guests: "2+", perPersonFrom: 135, note: "All fees, lunch, fresh towels & bottled water included" },
     ],
     duration: "5–6 Hours (Full Day)",
     departureTime: "8:30 AM",
@@ -848,14 +853,12 @@ export const FLAGSHIP_TOURS: TourItem[] = [
     shortTitle: "Horseback Riding Tour",
     category: "Waterfalls & Adventure",
     privacyBadge: "100% Private Trail Ride",
-    privacyNote: "100% private horseback riding along tranquil Mopan River jungle trails—all entrance fees, lunch & bottled water included.",
+    privacyNote: "100% private horseback riding along tranquil Mopan River jungle trails—all entrance fees, authentic Belizean lunch & bottled water included.",
     cancellationNote: "Free cancellation or rescheduling up to 48 hours before departure.",
     startingPriceUsd: 115,
     otaTypicalUsd: 150,
     priceTiers: [
-      { label: "Couples / 2 Guests", guests: "2", perPersonFrom: 130 },
-      { label: "Small Private Group", guests: "3–4", perPersonFrom: 120 },
-      { label: "Private Family / Group", guests: "5+", perPersonFrom: 115, note: "All fees, lunch & bottled water included" },
+      { label: "Standard Private Rate (2–4+ Guests)", guests: "2+", perPersonFrom: 115, note: "All fees, horses, lunch & bottled water included" },
     ],
     duration: "4–5 Hours",
     departureTime: "8:00 AM",
@@ -915,14 +918,12 @@ export const FLAGSHIP_TOURS: TourItem[] = [
     shortTitle: "Mountain Pine Ridge Waterfalls",
     category: "Waterfalls & Adventure",
     privacyBadge: "100% Private Waterfall Day",
-    privacyNote: "100% private 4x4 waterfall-chasing day across Belize's highland pine forest—all fees, lunch, towels & bottled water included.",
+    privacyNote: "100% private 4x4 waterfall-chasing day across Belize's highland pine forest—all fees, authentic Belizean lunch, towels & bottled water included.",
     cancellationNote: "Free cancellation or rescheduling up to 48 hours before departure.",
     startingPriceUsd: 110,
     otaTypicalUsd: 150,
     priceTiers: [
-      { label: "Couples / 2 Guests", guests: "2", perPersonFrom: 125 },
-      { label: "Small Private Group", guests: "3–4", perPersonFrom: 115 },
-      { label: "Private Family / Group", guests: "5+", perPersonFrom: 110, note: "All fees, lunch, towels & water included" },
+      { label: "Standard Private Rate (2–4+ Guests)", guests: "2+", perPersonFrom: 110, note: "All fees, lunch, fresh towels & bottled water included" },
     ],
     duration: "6–7 Hours (Full Day)",
     departureTime: "8:00 AM",
