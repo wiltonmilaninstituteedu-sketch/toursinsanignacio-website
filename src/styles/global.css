@@ -485,10 +485,14 @@ p {
   flex-shrink: 0;
 }
 
-.header-book-desktop {
-  display: none;
-  padding: 0.72rem 1.35rem;
-  font-size: 0.9rem;
+.header-book-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  padding: 0.5rem 0.9rem;
+  font-size: 0.82rem;
+  line-height: 1.15;
 }
 
 .menu-toggle {
@@ -1523,8 +1527,13 @@ p, li, summary,
   body { padding-bottom: 72px; }
   .container { padding: 0 1rem; }
   .section { padding: 3.25rem 0; }
-  .brand-logo { height: 40px; }
+  .header-inner { gap: 0.5rem; }
+  .brand-link { gap: 0.45rem; }
+  .brand-logo { height: 38px; }
+  .brand-name { font-size: 0.98rem; }
   .brand-sub { display: none; }
+  .nav-actions { gap: 0.45rem; }
+  .menu-toggle { width: 38px; height: 38px; }
   .wander-hero { min-height: 520px; padding-bottom: 5rem; }
   .availability-bar-wrap { margin-top: -2.2rem; }
   .lead-banner { padding: 1.75rem 1.15rem; gap: 1.4rem; }
@@ -1538,6 +1547,12 @@ p, li, summary,
   .quick-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.65rem; }
   .fact-item { padding: 0.75rem; }
   .card-footer .btn { width: 100%; }
+}
+
+@media (max-width: 375px) {
+  .brand-logo { height: 34px; }
+  .brand-name { font-size: 0.9rem; }
+  .header-book-btn { padding: 0.45rem 0.72rem; font-size: 0.78rem; }
 }
 
 @media (min-width: 768px) {
@@ -1566,7 +1581,7 @@ p, li, summary,
 
 @media (min-width: 920px) {
   .nav-desktop { display: flex; }
-  .header-book-desktop { display: inline-flex; white-space: nowrap; }
+  .header-book-btn { padding: 0.72rem 1.35rem; font-size: 0.9rem; }
   .menu-toggle { display: none; }
 }
 
