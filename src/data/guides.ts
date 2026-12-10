@@ -31,7 +31,7 @@ export const TRAVEL_GUIDES: TravelGuide[] = [
     excerpt:
       "Planning the #1 bucket-list adventure in Belize? Here are the exact footwear rules, camera ban, fitness reality check, and why waiting until you land in San Ignacio can cost you a spot.",
     relatedTourSlug: "atm-cave-tour-belize",
-    relatedTourLabel: "View ATM Cave Tour & Rates (From $135)",
+    relatedTourLabel: "View ATM Cave Tour & Rates (From $160)",
     sections: [
       {
         heading: "1. Why You Must Pre-Book ATM Cave Weeks Ahead",
@@ -81,7 +81,7 @@ export const TRAVEL_GUIDES: TravelGuide[] = [
       {
         heading: "Option 1: Private AC Transfer (Fastest & Best Value for 2–6 Travelers)",
         paragraphs: [
-          "After clearing customs at Philip Goldson International Airport (BZE), a private transfer gets you to your San Ignacio hotel in ~2 hours with zero stress. Starting at $145 USD flat per vehicle (1–3 guests), a private transfer for a couple or family often costs LESS than shared per-person shuttles—and you don't wait 90 minutes at the airport for delayed flights.",
+          "After clearing customs at Philip Goldson International Airport (BZE), a private transfer gets you to your San Ignacio hotel in ~2 hours with zero stress. At $150 USD flat per private AC vehicle for 1–4 guests (+$15 per additional guest), a private transfer for a couple or family often costs LESS than shared per-person shuttles—and you don't wait 90 minutes at the airport for delayed flights.",
         ],
       },
       {

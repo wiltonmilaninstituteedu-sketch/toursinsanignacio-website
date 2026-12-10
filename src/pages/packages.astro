@@ -7,7 +7,7 @@ import { SITE } from '../data/site';
 
 <BaseLayout
   title="San Ignacio Mainland Belize Packages (3, 4 & 5 Days) + Trip Estimator | CMATours"
-  description="All-in-one private inland Belize packages from San Ignacio: BZE Airport pickup, 3–5 days of private Cayo adventures (ATM Cave, Caracol, Tikal, Caves), and coastal/water taxi transfers. Prices start at $345 USD."
+  description="All-in-one private inland Belize packages from San Ignacio: BZE Airport pickup ($150 for 1–4), 3–5 days of private Cayo tours (Caracol, Barton Creek, ATM Cave, Tikal, Cave Tubing), and coastal/water taxi transfers."
   canonicalPath="/packages/"
 >
   <section class="page-hero">
@@ -17,7 +17,7 @@ import { SITE } from '../data/site';
       <span class="eyebrow" style="color: #f4b783;">Strictly Inland Belize Specialist · End-to-End Logistics</span>
       <h1>All-In-One 3–5 Day Mainland Belize Packages</h1>
       <p>
-        Let our family team handle your entire Cayo / inland leg seamlessly: private BZE Airport pickup, daily private adventures, and smooth private drop-off at the Belize City Water Taxi, Placencia, Hopkins, or airport.
+        Let our family team handle your entire Cayo leg seamlessly: private BZE Airport / Water Taxi pickup, daily private tours (with all fees, lunch, water, gear &amp; towels included), and smooth private transfer to your next destination.
       </p>
     </div>
   </section>
@@ -29,7 +29,7 @@ import { SITE } from '../data/site';
         <span class="eyebrow">Signature Multi-Day Mainland Bundles</span>
         <h2>Door-to-Door Inland Itineraries (Tours + Private Transfers)</h2>
         <p class="lead">
-          Every package is 100% customizable around your flight times, San Ignacio hotel/lodge, and energy level—and automatically includes your <strong>{SITE.promoSavings} Direct Bundle Credit</strong>.
+          Every package is 100% customizable around your flight times, San Ignacio hotel/lodge, and travel style—and automatically includes your <strong>{SITE.promoSavings} Direct Bundle Credit ({SITE.promoCode})</strong>.
         </p>
       </div>
 
@@ -38,7 +38,7 @@ import { SITE } from '../data/site';
           <article class="card" style="overflow: visible;">
             <div class="grid-2" style="gap: 0;">
               <div class="card-media" style="aspect-ratio: auto; min-height: 290px;">
-                <img src={pkg.image} alt={pkg.imageAlt} loading="lazy" />
+                <img src={pkg.image} alt={pkg.imageAlt} decoding="async" />
                 <span class="card-badge">{pkg.badge}</span>
               </div>
               <div class="card-body" style="padding: 1.85rem;">
@@ -47,11 +47,11 @@ import { SITE } from '../data/site';
                   <span>·</span>
                   <span style="color: var(--terracotta);">{pkg.savingsNote}</span>
                 </div>
-                <h2 style="font-size: 1.75rem; margin-bottom: 0.5rem;">{pkg.name}</h2>
+                <h2 style="font-size: 1.7rem; margin-bottom: 0.5rem;">{pkg.name}</h2>
                 <p>{pkg.summary}</p>
                 <p style="font-size: 0.88rem; color: var(--emerald-800); font-weight: 700;">Ideal for: {pkg.idealFor}</p>
 
-                <ul class="check-list" style="font-size: 0.92rem;">
+                <ul class="check-list" style="font-size: 0.91rem;">
                   {pkg.includes.map((inc) => <li>{inc}</li>)}
                 </ul>
 
@@ -92,20 +92,20 @@ import { SITE } from '../data/site';
         <span class="eyebrow">Interactive Mainland Trip Builder</span>
         <h2>Build &amp; Price Your Custom San Ignacio Itinerary in 60 Seconds</h2>
         <p class="lead">
-          Check the tours and transfers you want—our calculator automatically applies group-rate tiers and your <strong>{SITE.promoCode} ($25–$50) Direct Bundle Credit</strong>, then sends your exact brief straight to Wilton.
+          Check the tours and private transfers you want—our calculator uses our real flat transfer rates (1–4 guests + extra pax) and starting tour prices, applies your <strong>{SITE.promoCode} ($25–$50) Direct Bundle Credit</strong>, and sends your itinerary straight to Wilton.
         </p>
       </div>
 
       <div class="detail-layout">
         <div class="sidebar-card" style="box-shadow: var(--shadow-sm);">
-          <h3 style="margin-bottom: 1rem;">1. Group Size &amp; Private Transfers</h3>
-          <div class="grid-2" style="gap: 0.85rem; margin-bottom: 1.5rem;">
+          <h3 style="margin-bottom: 1rem;">1. Group Size, Transfers &amp; Optional Belize Zoo</h3>
+          <div class="grid-2" style="gap: 0.85rem; margin-bottom: 1rem;">
             <div class="form-group" style="margin-bottom: 0;">
               <label class="form-label" for="est-guests">Number of Guests</label>
               <select id="est-guests" class="form-control">
-                <option value="2" selected>2 Guests (Couple / Pair)</option>
+                <option value="2" selected>2 Guests</option>
                 <option value="3">3 Guests</option>
-                <option value="4">4 Guests (Group Savings Kick In!)</option>
+                <option value="4">4 Guests (Same Flat Transfer Rate!)</option>
                 <option value="5">5 Guests</option>
                 <option value="6">6 Guests</option>
                 <option value="8">7–8+ Guests (Custom Group Rate)</option>
@@ -114,34 +114,41 @@ import { SITE } from '../data/site';
             <div class="form-group" style="margin-bottom: 0;">
               <label class="form-label" for="est-transfer">Private Transfers Needed</label>
               <select id="est-transfer" class="form-control">
-                <option value="none">No Airport Transfers (Tours Only)</option>
-                <option value="oneway" selected>One-Way BZE ↔ San Ignacio (From $145/veh)</option>
-                <option value="roundtrip">BZE Pickup + Water Taxi/BZE Drop-Off (From $290/veh)</option>
-                <option value="placencia">BZE Pickup + Placencia Drop-Off (From $385/veh)</option>
+                <option value="none">No Transfers (Tours Only)</option>
+                <option value="oneway" selected>One-Way BZE / Water Taxi ↔ San Ignacio ($150 for 1–4)</option>
+                <option value="roundtrip">Round-Trip BZE + Water Taxi/BZE ($300 for 1–4)</option>
+                <option value="dangriga">BZE Pickup + Dangriga Drop-Off ($325 for 1–4)</option>
+                <option value="hopkins">BZE Pickup + Hopkins Drop-Off ($350 for 1–4)</option>
+                <option value="placencia">BZE Pickup + Placencia Drop-Off ($375 for 1–4)</option>
               </select>
             </div>
           </div>
 
-          <h3 style="margin-bottom: 0.75rem;">2. Select Your Inland Cayo Tours</h3>
-          <div style="display: grid; gap: 0.65rem;" id="est-tour-list">
+          <label style="display: flex; align-items: center; gap: 0.65rem; padding: 0.75rem 0.95rem; margin-bottom: 1.4rem; background: var(--emerald-100); border-radius: var(--radius-sm); cursor: pointer;">
+            <input type="checkbox" id="est-zoo-addon" style="width: 18px; height: 18px; accent-color: var(--emerald-900);" />
+            <span style="font-size: 0.88rem; color: var(--emerald-950);">
+              <strong>Add The Belize Zoo En-Route Stop (+$45 USD / person)</strong> — Entrance fees included!
+            </span>
+          </label>
+
+          <h3 style="margin-bottom: 0.75rem;">2. Select Your Private Inland Tours</h3>
+          <div style="display: grid; gap: 0.6rem;" id="est-tour-list">
             {FLAGSHIP_TOURS.map((t, i) => (
               <label
-                style="display: flex; align-items: center; justify-content: space-between; gap: 0.85rem; padding: 0.85rem 1rem; border: 1.5px solid var(--border-warm); border-radius: var(--radius-sm); background: var(--bg-sand); cursor: pointer;"
+                style="display: flex; align-items: center; justify-content: space-between; gap: 0.85rem; padding: 0.8rem 1rem; border: 1.5px solid var(--border-warm); border-radius: var(--radius-sm); background: var(--bg-sand); cursor: pointer;"
               >
                 <span style="display: flex; align-items: center; gap: 0.7rem;">
                   <input
                     type="checkbox"
                     class="est-tour-check"
                     value={t.shortTitle}
-                    data-price2={t.priceTiers[0].perPersonFrom}
-                    data-price4={t.priceTiers[1].perPersonFrom}
-                    data-price5={t.priceTiers[2].perPersonFrom}
+                    data-base={t.startingPriceUsd}
                     checked={i < 2}
                     style="width: 18px; height: 18px; accent-color: var(--emerald-900);"
                   />
                   <span>
                     <strong style="color: var(--emerald-950); display: block;">{t.shortTitle}</strong>
-                    <span style="font-size: 0.8rem; color: var(--ink-600);">{t.privacyBadge} · {t.duration}</span>
+                    <span style="font-size: 0.79rem; color: var(--ink-600);">{t.privacyBadge} · {t.duration}</span>
                   </span>
                 </span>
                 <strong style="white-space: nowrap; color: var(--emerald-900);">From ${t.startingPriceUsd}/pp</strong>
@@ -155,16 +162,16 @@ import { SITE } from '../data/site';
             <span class="eyebrow" style="color: #f4b783;">Your Instant Mainland Estimate</span>
             <h3 style="color: #ffffff; margin-bottom: 0.4rem;">Estimated Starting Total</h3>
             <div id="est-total-usd" style="font-family: var(--font-display); font-size: 2.35rem; font-weight: 700; line-height: 1.1;">
-              From $700 USD
+              From $620 USD
             </div>
             <div id="est-per-person" style="font-size: 0.92rem; color: rgba(255,255,255,0.85); margin-top: 0.3rem;">
-              Est. from $350 / person (2 guests)
+              Est. from $310 / person (2 guests)
             </div>
             <div id="est-savings-pill" style="margin-top: 0.85rem; padding: 0.55rem 0.8rem; border-radius: 6px; background: rgba(200, 86, 26, 0.95); font-size: 0.84rem; font-weight: 700;">
-              ✓ $25–$50 DIRECTBELIZE Bundle Credit Applied!
+              ✓ $50 DIRECTBELIZE Direct Bundle Credit Included!
             </div>
 
-            <div style="margin: 1.25rem 0; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,0.18); font-size: 0.88rem;" id="est-summary-items">
+            <div style="margin: 1.25rem 0; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,0.18); font-size: 0.87rem;" id="est-summary-items">
               Loading selection...
             </div>
 
@@ -177,7 +184,7 @@ import { SITE } from '../data/site';
               </a>
             </div>
             <p style="font-size: 0.76rem; color: rgba(255,255,255,0.75); margin: 0.9rem 0 0;">
-              Note: Starting-at estimates for San Ignacio pickups. ATM Cave requires advance pre-booking (50% refund upon cancellation).
+              All tours include entrance fees, authentic Belizean lunch, bottled water &amp; gear/towels. ATM Cave requires advance pre-booking (50% refund upon cancellation).
             </p>
           </div>
         </aside>
@@ -185,19 +192,19 @@ import { SITE } from '../data/site';
     </div>
   </section>
 
-  <!-- 1-Day Private Combos (Replacing Broken Wix Buttons!) -->
+  <!-- 1-Day Private Combos (All Working & Updated to Real Prices!) -->
   <section class="section">
     <div class="container">
       <div class="section-header">
-        <span class="eyebrow">Full-Day Combo Savings</span>
+        <span class="eyebrow">Full-Day Combo Packages</span>
         <h2>Popular 1-Day Private San Ignacio Combos</h2>
-        <p class="lead">Combine two highlights in a single private day to save time and money.</p>
+        <p class="lead">Every 1-day combo includes all entrance fees, authentic Belizean lunch, cold bottled water, and fresh towels for water stops.</p>
       </div>
-      <div class="grid-2">
+      <div class="grid-3">
         {ONE_DAY_COMBOS.map((combo) => (
           <article class="card">
             <div class="card-media">
-              <img src={combo.image} alt={`${combo.name} private combo tour in Belize`} loading="lazy" />
+              <img src={combo.image} alt={`${combo.name} private combo tour in Belize`} decoding="async" />
               <span class="card-badge">{combo.duration}</span>
             </div>
             <div class="card-body">
@@ -224,6 +231,7 @@ import { SITE } from '../data/site';
   (() => {
     const guestsEl = document.getElementById('est-guests');
     const transferEl = document.getElementById('est-transfer');
+    const zooEl = document.getElementById('est-zoo-addon');
     const checks = Array.from(document.querySelectorAll('.est-tour-check'));
     const totalEl = document.getElementById('est-total-usd');
     const ppEl = document.getElementById('est-per-person');
@@ -233,46 +241,45 @@ import { SITE } from '../data/site';
     const emailBtn = document.getElementById('est-email-btn');
 
     const transferMap = {
-      none: { label: 'No transfers selected', small: 0, van: 0 },
-      oneway: { label: 'Private One-Way BZE ↔ San Ignacio Transfer', small: 145, van: 185 },
-      roundtrip: { label: 'Round-Trip Private Transfers (BZE + Water Taxi/BZE)', small: 290, van: 360 },
-      placencia: { label: 'BZE Pickup + Scenic Placencia Drop-Off', small: 385, van: 460 },
+      none: { label: 'No transfers selected', base: 0, extra: 0 },
+      oneway: { label: 'Private One-Way BZE / Water Taxi ↔ San Ignacio', base: 150, extra: 15 },
+      roundtrip: { label: 'Round-Trip Private Transfers (BZE + Water Taxi/BZE)', base: 300, extra: 30 },
+      dangriga: { label: 'BZE Pickup + Dangriga Drop-Off', base: 325, extra: 40 },
+      hopkins: { label: 'BZE Pickup + Hopkins Drop-Off', base: 350, extra: 40 },
+      placencia: { label: 'BZE Pickup + Placencia Drop-Off', base: 375, extra: 40 },
     };
 
     function compute() {
       const guests = parseInt(guestsEl.value, 10) || 2;
+      const extraPax = Math.max(0, guests - 4);
       const tr = transferMap[transferEl.value] || transferMap.none;
-      const transferCost = guests <= 3 ? tr.small : tr.van;
+      const transferCost = tr.base > 0 ? tr.base + extraPax * tr.extra : 0;
+      const zooCost = zooEl && zooEl.checked ? 45 * guests : 0;
 
       const selectedTours = checks.filter((c) => c.checked).map((c) => {
-        const rate = guests <= 2
-          ? Number(c.dataset.price2)
-          : guests <= 4
-          ? Number(c.dataset.price4)
-          : Number(c.dataset.price5);
+        const rate = Number(c.dataset.base);
         return { name: c.value, rate, sub: rate * guests };
       });
 
       const toursSum = selectedTours.reduce((acc, t) => acc + t.sub, 0);
       const bundleCount = selectedTours.length + (transferCost > 0 ? 1 : 0);
       const credit = bundleCount >= 3 ? 50 : bundleCount >= 2 ? 25 : 0;
-      const grandTotal = Math.max(0, toursSum + transferCost - credit);
+      const grandTotal = Math.max(0, toursSum + transferCost + zooCost - credit);
       const perPerson = guests > 0 ? Math.round(grandTotal / guests) : 0;
 
       totalEl.textContent = `From $${grandTotal} USD`;
       ppEl.textContent = `Est. from $${perPerson} USD / person (${guests >= 8 ? '7–8+' : guests} guests)`;
 
       if (credit > 0) {
-        savingsEl.style.display = 'block';
         savingsEl.textContent = `✓ $${credit} DIRECTBELIZE Direct Bundle Credit Included!`;
       } else {
-        savingsEl.style.display = 'block';
         savingsEl.textContent = 'Tip: Pick 2+ tours or add a transfer to unlock $25–$50 off!';
       }
 
       const lines = [
         ...selectedTours.map((t) => `• ${t.name} (from $${t.rate}/pp)`),
-        ...(transferCost > 0 ? [`• ${tr.label} (from $${transferCost} flat)`] : []),
+        ...(transferCost > 0 ? [`• ${tr.label} ($${transferCost} flat)`] : []),
+        ...(zooCost > 0 ? [`• The Belize Zoo En-Route Add-On (+$45/pp = $${zooCost})`] : []),
       ];
       summaryEl.innerHTML = lines.length
         ? lines.map((l) => `<div style="margin-bottom:0.35rem;">${l}</div>`).join('')
@@ -284,7 +291,7 @@ import { SITE } from '../data/site';
         ...lines,
         credit > 0 ? `• Direct Bundle Credit (DIRECTBELIZE): -$${credit} USD` : '',
         `• Estimated Starting Total: From $${grandTotal} USD (From $${perPerson}/pp)`,
-        `Could you check availability and send our exact private quote & direct card payment link?`,
+        `Could you confirm availability and send our exact private quote & direct card payment link?`,
       ].filter(Boolean).join('\n');
 
       waBtn.onclick = () => window.open(`https://wa.me/${waNum}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
@@ -293,6 +300,7 @@ import { SITE } from '../data/site';
 
     guestsEl.addEventListener('change', compute);
     transferEl.addEventListener('change', compute);
+    zooEl?.addEventListener('change', compute);
     checks.forEach((c) => c.addEventListener('change', compute));
     compute();
   })();

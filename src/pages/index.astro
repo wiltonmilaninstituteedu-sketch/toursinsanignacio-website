@@ -1,174 +1,243 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import TourCard from '../components/TourCard.astro';
-import LeadMagnetBanner from '../components/LeadMagnetBanner.astro';
-import { SITE, FOUNDERS, VERIFIED_REVIEWS, buildWhatsAppUrl } from '../data/site';
+import { SITE, VERIFIED_REVIEWS, buildWhatsAppUrl } from '../data/site';
 import { FLAGSHIP_TOURS } from '../data/tours';
 import { MAINLAND_PACKAGES } from '../data/packages';
 
-const waDirect = buildWhatsAppUrl(
-  "Hi Wilton! We're planning our inland Belize trip to San Ignacio and would love to check private tour rates and availability."
-);
+// Owner's exact Most-Booked 6 tours in exact priority order:
+// 1. Caracol + Waterfall + Rio On Pools
+// 2. Barton Creek & Green Hills Butterfly ($145 package / $115 cave)
+// 3. Xunantunich & Cahal Pech ($145 Maya Day / $95 Xunantunich)
+// 4. Cave Tubing & Zip Lining (Full day)
+// 5. Tikal in Guatemala
+// 6. Birding
+const mostBookedTours = FLAGSHIP_TOURS.slice(0, 6);
 
-const featuredTours = FLAGSHIP_TOURS.slice(0, 6);
+const heroDropdownOptions = [
+  ...FLAGSHIP_TOURS.map((t) => ({ id: t.slug, label: `${t.shortTitle} (From $${t.startingPriceUsd})` })),
+  ...MAINLAND_PACKAGES.map((p) => ({ id: p.id, label: `${p.name} (From $${p.startingPriceUsd})` })),
+  { id: 'bze-airport-transfer', label: 'Private BZE Airport / Water Taxi Transfer ($150 for 1–4)' },
+];
+
+const waDirect = buildWhatsAppUrl(
+  "Hi Wilton! I'm planning an inland Belize trip to San Ignacio and would love to check private tour availability and direct rates."
+);
 ---
 
 <BaseLayout
   title="Private Tours in San Ignacio, Belize | Classic Maya Adventure Tours (CMATours)"
-  description="100% private, family-guided inland Belize tours from San Ignacio—priced like regular shared tours. ATM Cave, Caracol, Tikal, Cave Tubing, Xunantunich & BZE Airport transfers. Prices start at $80 USD."
+  description="100% private, family-guided inland Belize tours from San Ignacio—priced like regular tours. Caracol, Barton Creek & Butterflies, Xunantunich & Cahal Pech, Cave Tubing & Zip Line, Tikal, Birding, ATM Cave & BZE Transfers."
   canonicalPath="/"
+  transparentHeader={true}
 >
-  <!-- 1. Full-Bleed Authentic Belize Hero -->
-  <section class="hero">
-    <img
-      src="/images/hero-san-ignacio-belize-jungle.webp"
-      alt="Lush Cayo rainforest river and inland Belize adventure landscape near San Ignacio"
-      class="hero-bg"
-      width="1600"
-      height="1066"
-      fetchpriority="high"
-    />
-    <div class="hero-scrim" aria-hidden="true"></div>
-    <div class="container hero-content">
-      <span class="hero-kicker">San Ignacio · Cayo District, Belize · Family-Owned Since 2019</span>
-      <h1>Private Inland Belize Tours — Without the Private-Tour Markup</h1>
-      <p class="hero-sub">
-        Explore ATM Cave, Caracol, Tikal, Xunantunich, and rainforest waterfalls in your own spotless AC 4x4 with licensed local Ixtecoc family guides—at nearly the same rates others charge for crowded tour buses.
-      </p>
-      <div class="hero-ctas">
-        <a href="/tours/" class="btn btn-primary">Explore Private Tours &amp; Rates</a>
-        <a href="/packages/#trip-builder" class="btn btn-outline-light">Build My 3–5 Day Mainland Trip</a>
+  <!-- 1. WANDERLY-INSPIRED EDITORIAL FULL-BLEED HERO + FLOATING AVAILABILITY CALENDAR BAR -->
+  <div class="wander-hero-wrap">
+    <section class="wander-hero">
+      <img
+        src="/images/hero-san-ignacio-belize-jungle.webp"
+        alt="Aerial view of San Ignacio Belize rainforest rivers and Cayo inland adventures"
+        class="hero-bg"
+        width="1600"
+        height="1066"
+        fetchpriority="high"
+      />
+      <div class="wander-hero-scrim" aria-hidden="true"></div>
+      <div class="container wander-hero-content">
+        <span class="wander-hero-kicker">San Ignacio · Inland Belize Specialist · 15+ Years Experience</span>
+        <h1>
+          Your Next Belize Adventure <span class="script-accent">Awaits</span>
+        </h1>
+        <p class="wander-hero-sub">
+          100% private inland Cayo tours &amp; airport transfers priced like regular shared tours—with all entrance fees, authentic Belizean lunch, cold bottled water, gear &amp; towels included.
+        </p>
+        <div class="hero-meta-strip">
+          <span>★ 5.0 Rated on TripAdvisor</span>
+          <span>·</span>
+          <span>✓ BTB Gold Standard Certified</span>
+          <span>·</span>
+          <span>✓ Direct Card Payments &amp; WhatsApp Concierge</span>
+        </div>
       </div>
-      <div class="hero-trust-row">
-        <span class="hero-trust-item">★ 5.0 Rated on TripAdvisor &amp; Peek</span>
-        <span class="hero-trust-item">✓ BTB Gold Standard Certified</span>
-        <span class="hero-trust-item">✓ Direct Card Payments &amp; WhatsApp Concierge</span>
-      </div>
+    </section>
+
+    <!-- Floating White Calendar / Availability Check Bar -->
+    <div class="container availability-bar-wrap">
+      <form class="availability-bar" id="hero-availability-form" aria-label="Check Belize tour availability">
+        <div class="avail-field">
+          <label class="avail-label" for="ha-tour">Which Adventure?</label>
+          <select id="ha-tour" class="avail-input">
+            {heroDropdownOptions.map((opt) => (
+              <option value={opt.id}>{opt.label}</option>
+            ))}
+          </select>
+        </div>
+
+        <div class="avail-field">
+          <label class="avail-label" for="ha-date">Tour / Arrival Date</label>
+          <input type="date" id="ha-date" class="avail-input" required />
+        </div>
+
+        <div class="avail-field">
+          <label class="avail-label" for="ha-end-date">End Date (Optional)</label>
+          <input type="date" id="ha-end-date" class="avail-input" />
+        </div>
+
+        <div class="avail-field">
+          <label class="avail-label" for="ha-guests">Travelers</label>
+          <select id="ha-guests" class="avail-input">
+            <option value="2" selected>2 Travelers</option>
+            <option value="3">3 Travelers</option>
+            <option value="4">4 Travelers</option>
+            <option value="5">5 Travelers</option>
+            <option value="6">6 Travelers</option>
+            <option value="7">7+ Private Group</option>
+          </select>
+        </div>
+
+        <button type="submit" class="avail-submit" aria-label="Check Availability">
+          <span>Check Availability</span>
+          <span aria-hidden="true">&rarr;</span>
+        </button>
+      </form>
     </div>
-  </section>
+  </div>
 
-  <!-- 2. Why CMATours Value Props Strip -->
-  <section class="section-tight section-stone">
+  <!-- 2. POPULAR EXPERIENCES (EXACT OWNER MOST-BOOKED ORDER 1–6) -->
+  <section class="section" style="padding-top: 1.5rem;">
     <div class="container">
-      <div class="value-grid">
-        <div class="value-box">
-          <div class="value-num">100% Private</div>
-          <h4>Your Own Vehicle &amp; Local Guide</h4>
-          <p style="margin: 0; font-size: 0.92rem;">
-            Never crammed into a 15-person van. Every tour is strictly private*—set your own pace, linger for photos, and ask endless questions.
+      <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1rem; margin-bottom: 2rem;">
+        <div>
+          <span class="eyebrow">Most Booked in San Ignacio</span>
+          <h2 style="margin-bottom: 0.25rem;">Popular Experiences</h2>
+          <p style="margin: 0; font-size: 0.96rem; color: var(--ink-600);">
+            100% private AC vehicle &amp; local guide · Entrance fees, lunch, bottled water &amp; towels included.
           </p>
         </div>
-        <div class="value-box">
-          <div class="value-num">Save 15–30%</div>
-          <h4>Regular-Tour Pricing, Direct</h4>
-          <p style="margin: 0; font-size: 0.92rem;">
-            Skip Viator &amp; Booking.com middleman commissions. Book directly with our San Ignacio family team and get better rates plus bundle credits.
-          </p>
-        </div>
-        <div class="value-box">
-          <div class="value-num">Door-to-Door</div>
-          <h4>All-In-One Mainland Logistics</h4>
-          <p style="margin: 0; font-size: 0.92rem;">
-            We handle your entire inland leg: BZE Airport pickup &rarr; 3–5 days of private Cayo tours &rarr; seamless transfer to the Water Taxi or coast.
-          </p>
-        </div>
-        <div class="value-box">
-          <div class="value-num">Gold Standard</div>
-          <h4>Licensed Ixtecoc Family Guides</h4>
-          <p style="margin: 0; font-size: 0.92rem;">
-            Founded in 2019 by brothers Damian, Agusto &amp; Wilton—Belize Tourism Board Gold Standard certified with spotless AC 4x4 vehicles.
-          </p>
-        </div>
-      </div>
-      <p style="font-size: 0.82rem; color: var(--ink-600); margin: 1rem 0 0;">
-        *Transparency note: Due to strict Belize Institute of Archaeology daily permit limits, <strong>ATM Cave</strong> must be pre-booked in advance and operates with <strong>100% private round-trip transportation</strong> plus a small capped group (max 6 guests) inside the cave. Every other CMATours excursion is 100% private start-to-finish.
-      </p>
-    </div>
-  </section>
-
-  <!-- 3. Top Flagship Private Inland Tours -->
-  <section class="section">
-    <div class="container">
-      <div class="section-header" style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; max-width: 100%; gap: 1rem;">
-        <div style="max-width: 680px;">
-          <span class="eyebrow">Top San Ignacio &amp; Cayo Excursions</span>
-          <h2 style="margin-bottom: 0.4rem;">Our Most Requested Inland Belize Tours</h2>
-          <p class="lead" style="margin-bottom: 0;">
-            Transparent starting-at USD rates—per-person pricing drops further for private groups of 3–6+.
-          </p>
-        </div>
-        <a href="/tours/" class="btn btn-outline">View All 14 Inland Experiences &rarr;</a>
+        <a href="/tours/" style="font-weight: 800; font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--terracotta);">
+          View All 12 Tours &rarr;
+        </a>
       </div>
 
-      <div class="grid-3">
-        {featuredTours.map((tour) => (
-          <TourCard tour={tour} />
+      <div class="pop-grid">
+        {mostBookedTours.map((tour) => (
+          <a href={`/tours/${tour.slug}/`} class="pop-card">
+            <div class="pop-card-media">
+              <img src={tour.heroImage} alt={tour.imageAlt} decoding="async" width="600" height="450" />
+              <span class="card-badge">{tour.privacyBadge}</span>
+            </div>
+            <div class="pop-card-body">
+              <h3 class="pop-card-title">{tour.shortTitle}</h3>
+              <div class="pop-card-sub">{tour.duration} · {tour.difficulty}</div>
+              <div class="pop-card-foot">
+                <div class="pop-price">
+                  From ${tour.startingPriceUsd} <span>/ person</span>
+                </div>
+                <span class="circle-arrow" aria-hidden="true">&rarr;</span>
+              </div>
+            </div>
+          </a>
         ))}
       </div>
+
+      <div style="margin-top: 1.5rem; padding: 1rem 1.25rem; background: var(--bg-white); border: 1px solid var(--border-warm); border-radius: var(--radius-md); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;">
+        <div>
+          <strong style="color: var(--emerald-950);">Looking for Actun Tunichil Muknal (ATM Cave)?</strong>
+          <span style="font-size: 0.9rem; color: var(--ink-600); display: block;">
+            Pre-booking required · Starting at $160/pp · 100% private transport + small max-6 cave group led by certified ATM guides Chiko &amp; Pedro.
+          </span>
+        </div>
+        <a href="/tours/atm-cave-tour-belize/" class="btn btn-primary btn-sm">View ATM Cave &amp; Pre-Book &rarr;</a>
+      </div>
     </div>
   </section>
 
-  <!-- 4. Book Direct vs. Viator / Booking.com Comparison -->
+  <!-- 3. WANDERLY SOFT SAGE 4-METRIC TRUST BANNER -->
+  <section class="section-tight">
+    <div class="container">
+      <div class="stats-strip">
+        <div>
+          <div class="stat-value">{SITE.yearsExperience}</div>
+          <div class="stat-label">Years Tourism Experience<br /><span style="font-size:0.75rem;opacity:0.8;">(Founded in 2019)</span></div>
+        </div>
+        <div>
+          <div class="stat-value">12+</div>
+          <div class="stat-label">Private Inland Tours &amp; Combos<br /><span style="font-size:0.75rem;opacity:0.8;">(Cayo, Pine Ridge &amp; Tikal)</span></div>
+        </div>
+        <div>
+          <div class="stat-value">{SITE.tripAdvisorRating} ★</div>
+          <div class="stat-label">TripAdvisor Rating<br /><span style="font-size:0.75rem;opacity:0.8;">Verified 5-Star Guest Reviews</span></div>
+        </div>
+        <div>
+          <div class="stat-value">100%</div>
+          <div class="stat-label">All-Inclusive Value<br /><span style="font-size:0.75rem;opacity:0.8;">Fees, Lunch, Gear, Water &amp; Towels</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. WANDERLY "CHOOSE YOUR JOURNEY / TRAVEL YOUR WAY" ASYMMETRIC BENTO COLLAGE -->
+  <section class="section">
+    <div class="container journey-split">
+      <div>
+        <span class="eyebrow">Choose Your Journey</span>
+        <h2>Explore Belize Your Way</h2>
+        <p style="font-size: 0.98rem; margin-bottom: 1.5rem;">
+          Whether you're climbing ancient Maya temples, floating through limestone caves, spotting tropical toucans, or booking seamless BZE airport transfers—our licensed local guides craft every private day around your pace.
+        </p>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
+          <a href="/tours/" class="btn btn-emerald">Browse All Tours</a>
+          <a href="/packages/#trip-builder" class="btn btn-outline">Build 3–5 Day Trip</a>
+        </div>
+      </div>
+
+      <div class="bento-mosaic">
+        <a href="/tours/#maya-ruins" class="bento-tile bento-tall">
+          <img src="/images/caracol-caana-temple.webp" alt="Caracol, Tikal, Xunantunich and Cahal Pech Maya Ruins Belize" decoding="async" />
+          <div class="bento-tile-text">
+            <h3 class="bento-tile-title">Ancient Maya Ruins</h3>
+            <span class="bento-tile-sub">Caracol · Tikal · Xunantunich · Cahal Pech</span>
+          </div>
+        </a>
+
+        <a href="/tours/#caving" class="bento-tile bento-wide">
+          <img src="/images/cave-tubing-nohoch-cheen.webp" alt="Barton Creek Cave, ATM Cave, Cave Tubing and Crystal Cave Belize" decoding="async" />
+          <div class="bento-tile-text">
+            <h3 class="bento-tile-title">Sacred Caves &amp; Underworld</h3>
+            <span class="bento-tile-sub">Barton Creek · Cave Tubing &amp; Zip Line · ATM Cave · Crystal Cave</span>
+          </div>
+        </a>
+
+        <a href="/tours/#waterfalls" class="bento-tile">
+          <img src="/images/mountain-pine-ridge-rio-on-pools.webp" alt="Mountain Pine Ridge Waterfalls, Pontoon Boat and Horseback Riding Belize" decoding="async" />
+          <div class="bento-tile-text">
+            <h3 class="bento-tile-title">Waterfalls &amp; Rivers</h3>
+            <span class="bento-tile-sub">Rio On Pools · Pontoon · Horseback</span>
+          </div>
+        </a>
+
+        <a href="/belize-airport-transfers/" class="bento-tile">
+          <img src="/images/belize-birding-tour.webp" alt="Belize Birding, San Ignacio Culture Day and Private BZE Airport Transfers" decoding="async" />
+          <div class="bento-tile-text">
+            <h3 class="bento-tile-title">Birding, Culture &amp; Transfers</h3>
+            <span class="bento-tile-sub">Birding · Chocolate · $150 BZE Transfers</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. ALL-IN-ONE MAINLAND PACKAGES & PRIVATE TRANSFERS STRIP -->
   <section class="section section-stone">
     <div class="container">
-      <div class="section-header centered">
-        <span class="eyebrow">Skip the 20–30% Middleman Markup</span>
-        <h2>Why Savvy Travelers Book Direct on ToursInSanIgnacio.com</h2>
-        <p class="lead">
-          You may have spotted CMATours on Booking.com, Marriott Activities, or Peek. Booking directly on our website gets you the exact same Ixtecoc family guides—with better rates and direct perks.
-        </p>
-      </div>
-
-      <div class="table-wrap">
-        <table class="compare-table">
-          <thead>
-            <tr>
-              <th>What You Get</th>
-              <th class="col-direct">Direct with CMATours (Here)</th>
-              <th>Big Booking Sites (Viator / Booking.com)</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Tour Privacy</strong></td>
-              <td class="col-direct">100% Private Guide &amp; Vehicle* (regular-tour value)</td>
-              <td>Often shared 12–18 person vans or +35–60% private markups</td>
-            </tr>
-            <tr>
-              <td><strong>Commission Markup</strong></td>
-              <td class="col-direct">$0 Middleman Fees + {SITE.promoSavings} Bundle Credit (<code>{SITE.promoCode}</code>)</td>
-              <td>20–30% platform commission baked into ticket price</td>
-            </tr>
-            <tr>
-              <td><strong>Pre-Trip Planning</strong></td>
-              <td class="col-direct">Direct WhatsApp with Wilton (+501 673-8687) before you land</td>
-              <td>Automated ticket bots &amp; slow third-party call centers</td>
-            </tr>
-            <tr>
-              <td><strong>Multi-Day &amp; Transfers</strong></td>
-              <td class="col-direct">Seamless BZE Airport pickup + En-Route Zoo/Cave stops + Custom Bundles</td>
-              <td>Fragmented single tickets with separate drivers every day</td>
-            </tr>
-            <tr>
-              <td><strong>Direct Card Payment</strong></td>
-              <td class="col-direct">Secure direct card link (30% deposit or full) + Weather Guarantee</td>
-              <td>100% upfront payment locked inside third-party platform</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </section>
-
-  <!-- 5. All-In-One 3–5 Day Mainland Packages -->
-  <section class="section">
-    <div class="container">
-      <div class="section-header centered">
-        <span class="eyebrow">All-In-One Mainland Belize Specialist</span>
-        <h2>Let One Trusted Family Handle Your Entire Inland Leg</h2>
-        <p class="lead">
-          Splitting Belize between the jungle and the islands? We coordinate your BZE Airport pickup, 3–5 days of private Cayo adventures, and seamless drop-off at the Belize City Water Taxi, Placencia, or airport.
-        </p>
+      <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1rem; margin-bottom: 2rem;">
+        <div style="max-width: 680px;">
+          <span class="eyebrow">All-In-One Inland Logistics · Zero OTA Markups</span>
+          <h2 style="margin-bottom: 0.35rem;">3–5 Day Mainland Packages &amp; Private Transfers</h2>
+          <p style="margin: 0; font-size: 0.96rem; color: var(--ink-600);">
+            We handle your entire inland Belize leg end-to-end: BZE Airport / Water Taxi pickup (<strong>$150 flat 1–4 guests</strong>, optional <strong>+$45/pp Belize Zoo stop</strong>), private daily tours, and smooth transfer to Dangriga, Hopkins, Placencia, or the Water Taxi.
+          </p>
+        </div>
+        <a href="/belize-airport-transfers/" class="btn btn-outline btn-sm">All Transfer Rates &rarr;</a>
       </div>
 
       <div class="grid-3">
@@ -182,9 +251,6 @@ const featuredTours = FLAGSHIP_TOURS.slice(0, 6);
               <div class="card-meta"><span>{pkg.duration}</span></div>
               <h3 class="card-title">{pkg.name}</h3>
               <p class="card-excerpt">{pkg.summary}</p>
-              <p style="font-size: 0.82rem; font-weight: 700; color: var(--terracotta); margin-bottom: 1rem;">
-                {pkg.savingsNote}
-              </p>
               <div class="card-footer">
                 <div class="price-block">
                   <span class="price-label">Packages start at</span>
@@ -196,111 +262,155 @@ const featuredTours = FLAGSHIP_TOURS.slice(0, 6);
           </article>
         ))}
       </div>
+
+      <div style="margin-top: 2rem; text-align: center; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.85rem;">
+        <a href="/about/" class="btn btn-emerald btn-sm">Meet Our 8 Licensed Belizean Guides</a>
+        <a href={waDirect} target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">WhatsApp Wilton (+501 673-8687)</a>
+      </div>
     </div>
   </section>
 
-  <!-- 6. BZE Airport Transfers + En-Route Adventure Hack -->
-  <section class="section section-emerald">
+  <!-- 6. WANDERLY SPLIT EMERALD TESTIMONIAL CAROUSEL -->
+  <section class="section">
     <div class="container">
-      <div class="grid-2" style="align-items: center; gap: 2.5rem;">
-        <div>
-          <span class="eyebrow">Belize International Airport (BZE) ↔ San Ignacio</span>
-          <h2>Don't Waste Your Arrival Day Sitting in a Shuttle</h2>
-          <p>
-            Skip expensive rental cars and slow shared airport buses. Our private AC 4x4s and vans meet you right outside BZE arrivals starting at <strong>$145 USD flat per vehicle (1–3 guests)</strong>—and because both the <strong>Belize Zoo</strong> and <strong>Nohoch Che'en Cave Tubing</strong> sit right along the highway to San Ignacio, you can turn transfer day into your first adventure while your luggage stays locked safely inside our vehicle.
-          </p>
-          <ul class="check-list" style="color: #ffffff;">
-            <li style="color: rgba(255,255,255,0.9);">Private BZE Airport &harr; San Ignacio &amp; Cayo Jungle Lodges</li>
-            <li style="color: rgba(255,255,255,0.9);">Private San Ignacio &harr; Belize City Water Taxi (Ambergris Caye / Caye Caulker)</li>
-            <li style="color: rgba(255,255,255,0.9);">Scenic Hummingbird Highway transfers to Placencia &amp; Hopkins</li>
-          </ul>
-          <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem;">
-            <a href="/belize-airport-transfers/" class="btn btn-primary">View Transfer Rates &amp; Stops</a>
-            <a href={waDirect} target="_blank" rel="noopener" class="btn btn-outline-light">WhatsApp Flight Details</a>
+      <div class="story-split">
+        <div class="story-panel">
+          <div>
+            <span class="eyebrow" style="color: #f4b783;">Traveler Stories · 5.0★ TripAdvisor &amp; Peek</span>
+            <h2>Loved by Explorers Worldwide</h2>
+            <div class="stars" style="margin-bottom: 0.75rem;" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="story-quote-text" id="story-quote">&ldquo;{VERIFIED_REVIEWS[0].quote}&rdquo;</p>
+            <div>
+              <strong id="story-author" style="display: block; color: #ffffff;">— {VERIFIED_REVIEWS[0].author}</strong>
+              <span id="story-meta" style="font-size: 0.84rem; color: rgba(255,255,255,0.75);">
+                {VERIFIED_REVIEWS[0].tour} · {VERIFIED_REVIEWS[0].source}
+              </span>
+            </div>
+          </div>
+
+          <div class="story-controls">
+            <div class="story-dots" id="story-dots" role="tablist" aria-label="Review slides">
+              {VERIFIED_REVIEWS.map((_, idx) => (
+                <button
+                  type="button"
+                  class:list={['story-dot', { active: idx === 0 }]}
+                  data-slide={idx}
+                  aria-label={`View review ${idx + 1}`}
+                ></button>
+              ))}
+            </div>
+            <div class="story-arrows">
+              <button type="button" class="story-arrow-btn" id="story-prev" aria-label="Previous review">&larr;</button>
+              <button type="button" class="story-arrow-btn" id="story-next" aria-label="Next review">&rarr;</button>
+            </div>
           </div>
         </div>
-        <div style="border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-lg);">
+
+        <div class="story-photo">
           <img
-            src="/images/belize-airport-private-transfer.webp"
-            alt="Private air-conditioned transfer from Belize Airport BZE to San Ignacio with CMATours"
+            src="/images/tour-guests-maya-temple.webp"
+            alt="Happy Classic Maya Adventure Tours guests at ancient Belize Maya temples"
             decoding="async"
-            width="800"
-            height="533"
           />
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 7. Real Verified 5-Star Guest Reviews -->
-  <section class="section">
-    <div class="container">
-      <div class="section-header centered">
-        <span class="eyebrow">Real Guest Feedback · TripAdvisor &amp; Peek</span>
-        <h2>Why American Travelers Recommend Damian, Agusto &amp; Wilton</h2>
-        <p class="lead">
-          Spotless private vehicles, deep Maya archaeological storytelling, and family warmth you never get from big-bus operators.
+  <!-- 7. WANDERLY INLINE FREE BELIZE PLANNER PDF BAR -->
+  <section class="inline-lead-strip">
+    <div class="container inline-lead-grid">
+      <div>
+        <span class="eyebrow" style="margin-bottom: 0.3rem;">Free 6-Page Branded PDF + {SITE.promoSavings} Credit</span>
+        <h3 style="margin: 0 0 0.25rem; font-size: 1.45rem;">Get Our San Ignacio &amp; Inland Belize Insider Planner</h3>
+        <p style="margin: 0; font-size: 0.92rem; color: var(--ink-600);">
+          3–5 day itineraries, ATM Cave &amp; Tikal border cheat sheets, BZE transfer hacks &amp; official <code>{SITE.promoCode}</code> voucher.
         </p>
       </div>
-
-      <div class="grid-3">
-        {VERIFIED_REVIEWS.map((rev) => (
-          <blockquote class="review-card" style="margin: 0;">
-            <div>
-              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-              <p class="review-quote" style="margin-top: 0.65rem;">&ldquo;{rev.quote}&rdquo;</p>
-            </div>
-            <div style="border-top: 1px solid var(--border-subtle); padding-top: 0.85rem;">
-              <div class="review-author">{rev.author}</div>
-              <div class="review-source">{rev.tour} · {rev.source}</div>
-            </div>
-          </blockquote>
-        ))}
+      <div>
+        <form class="inline-lead-form" id="home-inline-pdf-form">
+          <input type="email" id="home-pdf-email" placeholder="Enter your email for instant PDF..." required aria-label="Email address" />
+          <button type="submit" class="btn btn-primary">Get Free PDF</button>
+        </form>
+        <p id="home-pdf-msg" style="display:none; font-size:0.84rem; color: var(--emerald-900); font-weight:700; margin: 0.5rem 0 0;"></p>
       </div>
     </div>
   </section>
-
-  <!-- 8. Meet the Ixtecoc Family -->
-  <section class="section section-stone">
-    <div class="container">
-      <div class="section-header centered">
-        <span class="eyebrow">Family-Owned in Santa Elena &amp; San Ignacio Since 2019</span>
-        <h2>Meet the Brothers Behind Classic Maya Adventure Tours</h2>
-        <p class="lead">
-          When you book with CMATours, you aren't handed off to a random subcontractor—you're welcomed like family by the licensed local Belizean guides who built this company.
-        </p>
-      </div>
-
-      <div class="grid-3">
-        {FOUNDERS.map((founder) => (
-          <article class="card">
-            <div class="card-media" style="aspect-ratio: 4 / 3;">
-              <img
-                src={founder.image}
-                alt={`${founder.name} — ${founder.role} at Classic Maya Adventure Tours Belize`}
-                decoding="async"
-                width="600"
-                height="450"
-              />
-            </div>
-            <div class="card-body">
-              <span class="eyebrow" style="margin-bottom: 0.25rem; font-size: 0.72rem;">{founder.specialty}</span>
-              <h3 class="card-title">{founder.name}</h3>
-              <p style="font-size: 0.84rem; font-weight: 700; color: var(--emerald-800); margin-bottom: 0.6rem;">
-                {founder.role}
-              </p>
-              <p class="card-excerpt" style="margin-bottom: 0;">{founder.bio}</p>
-            </div>
-          </article>
-        ))}
-      </div>
-
-      <div style="text-align: center; margin-top: 2rem;">
-        <a href="/about/" class="btn btn-outline">Read Our Family Story &amp; View Tour Photo Gallery &rarr;</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 9. Lead Magnet: Free 6-Page Branded PDF Insider Planner -->
-  <LeadMagnetBanner />
 </BaseLayout>
+
+<script is:inline define:vars={{ reviews: VERIFIED_REVIEWS, web3Key: SITE.integrations.web3formsAccessKey, promoCode: SITE.promoCode }}>
+  (() => {
+    // 1. Default date on Hero Availability Calendar Bar
+    const dateEl = document.getElementById('ha-date');
+    const endDateEl = document.getElementById('ha-end-date');
+    if (dateEl && !dateEl.value) {
+      const d = new Date();
+      d.setDate(d.getDate() + 14);
+      dateEl.value = d.toISOString().split('T')[0];
+    }
+
+    const availForm = document.getElementById('hero-availability-form');
+    availForm?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const tour = document.getElementById('ha-tour')?.value || '';
+      const date = dateEl?.value || '';
+      const endDate = endDateEl?.value || '';
+      const guests = document.getElementById('ha-guests')?.value || '2';
+      if (typeof window.openCMABooking === 'function') {
+        window.openCMABooking({ tour, date, endDate, guests });
+      }
+    });
+
+    // 2. Testimonial Carousel
+    let idx = 0;
+    const qEl = document.getElementById('story-quote');
+    const aEl = document.getElementById('story-author');
+    const mEl = document.getElementById('story-meta');
+    const dots = Array.from(document.querySelectorAll('#story-dots .story-dot'));
+
+    function renderSlide(nextIdx) {
+      idx = (nextIdx + reviews.length) % reviews.length;
+      const r = reviews[idx];
+      if (qEl) qEl.innerHTML = `&ldquo;${r.quote}&rdquo;`;
+      if (aEl) aEl.textContent = `— ${r.author}`;
+      if (mEl) mEl.textContent = `${r.tour} · ${r.source}`;
+      dots.forEach((dot, i) => dot.classList.toggle('active', i === idx));
+    }
+
+    document.getElementById('story-prev')?.addEventListener('click', () => renderSlide(idx - 1));
+    document.getElementById('story-next')?.addEventListener('click', () => renderSlide(idx + 1));
+    dots.forEach((dot, i) => dot.addEventListener('click', () => renderSlide(i)));
+
+    // 3. Inline Free PDF Capture Form
+    const pdfForm = document.getElementById('home-inline-pdf-form');
+    const pdfMsg = document.getElementById('home-pdf-msg');
+    pdfForm?.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const email = document.getElementById('home-pdf-email')?.value || '';
+      if (web3Key) {
+        try {
+          await fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              access_key: web3Key,
+              subject: 'Homepage Insider Planner PDF Download',
+              email,
+              message: `Visitor downloaded the 6-Page San Ignacio Insider Planner PDF from the homepage bar. Email: ${email}`,
+            }),
+          });
+        } catch (_) {}
+      }
+      if (pdfMsg) {
+        pdfMsg.innerHTML = `Your PDF download has started! (<a href="/downloads/San-Ignacio-Belize-Insider-Trip-Planner-CMATours.pdf" download style="text-decoration:underline;">Open PDF now</a>) · Use code ${promoCode} for $25–$50 off!`;
+        pdfMsg.style.display = 'block';
+      }
+      const a = document.createElement('a');
+      a.href = '/downloads/San-Ignacio-Belize-Insider-Trip-Planner-CMATours.pdf';
+      a.download = 'San-Ignacio-Belize-Insider-Trip-Planner-CMATours.pdf';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+    });
+  })();
+</script>

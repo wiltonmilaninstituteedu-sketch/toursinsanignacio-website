@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import LeadMagnetBanner from '../components/LeadMagnetBanner.astro';
-import { SITE, FOUNDERS, VERIFIED_REVIEWS } from '../data/site';
+import { SITE, FOUNDERS, EXTENDED_GUIDES, VERIFIED_REVIEWS } from '../data/site';
 
 const galleryItems = [
   { src: '/images/caracol-maya-ruins-belize.webp', alt: 'Caracol Caana Maya temple surrounded by Chiquibul rainforest in Belize' },
@@ -17,18 +17,18 @@ const galleryItems = [
 ---
 
 <BaseLayout
-  title="About Us | Meet the Ixtecoc Family | Classic Maya Adventure Tours Belize"
-  description="Founded in 2019 in Santa Elena / San Ignacio by brothers Damian, Agusto, and Wilton Ixtecoc. BTB Gold Standard certified inland Belize tour operator offering 100% private tours at regular-tour value."
+  title="About Us & Our Licensed Guides | Classic Maya Adventure Tours Belize"
+  description="Founded in 2019 with over 15 years in Belize tourism. Meet co-founders Damian, Agusto & Wilton Ixtecoc plus our licensed local guides Joe (Jose), Darwin, Philip, and certified ATM specialists Chiko & Pedro."
   canonicalPath="/about/"
 >
   <section class="page-hero">
     <img src="/images/about-belize-culture.webp" alt="Classic Maya Adventure Tours family-owned Belize guides" class="hero-bg" />
     <div class="container">
-      <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>About Us</span></div>
-      <span class="eyebrow" style="color: #f4b783;">Founded in 2019 · #87 George Price Highway, Santa Elena</span>
-      <h1>Meet the Family Behind Classic Maya Adventure Tours</h1>
+      <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>About Us &amp; Guides</span></div>
+      <span class="eyebrow" style="color: #f4b783;">Founded 2019 · 15+ Years in Belize Tourism · #87 George Price Highway</span>
+      <h1>Meet the Family &amp; Licensed Guides Behind CMATours</h1>
       <p>
-        We&rsquo;re not a faceless booking platform or big-bus operator. We&rsquo;re three Belizean brothers born and raised in Cayo who believe every visitor deserves a personal, unhurried, 100% private journey into the Maya heartland.
+        We&rsquo;re a tight-knit local team based right in Santa Elena / San Ignacio—combining 15+ years of guiding expertise with 100% private inland Belize adventures priced like regular shared tours.
       </p>
     </div>
   </section>
@@ -38,39 +38,40 @@ const galleryItems = [
       <div class="grid-2" style="align-items: center; gap: 2.5rem;">
         <div>
           <span class="eyebrow">Our Story &amp; Promise</span>
-          <h2>Why We Run Private Tours at Regular-Tour Prices</h2>
+          <h2>15+ Years in Belize Tourism — 100% Private at Regular-Tour Value</h2>
           <p>
-            When Damian, Agusto, and Wilton Ixtecoc founded Classic Maya Adventure Tours (CMATours) in 2019 in Santa Elena / San Ignacio, we noticed a frustrating gap for travelers visiting Belize: you either got squeezed into crowded 15-person shared tour vans, or you paid luxury-resort private markups double the price.
+            When brothers Damian, Agusto, and Wilton Ixtecoc launched Classic Maya Adventure Tours (CMATours) in 2019 out of Santa Elena / San Ignacio, they already carried over 15 years of hands-on Belize tourism experience. They built CMATours around a simple promise: deliver <strong>100% private tours</strong>—your own spotless AC vehicle, your own licensed guide, all entrance fees, authentic Belizean lunch, cold bottled water, gear, and towels included—without the inflated resort or OTA markups.
           </p>
           <p>
-            Because we operate directly out of our own office at <strong>{SITE.address.full}</strong> with our own spotless AC 4Runner/SUV fleet and licensed family guides, we cut out third-party commissions—so couples, families, and private groups can enjoy <strong>100% private inland adventures</strong> (with transparent small-group max-6 cave access on pre-booked ATM Cave) for virtually the same rate others charge for shared buses.
+            Today our team operates directly from <strong>{SITE.address.full}</strong> with our full roster of licensed Belizean guides—including <strong>Joe (Jose)</strong>, <strong>Darwin</strong>, <strong>Philip</strong>, and certified ATM Cave specialists <strong>Chiko</strong> and <strong>Pedro</strong>—earning a <strong>5.0★ rating on TripAdvisor</strong>.
           </p>
           <div style="display: flex; align-items: center; gap: 1rem; margin-top: 1.5rem; padding: 1rem; background: var(--bg-white); border: 1px solid var(--border-warm); border-radius: var(--radius-md);">
             <img src="/images/btb-gold-standard.png" alt="Belize Tourism Board Gold Standard Certification Badge" style="height: 64px; width: auto;" />
             <div>
               <strong style="color: var(--emerald-950); display: block;">Belize Tourism Board Gold Standard Certified</strong>
-              <span style="font-size: 0.86rem; color: var(--ink-600);">Licensed local tour operator · Clean insured AC vehicles · Certified safety &amp; archaeological guides</span>
+              <span style="font-size: 0.86rem; color: var(--ink-600);">Licensed local tour operator · Clean insured AC vehicles · Certified archaeological &amp; caving guides</span>
             </div>
           </div>
         </div>
         <div style="border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md);">
-          <img src="/images/tour-guests-maya-temple.webp" alt="CMATours guests exploring ancient Maya temples in Belize" loading="lazy" />
+          <img src="/images/tour-guests-maya-temple.webp" alt="CMATours guests exploring ancient Maya temples in Belize" decoding="async" />
         </div>
       </div>
     </div>
   </section>
 
+  <!-- Co-Founders -->
   <section class="section section-stone">
     <div class="container">
       <div class="section-header centered">
-        <span class="eyebrow">Your Guides &amp; Trip Concierge</span>
+        <span class="eyebrow">Founders &amp; Lead Guides</span>
         <h2>The Ixtecoc Brothers</h2>
       </div>
       <div class="grid-3">
         {FOUNDERS.map((founder) => (
           <article class="card">
             <div class="card-media" style="aspect-ratio: 4 / 3;">
-              <img src={founder.image} alt={`${founder.name} — ${founder.role}`} loading="lazy" />
+              <img src={founder.image} alt={`${founder.name} — ${founder.role}`} decoding="async" />
             </div>
             <div class="card-body">
               <span class="eyebrow" style="font-size: 0.72rem; margin-bottom: 0.25rem;">{founder.specialty}</span>
@@ -79,6 +80,25 @@ const galleryItems = [
               <p class="card-excerpt" style="margin-bottom: 0;">{founder.bio}</p>
             </div>
           </article>
+        ))}
+      </div>
+
+      <!-- Extended Licensed Guide & ATM Specialist Roster -->
+      <div class="section-header centered" style="margin-top: 3.5rem;">
+        <span class="eyebrow">Our Full Licensed Guide Team</span>
+        <h2>Meet Our Dedicated Cayo &amp; ATM Cave Specialist Guides</h2>
+        <p class="lead">
+          Every guide on our roster is BTB-licensed, deeply rooted in Belizean culture and archaeology, and trained for safe, personal private adventures.
+        </p>
+      </div>
+      <div class="grid-3">
+        {EXTENDED_GUIDES.map((g) => (
+          <div class="value-box">
+            <span class="eyebrow" style="font-size: 0.7rem; margin-bottom: 0.25rem;">{g.specialty}</span>
+            <h3 style="margin-bottom: 0.25rem;">{g.name}</h3>
+            <p style="font-size: 0.84rem; font-weight: 700; color: var(--emerald-800); margin-bottom: 0.55rem;">{g.role}</p>
+            <p style="margin: 0; font-size: 0.91rem;">{g.bio}</p>
+          </div>
         ))}
       </div>
     </div>
@@ -95,7 +115,7 @@ const galleryItems = [
       <div class="grid-3" style="gap: 1rem;">
         {galleryItems.map((item) => (
           <figure style="margin: 0; border-radius: var(--radius-md); overflow: hidden; aspect-ratio: 4 / 3; border: 1px solid var(--border-warm);">
-            <img src={item.src} alt={item.alt} loading="lazy" style="width: 100%; height: 100%; object-fit: cover;" />
+            <img src={item.src} alt={item.alt} decoding="async" style="width: 100%; height: 100%; object-fit: cover;" />
           </figure>
         ))}
       </div>
@@ -106,7 +126,7 @@ const galleryItems = [
   <section class="section section-stone">
     <div class="container">
       <div class="section-header centered">
-        <span class="eyebrow">5.0★ Guest Satisfaction</span>
+        <span class="eyebrow">5.0★ TripAdvisor Rating</span>
         <h2>What Travelers Say After Touring with Us</h2>
       </div>
       <div class="grid-3">

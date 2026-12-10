@@ -1,0 +1,42 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../data/site';
+---
+
+<BaseLayout
+  title="Privacy Policy | Classic Maya Adventure Tours (CMATours) Belize"
+  description="Privacy policy for Classic Maya Adventure Tours (toursinsanignacio.com), explaining how guest inquiry, booking, and travel planner download information is handled securely."
+  canonicalPath="/privacy/"
+>
+  <section class="page-hero">
+    <img src="/images/hero-river-valley-aerial.webp" alt="Belize jungle landscape" class="hero-bg" />
+    <div class="container">
+      <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>Privacy Policy</span></div>
+      <h1>Privacy Policy</h1>
+      <p>Effective Date: January 1, 2026 · {SITE.name} ({SITE.shortName})</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container" style="max-width: 840px;">
+      <h2>1. Information We Collect</h2>
+      <p>When you check tour availability, request a custom Belize itinerary, or download our free San Ignacio Insider Planner PDF on <strong>toursinsanignacio.com</strong>, we collect only the details you voluntarily provide—such as your name, email address, travel dates, group size, hotel pickup details, and WhatsApp/phone contact information.</p>
+
+      <h2>2. How We Use Your Information</h2>
+      <p>We use your information strictly to:</p>
+      <ul class="check-list">
+        <li>Confirm tour availability, ATM Cave permits, and private transfer logistics</li>
+        <li>Send secure direct card payment links, booking confirmations, and pickup times</li>
+        <li>Deliver your requested Belize Trip Planner PDF and helpful pre-trip tips</li>
+        <li>Communicate with you regarding weather updates or schedule adjustments</li>
+      </ul>
+      <p>We <strong>never</strong> sell, rent, or trade your personal information to third-party marketers.</p>
+
+      <h2>3. Payment Security</h2>
+      <p>Direct credit/debit card transactions are processed through encrypted PCI-compliant third-party payment gateways. Classic Maya Adventure Tours never stores your raw credit card number on this website.</p>
+
+      <h2>4. Contact &amp; Data Requests</h2>
+      <p>You may request access to, correction of, or deletion of your contact information at any time by emailing <a href={`mailto:${SITE.email}`} style="text-decoration: underline;">{SITE.email}</a> or messaging {SITE.phoneDisplay}. Office address: {SITE.address.full}.</p>
+    </div>
+  </section>
+</BaseLayout>

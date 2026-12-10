@@ -5,23 +5,23 @@ import { TRANSFER_ROUTES } from '../data/packages';
 import { SITE, buildWhatsAppUrl } from '../data/site';
 
 const waTransfer = buildWhatsAppUrl(
-  "Hi Wilton! I'd like to book a private Belize transfer (BZE Airport / San Ignacio / Water Taxi). Here are my flight details:"
+  "Hi Wilton! I'd like to book a private Belize transfer (BZE Airport / Water Taxi / San Ignacio / Coast). Here are my flight & group details:"
 );
 ---
 
 <BaseLayout
-  title="Private Belize Airport (BZE) to San Ignacio Transfers + En-Route Tours | CMATours"
-  description="Reliable private AC transfers between Belize International Airport (BZE), San Ignacio, Belize City Water Taxi, Placencia & Hopkins. Flat per-vehicle rates from $145 USD with optional Belize Zoo or Cave Tubing stops."
+  title="Private Belize Airport (BZE) to San Ignacio Transfers + Belize Zoo Stop | CMATours"
+  description="Reliable private AC ground transfers in Belize: BZE Airport / Water Taxi / Municipal ↔ San Ignacio ($150 for 1–4 guests, +$15/extra pax), Dangriga ($175), Hopkins ($200), Placencia ($225). Add Belize Zoo en route for $45/pp."
   canonicalPath="/belize-airport-transfers/"
 >
   <section class="page-hero">
     <img src="/images/belize-airport-private-transfer.webp" alt="Private SUV transfer from Belize International Airport BZE to San Ignacio" class="hero-bg" />
     <div class="container">
       <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>Belize Airport &amp; Countrywide Transfers</span></div>
-      <span class="eyebrow" style="color: #f4b783;">Door-to-Door Private Ground Transfers · Flat Per-Vehicle Rates</span>
+      <span class="eyebrow" style="color: #f4b783;">Door-to-Door Private Ground Transfers · Flat Rate for 1–4 Guests</span>
       <h1>Private Belize Airport (BZE) &amp; Countrywide Ground Transfers</h1>
       <p>
-        Land stress-free at Philip Goldson International Airport (BZE). Your friendly CMATours driver meets you outside arrivals in a spotless AC 4x4 or van—and we can stop at the Belize Zoo or Cave Tubing right along the highway so you don&rsquo;t waste a travel day.
+        Land stress-free at Philip Goldson International Airport (BZE), Belize Municipal Airport (TZA), or the Belize City Water Taxi. Your CMATours driver greets you in a spotless AC vehicle—and you can add The Belize Zoo en route for just <strong>$45 USD/person</strong>!
       </p>
     </div>
   </section>
@@ -29,10 +29,10 @@ const waTransfer = buildWhatsAppUrl(
   <section class="section">
     <div class="container">
       <div class="section-header">
-        <span class="eyebrow">Transparent Starting-At Flat Vehicle Rates</span>
-        <h2>Popular Private Belize Transfer Routes</h2>
+        <span class="eyebrow">Transparent Flat Rates (1–4 Guests · Vice Versa)</span>
+        <h2>Private Belize Ground Transfer Rates</h2>
         <p class="lead">
-          Rates are <strong>per private vehicle</strong> (not per person!) for 1–3 guests, with spacious private vans available for 4–12 travelers. Bundle your transfer with any San Ignacio tour to unlock your <strong>{SITE.promoSavings} Direct Credit</strong>.
+          All routes below operate <strong>vice versa</strong> in your own private air-conditioned vehicle with cold bottled water onboard. Bundle your transfer with San Ignacio tours to unlock your <strong>{SITE.promoSavings} Direct Credit ({SITE.promoCode})</strong>.
         </p>
       </div>
 
@@ -51,13 +51,20 @@ const waTransfer = buildWhatsAppUrl(
               <ul class="check-list" style="font-size: 0.88rem; margin-top: 0;">
                 {tr.popularEnRouteStops.map((stop) => <li>{stop}</li>)}
               </ul>
-              <p style="font-size: 0.8rem; color: var(--ink-600); margin-bottom: 1rem;">{tr.vehicleInfo}</p>
+              <p style="font-size: 0.82rem; color: var(--ink-600); margin-bottom: 1rem;">
+                <strong>Flat Rate (1–4 Guests):</strong> ${tr.flatRate1to4Usd} USD &nbsp;·&nbsp; <strong>Each Additional Guest (5+):</strong> +${tr.extraPaxUsd} USD / pax
+              </p>
               <div class="card-footer">
                 <div class="price-block">
-                  <span class="price-label">Private Vehicle Starts At</span>
-                  <span class="price-value">${tr.startingFlatUsd} <span class="price-unit">USD flat</span></span>
+                  <span class="price-label">Private Vehicle (1–4 Guests)</span>
+                  <span class="price-value">${tr.flatRate1to4Usd} <span class="price-unit">USD flat</span></span>
                 </div>
-                <button type="button" class="btn btn-primary btn-sm" data-open-booking data-tour="bze-airport-transfer">
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm"
+                  data-open-booking
+                  data-tour={tr.id.includes('placencia') ? 'transfer-placencia' : tr.id.includes('hopkins') ? 'transfer-hopkins' : tr.id.includes('dangriga') ? 'transfer-dangriga' : 'bze-airport-transfer'}
+                >
                   Book Transfer
                 </button>
               </div>
@@ -73,12 +80,12 @@ const waTransfer = buildWhatsAppUrl(
       <div class="grid-2" style="align-items: center; gap: 2.5rem;">
         <div>
           <span class="eyebrow">Belize Insider Travel Hack</span>
-          <h2>Turn Your 2-Hour Highway Drive Into an Adventure</h2>
+          <h2>Add The Belize Zoo En Route for Just $45 USD / Person</h2>
           <p>
-            Flying into BZE before 1:00 PM or departing San Ignacio on an afternoon flight? Both <strong>The Belize Zoo</strong> (Mile 29) and <strong>Nohoch Che'en Cave Tubing &amp; Ziplining</strong> (Mile 37) sit right off the George Price Highway between Belize City and San Ignacio.
+            Flying into BZE before 1:00 PM or heading from San Ignacio to the Water Taxi? Both <strong>The Belize Zoo</strong> (Mile 29) and <strong>Nohoch Che'en Cave Tubing</strong> (Mile 37) sit right off the George Price Highway between Belize City and San Ignacio.
           </p>
           <p>
-            Instead of backtracking later in your trip, your private CMATours driver keeps your suitcases safely locked inside our AC vehicle while your family explores rescued jaguars and tapirs or floats through ancient limestone caves—then drops you straight at your hotel or water taxi!
+            The Belize Zoo is offered exclusively as a <strong>$45 USD/person add-on</strong> paired with your private transfer or Cave Tubing tour (all entrance fees included!). Your suitcases stay safely locked inside our AC vehicle while your family meets rescued jaguars, tapirs, and toucans—saving an entire day of your vacation.
           </p>
           <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem;">
             <a href={waTransfer} target="_blank" rel="noopener" class="btn btn-whatsapp">WhatsApp Flight &amp; Stop Details</a>
@@ -87,17 +94,17 @@ const waTransfer = buildWhatsAppUrl(
         </div>
         <div class="grid-2" style="gap: 1rem;">
           <div class="card">
-            <div class="card-media"><img src="/images/belize-zoo-wildlife.webp" alt="Belize Zoo en-route stop between BZE Airport and San Ignacio" loading="lazy" /></div>
+            <div class="card-media"><img src="/images/belize-zoo-wildlife.webp" alt="Belize Zoo $45 en-route stop between BZE Airport and San Ignacio" decoding="async" /></div>
             <div class="card-body" style="padding: 1rem;">
-              <h4 style="margin-bottom: 0.3rem;">Belize Zoo En-Route Stop</h4>
-              <p style="font-size: 0.85rem; margin: 0;">Add 1.5–2 hrs · Rescued native jaguars, tapirs &amp; toucans.</p>
+              <h4 style="margin-bottom: 0.3rem;">Belize Zoo Add-On (+$45/pp)</h4>
+              <p style="font-size: 0.85rem; margin: 0;">Entrance fees included · Rescued native jaguars, tapirs &amp; toucans right off the highway.</p>
             </div>
           </div>
           <div class="card">
-            <div class="card-media"><img src="/images/cave-tubing-nohoch-cheen.webp" alt="Nohoch Che'en Cave Tubing en-route stop on George Price Highway" loading="lazy" /></div>
+            <div class="card-media"><img src="/images/cave-tubing-nohoch-cheen.webp" alt="Nohoch Che'en Cave Tubing en-route stop on George Price Highway" decoding="async" /></div>
             <div class="card-body" style="padding: 1rem;">
-              <h4 style="margin-bottom: 0.3rem;">Cave Tubing En-Route</h4>
-              <p style="font-size: 0.85rem; margin: 0;">Add ~3 hrs · Float the Mayan Underworld on arrival or departure day.</p>
+              <h4 style="margin-bottom: 0.3rem;">Cave Tubing En-Route ($125/pp)</h4>
+              <p style="font-size: 0.85rem; margin: 0;">Lunch, gear, towels &amp; fees included · Float the Mayan Underworld on travel day.</p>
             </div>
           </div>
         </div>

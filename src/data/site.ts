@@ -23,6 +23,8 @@ export const SITE = {
     reservations: "Daily: 7:00 AM – 9:00 PM (WhatsApp & Email)",
   },
   foundedYear: 2019,
+  yearsExperience: "15+",
+  tripAdvisorRating: "5.0",
   promoCode: "DIRECTBELIZE",
   promoSavings: "$25–$50",
   socials: {
@@ -35,19 +37,22 @@ export const SITE = {
   // 2-MINUTE OWNER CONTROLS: Paste your live payment & form keys below
   // ---------------------------------------------------------------------------
   integrations: {
-    // Paste your default direct card payment link (e.g., Stripe Payment Link, Fygaro, WiPay, PayPal, or Belize Bank link).
-    // Individual tours in src/data/tours.ts can also define their own per-tour cardPaymentUrl.
     defaultCardPaymentUrl: "",
-    // Optional: Paste a free Web3Forms access key (https://web3forms.com) or Formspree endpoint to receive instant background email leads.
     web3formsAccessKey: "",
     formspreeEndpoint: "",
-    // Optional: Paste your Google Business Profile direct "Ask for Reviews" URL once updated to #87 George Price Highway.
     googleReviewUrl: "https://www.google.com/maps/search/?api=1&query=Classic+Maya+Adventure+Tours+Santa+Elena+Belize",
   },
+  universalInclusions: [
+    "All park & archaeological entrance fees included on every tour",
+    "Authentic Belizean lunch included on every tour",
+    "Cold bottled water always provided onboard",
+    "All caving helmets, headlamps & safety equipment included",
+    "Fresh towels included for every water, river, cave, or waterfall tour",
+  ],
   policies: {
     deposit: "Pay in full or lock your dates with a 30% direct card deposit.",
     standardCancel: "Free cancellation or rescheduling up to 48 hours before departure (72 hours for Tikal border logistics).",
-    atmCancel: "ATM Cave requires advance pre-booking and carries a 50% refund upon cancellation because certified ATM cave guides and permits are paid upfront once reserved.",
+    atmCancel: "ATM Cave requires advance pre-booking and carries a 50% refund upon cancellation because certified ATM cave guides and permits are charged upfront once reserved.",
     weatherGuarantee: "100% Weather & River-Closure Guarantee: If Belize's Institute of Archaeology closes a cave due to high water, you choose a free reschedule, tour swap, or full refund.",
     privateRule: "Every CMATours inland excursion is 100% private (your own AC vehicle and local guide) — except ATM Cave, where round-trip transportation is 100% private and you join a small pre-booked cave group capped at 6 guests at the trailhead per park regulations.",
   },
@@ -58,67 +63,100 @@ export const FOUNDERS = [
     name: "Damian Ixtecoc",
     role: "Co-Founder & Lead Archaeology & Caving Guide",
     image: "/images/damian-ixtecoc-guide.webp",
-    specialty: "ATM Cave, Caracol, Crystal Cave & Ancient Maya History",
-    bio: "Born and raised in the Cayo District, Damian brings ancient Maya cities and sacred caves to life with deep archaeological insight, steady safety leadership, and warmth that families and adventure travelers rave about.",
+    specialty: "Caracol, Barton Creek, Cave Tubing, Crystal Cave & Maya History",
+    bio: "Born and raised in Cayo with over 15 years in Belize tourism, Damian brings ancient Maya cities and sacred caves to life with deep archaeological insight, warm family hospitality, and steady safety leadership.",
   },
   {
     name: "Agusto Ixtecoc",
-    role: "Co-Founder & Wildlife, Birding & Ruins Guide",
+    role: "Co-Founder & Birding, Wildlife & Ruins Guide",
     image: "/images/agusto-ixtecoc-guide.webp",
-    specialty: "Birding, Caracol, Xunantunich & Rainforest Ecology",
-    bio: "Known for spotting toucans, howler monkeys, and medicinal jungle plants before anyone else sees them, Agusto blends deep Mayan heritage with an easygoing, unhurried private-tour pace.",
+    specialty: "Belize Birding, Caracol, Xunantunich & Rainforest Ecology",
+    bio: "Known for spotting toucans, trogons, howler monkeys, and medicinal jungle plants before anyone else sees them, Agusto blends deep Mayan heritage with an easygoing, unhurried private-tour pace.",
   },
   {
     name: "Wilton Ixtecoc",
     role: "Co-Founder, Trip Concierge & Licensed Guide",
     image: "/images/wilton-ixtecoc-guide.webp",
     specialty: "Custom Mainland Itineraries, Transfers & Direct Guest Care",
-    bio: "The first friendly voice you'll reach on WhatsApp or email—and often your guide on the trail too. Wilton coordinates BZE airport pickups, multi-day Cayo itineraries, and direct card bookings personally.",
+    bio: "The friendly voice you'll reach on WhatsApp or email—and often your guide on the trail too. Wilton coordinates BZE airport pickups, multi-day Cayo itineraries, and direct card bookings personally.",
+  },
+];
+
+export const EXTENDED_GUIDES = [
+  {
+    name: "Joe (Jose)",
+    role: "Licensed Belizean Adventure & Ruins Guide",
+    specialty: "Maya Ruins, Cave Tubing, Waterfalls & Private Day Tours",
+    bio: "Beloved by families and couples for his lively storytelling, sharp eye for wildlife, and calm, attentive hosting throughout Cayo District.",
+  },
+  {
+    name: "Darwin",
+    role: "Licensed Inland Belize & Wildlife Guide",
+    specialty: "Caracol, Xunantunich, Mountain Pine Ridge & Culture Tours",
+    bio: "Deeply knowledgeable about Belizean flora, fauna, and ancient Maya civilization, ensuring every private excursion moves at your exact pace.",
+  },
+  {
+    name: "Philip",
+    role: "Licensed Cayo District & Transfers Guide",
+    specialty: "Inland Excursions, Barton Creek, Birding & Countrywide Transfers",
+    bio: "Experienced local guide and safe driver known for spotless vehicles, warm Belizean hospitality, and insider tips across Cayo.",
+  },
+  {
+    name: "Chiko",
+    role: "Certified ATM Cave Specialist Guide",
+    specialty: "Actun Tunichil Muknal (ATM Cave) Licensed Guide",
+    bio: "Specially certified by Belize's Institute of Archaeology to lead small max-6 groups safely through the rivers, climbs, and sacred ceremonial chambers of ATM Cave.",
+  },
+  {
+    name: "Pedro",
+    role: "Certified ATM Cave Specialist Guide",
+    specialty: "Actun Tunichil Muknal (ATM Cave) Licensed Guide",
+    bio: "Veteran licensed ATM Cave guide combining meticulous cave safety with rich archaeological storytelling inside the Mayan Underworld.",
   },
 ];
 
 export const VERIFIED_REVIEWS = [
   {
-    author: "Cynthia",
-    source: "Verified Guest · Full-Week Cayo Trip",
-    rating: 5,
-    tour: "Multi-Day Private Tours from San Ignacio",
-    quote: "My husband and I spent a full week in San Ignacio doing private day trips with Damian at Classic Maya Adventure Tours. Every single day felt seamless, unhurried, and deeply personal.",
-  },
-  {
     author: "Mike R.",
-    source: "TripAdvisor · 5-Star Review",
+    source: "TripAdvisor · 5.0★ Review",
     rating: 5,
     tour: "Private Caracol Maya Ruins Tour",
     quote: "I spoke with CMATours directly and Wilton was extremely helpful in picking out the perfect day for us. We toured Caracol with Damian—he was professional, knowledgeable, and we had a fabulous day!",
   },
   {
+    author: "Bruce H.",
+    source: "TripAdvisor · 5.0★ Review",
+    rating: 5,
+    tour: "Caracol & Barton Creek Cave",
+    quote: "Agusto and his brother Damian were very friendly and knowledgeable guides. Agusto took us to the Caracol Maya ruins, and Damian was our driver and guide to Barton Creek Cave via a traditional Mennonite village.",
+  },
+  {
+    author: "Compass Family (4 Guests)",
+    source: "Peek · 5.0★ Family Review",
+    rating: 5,
+    tour: "Mayan Underworld Cave Tubing",
+    quote: "My family of 4 (kids ages 6 & 9) had an incredible tour exploring the Mayan Underworld! Damian was wonderful with the kids and so knowledgeable about the geology, flora, and fauna.",
+  },
+  {
+    author: "Cynthia",
+    source: "Verified Guest · Full-Week Cayo Stay",
+    rating: 5,
+    tour: "Multi-Day Private Tours from San Ignacio",
+    quote: "My husband and I spent a full week in San Ignacio doing private day trips with Damian at Classic Maya Adventure Tours. Every single day felt seamless, unhurried, and deeply personal.",
+  },
+  {
     author: "GridGuy",
-    source: "TripAdvisor · 5-Star Review",
+    source: "TripAdvisor · 5.0★ Review",
     rating: 5,
     tour: "Private Inland Belize Adventure",
     quote: "Took this tour with CMATours and I am so glad I did. The whole day was very professional—picked up right on time in a spotless 4Runner with lunch and cold drinks already onboard.",
   },
   {
-    author: "Compass Family (4 Guests)",
-    source: "Peek · 5-Star Family Review",
-    rating: 5,
-    tour: "Mayan Underworld Cave Tubing",
-    quote: "My family of 4 (kids ages 6 & 9) had an incredible tour exploring the Mayan Underworld. Damian was wonderful with the kids and so knowledgeable about the geology, flora, and fauna.",
-  },
-  {
-    author: "Bruce H.",
-    source: "TripAdvisor · 5-Star Review",
-    rating: 5,
-    tour: "Caracol & Barton Creek Cave",
-    quote: "Agusto and his brother Damian were very friendly and knowledgeable guides. Agusto took us to Caracol Maya ruins, and Damian guided us to Barton Creek Cave via a traditional Mennonite village.",
-  },
-  {
     author: "Colin M.",
-    source: "TripAdvisor · 5-Star Review",
+    source: "TripAdvisor · 5.0★ Review",
     rating: 5,
     tour: "Private San Ignacio Cultural & Jungle Tours",
-    quote: "Guides are amazing, tours are first class, and their knowledge of Belizean culture, jungle traditions, wildlife, and history is exceptional. 100% recommend booking directly with this family team.",
+    quote: "Guides are amazing, tours are first class, and their knowledge of Belizean culture, jungle traditions, wildlife, and history is exceptional. 100% recommend booking directly with this team.",
   },
 ];
 

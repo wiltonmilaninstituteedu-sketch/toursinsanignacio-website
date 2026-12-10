@@ -20,7 +20,7 @@
 /blog/ /belize-travel-guides/ 301
 /blog/* /belize-travel-guides/ 301
 
-# Legacy Wix Dynamic Tour Pages (16 URLs including trailing hyphens)
+# Legacy Wix Dynamic Tour Pages (Mapped 1-to-1 to Dedicated SEO Pages; Rappelling removed -> /tours/)
 /thingstodo-belize-tours/atm-cave- /tours/atm-cave-tour-belize/ 301
 /thingstodo-belize-tours/atm-cave /tours/atm-cave-tour-belize/ 301
 /thingstodo-belize-tours/caracol- /tours/caracol-maya-ruins-tour/ 301
@@ -34,15 +34,15 @@
 /thingstodo-belize-tours/barton-creek- /tours/barton-creek-cave-butterfly-tour/ 301
 /thingstodo-belize-tours/crystal-cave- /tours/crystal-cave-belize-tour/ 301
 /thingstodo-belize-tours/iguana-exhibit- /tours/san-ignacio-culture-chocolate-tour/ 301
+/thingstodo-belize-tours/birding- /tours/belize-birding-tour-san-ignacio/ 301
+/thingstodo-belize-tours/horse-back-riding- /tours/horseback-riding-xunantunich-belize/ 301
+/thingstodo-belize-tours/pontoon-boat-river-tour- /tours/pontoon-boat-river-tour-belize/ 301
 /thingstodo-belize-tours/shuttles- /belize-airport-transfers/ 301
-/thingstodo-belize-tours/belize-zoo /tours/ 301
-/thingstodo-belize-tours/birding- /tours/ 301
-/thingstodo-belize-tours/horse-back-riding- /tours/ 301
-/thingstodo-belize-tours/pontoon-boat-river-tour- /tours/ 301
+/thingstodo-belize-tours/belize-zoo /belize-airport-transfers/ 301
 /thingstodo-belize-tours/rappelling- /tours/ 301
 /thingstodo-belize-tours/* /tours/ 301
 
-# Legacy Wix Blog Posts (14 URLs mapped to high-intent pillar guides)
+# Legacy Wix Blog Posts
 /post/how-to-get-to-san-ignacio-from-philip-goldson-international-airport /belize-travel-guides/how-to-get-from-belize-airport-to-san-ignacio/ 301
 /post/tikal-national-park-in-guatemala /belize-travel-guides/tikal-day-trip-from-san-ignacio-border-guide/ 301
 /post/explore-the-top-3-ancient-maya-ruins-in-cayo-belize /belize-travel-guides/caracol-vs-xunantunich-belize-maya-ruins/ 301

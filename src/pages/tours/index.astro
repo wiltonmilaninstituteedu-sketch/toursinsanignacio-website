@@ -2,25 +2,25 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import TourCard from '../../components/TourCard.astro';
 import LeadMagnetBanner from '../../components/LeadMagnetBanner.astro';
-import { FLAGSHIP_TOURS, ADDITIONAL_EXPERIENCES } from '../../data/tours';
-import { buildWhatsAppUrl } from '../../data/site';
+import { FLAGSHIP_TOURS, BELIZE_ZOO_ADDON } from '../../data/tours';
+import { SITE, buildWhatsAppUrl } from '../../data/site';
 
-const categories = ['All Tours', 'Caving & Underworld', 'Maya Ruins', 'Waterfalls & Adventure', 'Culture & Wildlife'];
+const categories = ['All Tours', 'Maya Ruins', 'Caving & Underworld', 'Waterfalls & Adventure', 'Birding & Culture'];
 const waCustom = buildWhatsAppUrl("Hi Wilton! I'm browsing your private inland San Ignacio tours and want to put together a custom itinerary.");
 ---
 
 <BaseLayout
-  title="Private Tours in San Ignacio, Belize | Inland Cayo Excursions & Rates | CMATours"
-  description="Browse all private inland Belize tours from San Ignacio: ATM Cave, Caracol, Tikal, Xunantunich, Cave Tubing, Barton Creek, Crystal Cave & Mountain Pine Ridge waterfalls. Prices start at $65 USD."
+  title="All 12 Private Tours in San Ignacio, Belize | Inland Cayo Rates | CMATours"
+  description="Browse all 12 private inland Belize tours from San Ignacio: Caracol, Barton Creek & Butterflies, Xunantunich & Cahal Pech, Cave Tubing & Zip Line, Tikal, Birding, ATM Cave, Crystal Cave, Pontoon Boat & more."
   canonicalPath="/tours/"
 >
   <section class="page-hero">
     <img src="/images/hero-river-valley-aerial.webp" alt="Cayo District jungle rivers and inland Belize tour landscape" class="hero-bg" />
     <div class="container">
       <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>Private Inland Tours</span></div>
-      <h1>Private Inland Tours from San Ignacio, Belize</h1>
+      <h1>All 12 Private Inland Tours from San Ignacio, Belize</h1>
       <p>
-        Every CMATours excursion is 100% private—your own AC 4Runner/van and licensed local guide—priced like regular shared tours. Per-person rates drop further for private groups of 3–6+.
+        Every CMATours excursion includes all park entrance fees, authentic Belizean lunch, cold bottled water, caving equipment, and fresh towels for water activities—priced like regular shared tours.
       </p>
     </div>
   </section>
@@ -28,7 +28,7 @@ const waCustom = buildWhatsAppUrl("Hi Wilton! I'm browsing your private inland S
   <section class="section">
     <div class="container">
       <div class="policy-callout emerald" style="margin-top: 0; margin-bottom: 2rem;">
-        <strong>Honest Privacy Note on ATM Cave:</strong> Every tour below is <strong>100% private</strong> except <strong>ATM Cave</strong>, which requires advance pre-booking and runs with <strong>100% private round-trip transportation</strong> + a small capped group (max 6 guests) inside the cave per Belize Institute of Archaeology rules.
+        <strong>Honest Privacy Note on ATM Cave:</strong> Every tour below is <strong>100% private</strong> except <strong>ATM Cave</strong>, which requires advance pre-booking and runs with <strong>100% private round-trip transportation</strong> + a small capped group (max 6 guests) inside the cave per Belize Institute of Archaeology rules (50% refund upon cancellation).
       </div>
 
       <div class="filter-bar" id="tour-filters" role="tablist" aria-label="Filter tours by category">
@@ -51,43 +51,29 @@ const waCustom = buildWhatsAppUrl("Hi Wilton! I'm browsing your private inland S
     </div>
   </section>
 
+  <!-- Belize Zoo Add-On Callout (Strictly Add-On Only, Never Standalone) -->
   <section class="section section-stone">
     <div class="container">
-      <div class="section-header">
-        <span class="eyebrow">More Inland Cayo Experiences &amp; Add-Ons</span>
-        <h2>Additional Private Tours &amp; Custom Half-Day Stops</h2>
-        <p class="lead">
-          Mix any of these private Cayo District experiences into your custom multi-day itinerary or pair them with an airport transfer.
-        </p>
+      <div class="card">
+        <div class="grid-2" style="gap: 0; align-items: center;">
+          <div class="card-media" style="aspect-ratio: auto; min-height: 260px;">
+            <img src={BELIZE_ZOO_ADDON.image} alt="The Belize Zoo add-on stop with Cave Tubing or private BZE airport transfer" decoding="async" />
+            <span class="card-badge">+$45 USD / pp Add-On Only</span>
+          </div>
+          <div class="card-body" style="padding: 1.85rem;">
+            <span class="eyebrow">Highway En-Route &amp; Cave Tubing Add-On</span>
+            <h2 style="font-size: 1.65rem; margin-bottom: 0.5rem;">{BELIZE_ZOO_ADDON.name}</h2>
+            <p>{BELIZE_ZOO_ADDON.summary}</p>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 0.5rem;">
+              <a href="/belize-airport-transfers/" class="btn btn-primary btn-sm">Add to Private Transfer</a>
+              <a href="/tours/belize-cave-tubing-zipline-tour/" class="btn btn-outline btn-sm">Pair with Cave Tubing ($170)</a>
+            </div>
+          </div>
+        </div>
       </div>
 
-      <div class="grid-3">
-        {ADDITIONAL_EXPERIENCES.map((exp) => (
-          <article class="card">
-            <div class="card-media">
-              <img src={exp.image} alt={`${exp.name} in San Ignacio Belize`} loading="lazy" width="600" height="375" />
-              <span class="card-badge">100% Private</span>
-            </div>
-            <div class="card-body">
-              <div class="card-meta"><span>{exp.duration}</span></div>
-              <h3 class="card-title">{exp.name}</h3>
-              <p class="card-excerpt">{exp.description}</p>
-              <div class="card-footer">
-                <div class="price-block">
-                  <span class="price-label">Prices start at</span>
-                  <span class="price-value">${exp.startingPriceUsd} <span class="price-unit">USD / pp</span></span>
-                </div>
-                <button type="button" class="btn btn-outline btn-sm" data-open-booking>
-                  Inquire / Book
-                </button>
-              </div>
-            </div>
-          </article>
-        ))}
-      </div>
-
-      <div style="text-align: center; margin-top: 2.5rem; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.85rem;">
-        <a href="/packages/#trip-builder" class="btn btn-primary">Bundle 2+ Tours &amp; Save $25–$50</a>
+      <div style="text-align: center; margin-top: 2.25rem; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.85rem;">
+        <a href="/packages/#trip-builder" class="btn btn-primary">Bundle 2+ Tours &amp; Save {SITE.promoSavings} ({SITE.promoCode})</a>
         <a href={waCustom} target="_blank" rel="noopener" class="btn btn-whatsapp">Ask Wilton for a Custom Private Combo</a>
       </div>
     </div>
@@ -100,16 +86,28 @@ const waCustom = buildWhatsAppUrl("Hi Wilton! I'm browsing your private inland S
   (() => {
     const btns = document.querySelectorAll('#tour-filters .filter-btn');
     const cards = document.querySelectorAll('#tour-grid [data-category]');
-    btns.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const filter = btn.getAttribute('data-filter');
-        btns.forEach((b) => b.classList.remove('active'));
-        btn.classList.add('active');
-        cards.forEach((card) => {
-          const cat = card.getAttribute('data-category');
-          card.style.display = filter === 'All Tours' || cat === filter ? '' : 'none';
-        });
+
+    function applyFilter(filter) {
+      btns.forEach((b) => b.classList.toggle('active', b.getAttribute('data-filter') === filter));
+      cards.forEach((card) => {
+        const cat = card.getAttribute('data-category');
+        card.style.display = filter === 'All Tours' || cat === filter ? '' : 'none';
       });
+    }
+
+    btns.forEach((btn) => {
+      btn.addEventListener('click', () => applyFilter(btn.getAttribute('data-filter')));
     });
+
+    // Support direct hash links from Homepage Bento Collage
+    const hashMap = {
+      '#maya-ruins': 'Maya Ruins',
+      '#caving': 'Caving & Underworld',
+      '#waterfalls': 'Waterfalls & Adventure',
+      '#birding': 'Birding & Culture',
+    };
+    if (hashMap[window.location.hash]) {
+      applyFilter(hashMap[window.location.hash]);
+    }
   })();
 </script>

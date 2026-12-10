@@ -114,7 +114,7 @@ const breadcrumbSchema = {
         <div class="grid-3" style="margin: 2rem 0; gap: 0.9rem;">
           {tour.galleryImages.map((img, i) => (
             <div style="border-radius: var(--radius-sm); overflow: hidden; aspect-ratio: 4 / 3;">
-              <img src={img} alt={`${tour.shortTitle} Belize photo ${i + 1}`} style="width: 100%; height: 100%; object-fit: cover;" loading="lazy" />
+              <img src={img} alt={`${tour.shortTitle} Belize photo ${i + 1}`} style="width: 100%; height: 100%; object-fit: cover;" decoding="async" />
             </div>
           ))}
         </div>
@@ -137,7 +137,7 @@ const breadcrumbSchema = {
 
         <div class="grid-2" style="margin: 2rem 0;">
           <div class="value-box">
-            <h3>What&rsquo;s Included</h3>
+            <h3>Always Included</h3>
             <ul class="check-list" style="margin-bottom: 0;">
               {tour.included.map((item) => <li>{item}</li>)}
             </ul>
@@ -149,6 +149,28 @@ const breadcrumbSchema = {
             </ul>
           </div>
         </div>
+
+        <!-- Tour-Specific Verified Reviews Section -->
+        {tour.reviews && tour.reviews.length > 0 && (
+          <div style="margin: 2.5rem 0;">
+            <span class="eyebrow">Verified Guest Reviews for This Tour</span>
+            <h2>What Guests Loved About {tour.shortTitle}</h2>
+            <div class="grid-2" style="gap: 1.15rem;">
+              {tour.reviews.map((rev) => (
+                <blockquote class="review-card" style="margin: 0;">
+                  <div>
+                    <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                    <p class="review-quote" style="margin-top: 0.5rem;">&ldquo;{rev.quote}&rdquo;</p>
+                  </div>
+                  <div style="border-top: 1px solid var(--border-subtle); padding-top: 0.7rem;">
+                    <div class="review-author">{rev.author}</div>
+                    <div class="review-source">{rev.source}</div>
+                  </div>
+                </blockquote>
+              ))}
+            </div>
+          </div>
+        )}
 
         <h2>Frequently Asked Questions</h2>
         <div style="margin-bottom: 2rem;">
@@ -176,8 +198,8 @@ const breadcrumbSchema = {
             </span>
           </div>
 
-          <p style="font-size: 0.86rem; color: var(--ink-600); margin: 0.5rem 0 0;">
-            Private group rates adjust by party size (final rate confirmed for your exact pickup &amp; dates):
+          <p style="font-size: 0.85rem; color: var(--ink-600); margin: 0.5rem 0 0;">
+            All entrance fees, authentic Belizean lunch, cold bottled water &amp; caving/water gear included. Group &amp; combo options:
           </p>
 
           <ul class="tier-list">
@@ -191,7 +213,7 @@ const breadcrumbSchema = {
               </li>
             ))}
             <li class="tier-row">
-              <div><strong>7+ Guests / Custom Pickup</strong></div>
+              <div><strong>Large Groups / Custom Pickup</strong></div>
               <strong>Custom Quote</strong>
             </li>
           </ul>
@@ -203,7 +225,7 @@ const breadcrumbSchema = {
               </a>
             ) : (
               <button type="button" class="btn btn-primary btn-block" data-open-booking data-tour={tour.slug}>
-                Check Dates &amp; Request Card Link
+                Check Availability &amp; Request Card Link
               </button>
             )}
             <a href={waUrl} target="_blank" rel="noopener" class="btn btn-whatsapp btn-block">
@@ -221,12 +243,9 @@ const breadcrumbSchema = {
         </div>
 
         <div class="value-box" style="margin-top: 1.25rem;">
-          <h4 style="margin-bottom: 0.5rem;">Why Book Direct with CMATours?</h4>
-          <ul class="check-list" style="margin: 0; font-size: 0.88rem;">
-            <li>Zero 20–30% Viator / Booking.com markups</li>
-            <li>Direct WhatsApp access to Wilton &amp; your local guides</li>
-            <li>BTB Gold Standard Certified · Spotless AC 4x4s</li>
-            <li>100% Weather / River-Closure Guarantee</li>
+          <h4 style="margin-bottom: 0.5rem;">Included on Every CMATours Excursion</h4>
+          <ul class="check-list" style="margin: 0; font-size: 0.86rem;">
+            {SITE.universalInclusions.map((inc) => <li>{inc}</li>)}
           </ul>
         </div>
       </aside>

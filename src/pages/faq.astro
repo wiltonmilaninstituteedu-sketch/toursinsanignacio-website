@@ -1,0 +1,96 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE, buildWhatsAppUrl } from '../data/site';
+
+const faqs = [
+  {
+    q: 'Are all Classic Maya Adventure Tours excursions really private?',
+    a: 'Yes! Every inland Belize excursion we operate is 100% private—meaning your own spotless air-conditioned vehicle and dedicated licensed local guide, priced at nearly the same rate other companies charge for shared buses. The only exception is ATM Cave due to strict Belize Institute of Archaeology daily permit caps: even on ATM Cave, your round-trip transport from San Ignacio remains 100% private, and you join a small pre-booked cave group capped at 6 guests at the trailhead.',
+  },
+  {
+    q: 'What is included in your tour prices?',
+    a: 'Every CMATours excursion includes all park & archaeological entrance fees, an authentic Belizean lunch, cold bottled water, all caving helmets/headlamps/gear, and fresh towels whenever your tour involves water, rivers, caves, or waterfalls.',
+  },
+  {
+    q: 'How do direct card payments and deposits work?',
+    a: 'You can pay in full or lock your dates and permits with a 30% direct card deposit via our secure payment link. Remaining balances can be settled 48 hours prior by card link or in USD/BZD cash upon arrival.',
+  },
+  {
+    q: 'What is your cancellation & weather policy (including ATM Cave)?',
+    a: 'Standard inland tours and private transfers enjoy free cancellation or rescheduling up to 48 hours before departure (72 hours for Tikal cross-border logistics). For ATM Cave, because certified ATM cave guides and daily permits are paid upfront once reserved, cancellations receive a 50% refund. Every cave and river tour is backed by our 100% Weather & River-Closure Guarantee: if park officials close a cave due to high water, you choose a free reschedule, tour swap, or full refund.',
+  },
+  {
+    q: 'How much are private transfers from Belize International Airport (BZE) to San Ignacio?',
+    a: 'Private AC transfers between Philip Goldson International Airport (BZE) or the Belize City Water Taxi / Municipal Airport and San Ignacio & surroundings are $150 USD flat for 1–4 guests (+$15 USD per additional guest), vice versa. We also offer scenic private transfers from San Ignacio to Dangriga ($175), Hopkins ($200), and Placencia ($225) for 1–4 guests (+$25 per additional guest).',
+  },
+  {
+    q: 'Can we visit The Belize Zoo on our airport transfer or with Cave Tubing?',
+    a: 'Yes! The Belize Zoo is offered exclusively as a $45 USD/person add-on paired with either our Cave Tubing tour or a private BZE Airport / Water Taxi transfer (all entrance fees included, and your luggage stays safely locked inside our AC vehicle).',
+  },
+  {
+    q: 'Can we swim during the Barton Creek Cave Canoeing tour?',
+    a: 'Yes! Guests are welcome to enjoy a refreshing swim break in the clear creek either before or after paddling through Barton Creek Cave—and fresh towels are always provided.',
+  },
+  {
+    q: 'Do US citizens need a visa for the Tikal day tour in Guatemala?',
+    a: 'No advance visa is required for US, Canadian, UK, or EU passport holders. Just bring your original valid passport (6+ months validity) and $20 USD ($40 BZD) cash per person for the Belize border exit fee paid directly at immigration. There is zero fee to re-enter Belize.',
+  },
+  {
+    q: 'Do you operate snorkeling or caye/Placencia boat tours?',
+    a: 'No—we specialize exclusively in inland Belize adventures (San Ignacio, Cayo District, Mountain Pine Ridge, Nohoch Che\'en & Tikal cross-border) plus private countrywide ground transfers to/from BZE Airport, the Belize City Water Taxi, Dangriga, Hopkins, and Placencia.',
+  },
+  {
+    q: 'Are US dollars accepted in Belize, and what language is spoken?',
+    a: 'English is Belize\'s official language, and US Dollars are accepted everywhere at a fixed 2:1 exchange rate ($1 USD = $2 BZD).',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+
+const waFaq = buildWhatsAppUrl("Hi Wilton! I have a quick question about planning our San Ignacio Belize tours.");
+---
+
+<BaseLayout
+  title="San Ignacio Belize Tour FAQs | ATM Cave, Pricing, Transfers & Safety | CMATours"
+  description="Answers to American travelers' top questions about booking private inland Belize tours from San Ignacio: pricing, inclusions, ATM Cave rules & 50% refund policy, BZE transfers, Tikal border fees, and safety."
+  canonicalPath="/faq/"
+  schema={faqSchema}
+>
+  <section class="page-hero">
+    <img src="/images/xunantunich-maya-ruins.webp" alt="Xunantunich Maya Ruins Belize FAQs" class="hero-bg" />
+    <div class="container">
+      <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>Belize Tour FAQs</span></div>
+      <span class="eyebrow" style="color: #f4b783;">Honest Local Answers · Plan with Confidence</span>
+      <h1>Frequently Asked Questions</h1>
+      <p>Everything American travelers ask before booking private San Ignacio tours, ATM Cave permits, Tikal cross-border day trips, and BZE Airport transfers.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container" style="max-width: 880px;">
+      {faqs.map((item, idx) => (
+        <details class="faq-item" open={idx < 2}>
+          <summary>{item.q}</summary>
+          <p>{item.a}</p>
+        </details>
+      ))}
+
+      <div class="policy-callout emerald" style="margin-top: 2rem; text-align: center;">
+        <h3 style="margin-bottom: 0.4rem;">Still Have a Question About Your Belize Dates?</h3>
+        <p style="margin-bottom: 1rem;">Message Wilton directly on WhatsApp—you'll talk to our local San Ignacio team, never a call center.</p>
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem;">
+          <a href={waFaq} target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">WhatsApp {SITE.phoneDisplay}</a>
+          <button type="button" class="btn btn-primary btn-sm" data-open-booking>Check Availability</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
