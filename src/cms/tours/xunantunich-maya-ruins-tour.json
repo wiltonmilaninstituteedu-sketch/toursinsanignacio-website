@@ -1,0 +1,131 @@
+{
+  "displayOrder": 3,
+  "slug": "xunantunich-maya-ruins-tour",
+  "name": "Private Xunantunich & Cahal Pech Maya Ruins ('Maya Day' Package)",
+  "shortTitle": "Xunantunich & Cahal Pech (Maya Day)",
+  "category": "Maya Ruins",
+  "mostBookedRank": 3,
+  "privacyBadge": "100% Private · #3 Most Booked",
+  "privacyNote": "100% private local guide and AC vehicle. Our signature 'Maya Day' combo (Xunantunich + Cahal Pech) starts at $145/pp with lunch & all fees included—or book Xunantunich solo from $95/pp or Cahal Pech solo from $90/pp.",
+  "cancellationNote": "Free cancellation or rescheduling up to 48 hours before departure.",
+  "startingPriceUsd": 145,
+  "soloNote": "Xunantunich solo from $95 · Cahal Pech solo from $90",
+  "otaTypicalUsd": 185,
+  "priceTiers": [
+    {
+      "label": "'Maya Day' Package (Xunantunich + Cahal Pech)",
+      "guests": "2+",
+      "perPersonFrom": 145,
+      "note": "Signature 2-ruin combo — lunch, all fees & water included!"
+    },
+    {
+      "label": "Xunantunich Maya Ruins Only",
+      "guests": "2+",
+      "perPersonFrom": 95,
+      "note": "Includes entrance fees, lunch & bottled water"
+    },
+    {
+      "label": "Cahal Pech Maya Ruins Only",
+      "guests": "2+",
+      "perPersonFrom": 90,
+      "note": "Mainly booked as our $145 combo with Xunantunich"
+    }
+  ],
+  "duration": "6 Hours (Maya Day Combo) · 4 Hours (Single Ruin)",
+  "departureTime": "8:00 AM or 1:00 PM (Flexible)",
+  "difficulty": "Easy",
+  "pickupArea": "San Ignacio / Santa Elena (15 minutes away)",
+  "heroImage": "/images/xunantunich-maya-ruins.webp",
+  "galleryImages": [
+    "/images/xunantunich-maya-ruins.webp",
+    "/images/xunantunich-stucco-frieze.webp",
+    "/images/cahal-pech-maya-ruins.webp"
+  ],
+  "imageAlt": "El Castillo pyramid at Xunantunich and hilltop palaces of Cahal Pech Maya Ruins Belize",
+  "metaTitle": "Xunantunich & Cahal Pech Ruins (Maya Day $145) | CMATours",
+  "metaDescription": "Cross the hand-cranked ferry to Xunantunich Mayan Ruins & explore Cahal Pech ($145 Maya Day, fees & lunch included), or Xunantunich solo from $95 USD.",
+  "tagline": "Cross a hand-cranked river ferry to climb 130-foot El Castillo at Xunantunich, then wander the shaded royal hilltop courtyards of Cahal Pech.",
+  "overview": [
+    "Perched high above the Mopan River just 15 minutes from San Ignacio, Xunantunich ('Maiden of the Rock') begins with a charming crossing on Belize's historic hand-cranked wooden ferry before ascending into ancient plazas crowned by 130-foot El Castillo and its iconic carved stucco astronomical friezes.",
+    "While you can visit Xunantunich ($95/pp) or hilltop Cahal Pech ($90/pp) individually, Cahal Pech is mainly booked alongside Xunantunich in our signature $145 USD 'Maya Day' Private Package—tracing 2,000+ years of Maya history in one unhurried day with all entrance fees, authentic Belizean lunch, and cold bottled water included."
+  ],
+  "highlights": [
+    "Signature $145 'Maya Day' Package: Xunantunich + Cahal Pech with lunch & all fees included",
+    "Cross the iconic hand-cranked Mopan River cable ferry in San Jose Succotz",
+    "Climb El Castillo (130 ft) for sweeping 360° views across Belize and Guatemala",
+    "Solo options available: Xunantunich from $95/pp · Cahal Pech from $90/pp",
+    "Flexible morning or afternoon departures tailored to your schedule"
+  ],
+  "itinerary": [
+    {
+      "time": "8:00 AM",
+      "title": "Private Pickup & Mopan River Ferry",
+      "detail": "Short 15-minute scenic drive west from San Ignacio and crossing aboard the historic hand-cranked cable ferry."
+    },
+    {
+      "time": "8:30 AM",
+      "title": "Guided Exploration of Xunantunich",
+      "detail": "Walk Plazas A, B, and C, inspect ancient carved stucco friezes, and climb El Castillo at your own pace."
+    },
+    {
+      "time": "11:30 AM",
+      "title": "Authentic Belizean Lunch",
+      "detail": "Sit down for fresh traditional Belizean cuisine and cold drinks."
+    },
+    {
+      "time": "12:45 PM",
+      "title": "Cahal Pech Maya Ruins & Museum (Maya Day Combo)",
+      "detail": "Explore Belize's oldest shaded hilltop royal acropolis overlooking San Ignacio before private hotel drop-off."
+    }
+  ],
+  "included": [
+    "100% private AC vehicle & licensed local Belizean guide",
+    "All Xunantunich (& Cahal Pech on Maya Day package) entrance fees",
+    "Authentic Belizean lunch & cold bottled water",
+    "San Ignacio / Santa Elena hotel pickup & drop-off"
+  ],
+  "notIncluded": [
+    "Guide gratuities (optional)"
+  ],
+  "whatToBring": [
+    "Comfortable walking shoes, hat, sunscreen, breathable clothes, and camera/phone"
+  ],
+  "faqs": [
+    {
+      "question": "Should we book Cahal Pech by itself or as the 'Maya Day' combo with Xunantunich?",
+      "answer": "We recommend combining them into our $145 'Maya Day' package! Because Cahal Pech is right in San Ignacio and Xunantunich is only 15 minutes away, pairing both with lunch gives you two contrasting Maya eras in one effortless day."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Colin M.",
+      "source": "TripAdvisor · 5.0★ Review",
+      "rating": 5,
+      "quote": "Guides are amazing, tours are first class, and their knowledge of culture, jungle, traditions, and the Maya sites' history is exceptional. 100% recommend CMATours."
+    },
+    {
+      "author": "Kathryn K.",
+      "source": "TripAdvisor · 5.0★ Review",
+      "rating": 5,
+      "quote": "Amazingly fun and educational tour. Highly recommend CMA! The guides are excellent and very knowledgeable—a wonderful adventure for teens through older adults."
+    }
+  ],
+  "extraPhotos": [
+    {
+      "src": "/images/xunantunich-stucco-frieze.webp",
+      "alt": "Intricate ancient Maya stucco frieze atop El Castillo at Xunantunich"
+    },
+    {
+      "src": "/images/cahal-pech-maya-ruins.webp",
+      "alt": "Shaded royal limestone courtyards at Cahal Pech Mayan Ruins"
+    },
+    {
+      "src": "/images/tour-guests-maya-temple.webp",
+      "alt": "Private CMATours guests standing before ancient Belize temples"
+    },
+    {
+      "src": "/images/xunantunich-maya-ruins.webp",
+      "alt": "Panoramic view of El Castillo temple at Xunantunich Belize"
+    }
+  ]
+}

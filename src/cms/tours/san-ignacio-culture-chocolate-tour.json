@@ -1,0 +1,110 @@
+{
+  "displayOrder": 9,
+  "slug": "san-ignacio-culture-chocolate-tour",
+  "name": "Private 'San Ignacio Day': Iguana Exhibit, Farmers Market, Maya Chocolate & Culture",
+  "shortTitle": "San Ignacio Day (Culture & Chocolate)",
+  "category": "Culture & Birding",
+  "privacyBadge": "100% Private Local Immersion",
+  "privacyNote": "100% private cultural day in the heart of San Ignacio—all entrance fees, chocolate workshop, authentic Belizean lunch & bottled water included.",
+  "cancellationNote": "Free cancellation or rescheduling up to 48 hours before departure.",
+  "startingPriceUsd": 115,
+  "otaTypicalUsd": 145,
+  "priceTiers": [
+    {
+      "label": "Standard Private Rate (2–4+ Guests)",
+      "guests": "2+",
+      "perPersonFrom": 115,
+      "note": "All fees, chocolate making, Iguana Exhibit, lunch & water included"
+    }
+  ],
+  "duration": "5–6 Hours (Full Culture Day)",
+  "departureTime": "8:30 AM",
+  "difficulty": "Easy",
+  "pickupArea": "San Ignacio / Santa Elena",
+  "heroImage": "/images/san-ignacio-chocolate-culture.webp",
+  "galleryImages": [
+    "/images/san-ignacio-chocolate-culture.webp",
+    "/images/maya-village-culture-day.webp",
+    "/images/green-iguana-san-ignacio.webp"
+  ],
+  "imageAlt": "Hands-on traditional Maya bean-to-bar chocolate making and San Ignacio Day cultural tour in Belize",
+  "metaTitle": "San Ignacio Day Tour: Chocolate, Iguanas & Market | CMATours",
+  "metaDescription": "Private San Ignacio culture day: make stone-ground Maya chocolate, explore the Farmers Market, visit the Green Iguana Project & Cahal Pech. From $115 USD.",
+  "tagline": "Grind organic cacao on volcanic stone, taste tropical fruits at the San Ignacio Market, meet endangered Green Iguanas, and tour Cahal Pech.",
+  "overview": [
+    "Belize's heart lives in the flavors, crafts, and traditions of San Ignacio's Maya and Mestizo communities. Our signature 'San Ignacio Day' is the perfect relaxed, 100% private immersion for families, foodies, and travelers wanting a breather between big jungle expeditions.",
+    "Sample seasonal tropical fruits at the bustling San Ignacio Farmers Market, roast and stone-grind cacao into traditional Maya chocolate, interact gently with endangered Green Iguanas at the Conservation Project, and explore hilltop Cahal Pech—with all entrance fees, authentic Belizean lunch, and cold bottled water included."
+  ],
+  "highlights": [
+    "Hands-on Maya bean-to-bar chocolate workshop—roast, grind, and sip organic cacao",
+    "Guided tasting stroll through the colorful San Ignacio Farmers Market",
+    "Up-close encounter at the Green Iguana Conservation Project (kids adore this!)",
+    "Explore shaded Cahal Pech Maya Ruins overlooking San Ignacio",
+    "All entrance fees, authentic Belizean lunch & cold bottled water included"
+  ],
+  "itinerary": [
+    {
+      "time": "8:30 AM",
+      "title": "San Ignacio Farmers Market",
+      "detail": "Sample fresh Belizean tropical fruits, local snacks, and artisan crafts along the Macal River."
+    },
+    {
+      "time": "10:00 AM",
+      "title": "Hands-On Maya Chocolate Making",
+      "detail": "Grind roasted cacao beans on a traditional volcanic stone metate and taste spiced Maya chocolate."
+    },
+    {
+      "time": "11:30 AM",
+      "title": "Green Iguana Conservation Project",
+      "detail": "Learn about Cayo's vital iguana conservation program and gently interact with rescued green iguanas."
+    },
+    {
+      "time": "1:00 PM",
+      "title": "Authentic Belizean Lunch & Cahal Pech",
+      "detail": "Enjoy traditional Belizean cuisine, then wander Cahal Pech's tranquil royal plazas before drop-off."
+    }
+  ],
+  "included": [
+    "100% private AC vehicle & licensed local Belizean guide",
+    "Chocolate workshop, Green Iguana Project & Cahal Pech entrance fees",
+    "Authentic Belizean lunch & cold bottled water"
+  ],
+  "notIncluded": [
+    "Market souvenirs & guide gratuities (optional)"
+  ],
+  "whatToBring": [
+    "Comfortable walking shoes, light breathable clothing, sunscreen & camera"
+  ],
+  "faqs": [
+    {
+      "question": "Can we also do a traditional Maya Village Culture Day?",
+      "answer": "Yes! Ask our team about adding a San Antonio Maya Village option where you can make corn tortillas over a hearth and try traditional Maya pottery."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Colin M.",
+      "source": "TripAdvisor · 5.0★ Review",
+      "rating": 5,
+      "quote": "Their knowledge of Belizean culture, traditions, wildlife, and history is exceptional. 100% recommend booking with CMATours!"
+    }
+  ],
+  "extraPhotos": [
+    {
+      "src": "/images/san-ignacio-chocolate-culture.webp",
+      "alt": "Stone-grinding organic Maya chocolate in San Ignacio Belize"
+    },
+    {
+      "src": "/images/green-iguana-san-ignacio.webp",
+      "alt": "Meeting endangered Green Iguanas at the San Ignacio conservation project"
+    },
+    {
+      "src": "/images/maya-village-culture-day.webp",
+      "alt": "Authentic Belizean village culture and heritage in Cayo District"
+    },
+    {
+      "src": "/images/cahal-pech-maya-ruins.webp",
+      "alt": "Exploring hilltop Cahal Pech Mayan Ruins right above San Ignacio"
+    }
+  ]
+}

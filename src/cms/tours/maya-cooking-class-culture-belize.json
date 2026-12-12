@@ -1,0 +1,121 @@
+{
+  "displayOrder": 13,
+  "slug": "maya-cooking-class-culture-belize",
+  "name": "Private Maya Cooking Class & Village Culture Experience",
+  "shortTitle": "Maya Cooking Class & Culture",
+  "category": "Culture & Birding",
+  "privacyBadge": "100% Private Cultural Immersion",
+  "privacyNote": "100% private hands-on Maya culinary & village heritage tour—all ingredients, cooking workshop, stone-ground cacao chocolate, family feast & bottled water included.",
+  "cancellationNote": "Free cancellation or rescheduling up to 48 hours before departure.",
+  "startingPriceUsd": 125,
+  "soloNote": "Can be paired with Xunantunich Ruins ($175 combo) or Cahal Pech",
+  "otaTypicalUsd": 165,
+  "priceTiers": [
+    {
+      "label": "Standard Private Rate (2–4 Guests)",
+      "guests": "2–4",
+      "perPersonFrom": 125,
+      "note": "Includes hands-on Maya cooking class, chocolate making, ingredients & feast"
+    },
+    {
+      "label": "Cooking Class + Xunantunich Combo",
+      "guests": "2+",
+      "perPersonFrom": 175,
+      "note": "Full-day private Mayan ruins + traditional Maya cooking experience"
+    }
+  ],
+  "duration": "4–5 Hours (Half Day)",
+  "departureTime": "8:30 AM or 1:00 PM",
+  "difficulty": "Easy",
+  "pickupArea": "San Ignacio / Santa Elena",
+  "heroImage": "/images/maya-village-culture-day.webp",
+  "galleryImages": [
+    "/images/maya-village-culture-day.webp",
+    "/images/san-ignacio-chocolate-culture.webp",
+    "/images/about-belize-culture.webp"
+  ],
+  "imageAlt": "Hands-on private Maya cooking class and Belizean village cultural experience in San Ignacio",
+  "metaTitle": "Private Maya Cooking Class & Culture Tour Belize | CMATours",
+  "metaDescription": "Cook handmade corn tortillas on a clay comal, grind Maya chocolate & learn traditional Belizean recipes on a private San Ignacio cultural tour. From $125.",
+  "tagline": "Step inside a welcoming Maya family kitchen in Cayo—grind corn by hand, press fresh tortillas on a wood-fired comal, craft chocolate, and share an unforgettable Belizean feast.",
+  "overview": [
+    "Want to go deeper than sightseeing and truly connect with the living Maya heritage of Belize? Our 100% private Maya Cooking Class & Village Culture Experience invites you into a warm local Cayo kitchen where traditional recipes have been passed down for generations.",
+    "Guided by local Belizean hosts, you'll harvest or prep fresh local ingredients, grind nixtamalized corn and organic cacao by hand on a volcanic stone metate, press handmade tortillas over a sizzling clay comal, and prepare classic Belizean Maya dishes seasoned with local recado spices—before sitting down together to enjoy the delicious meal you created."
+  ],
+  "highlights": [
+    "100% private hands-on Maya cooking workshop hosted by warm local Belizean families",
+    "Make handmade corn tortillas from scratch over a traditional wood-fired clay comal",
+    "Roast and stone-grind organic Belizean cacao into rich, traditional Maya chocolate",
+    "Learn authentic recado spices, Belizean stews, and family kitchen traditions",
+    "Optional pairing with Xunantunich Mayan Ruins ($175) or San Ignacio Farmers Market"
+  ],
+  "itinerary": [
+    {
+      "time": "8:30 AM",
+      "title": "Private Pickup & Local Market Ingredients",
+      "detail": "Meet your guide in San Ignacio and head out toward a traditional Maya village in Cayo District."
+    },
+    {
+      "time": "9:15 AM",
+      "title": "Hands-On Maya Cooking & Tortilla Making",
+      "detail": "Prep fresh local herbs, grind corn and recado spices, and press handmade tortillas over a warm clay comal."
+    },
+    {
+      "time": "10:45 AM",
+      "title": "Stone-Ground Maya Chocolate Making",
+      "detail": "Roast, peel, and grind organic Belizean cacao beans on a traditional stone metate."
+    },
+    {
+      "time": "11:45 AM",
+      "title": "Traditional Maya Family Feast & Return",
+      "detail": "Sit down to enjoy the authentic Belizean meal you cooked together before relaxing on your private drive back to your hotel."
+    }
+  ],
+  "included": [
+    "100% private A/C round-trip transport & licensed local Belizean guide",
+    "All fresh market ingredients, cooking workshop & Maya chocolate demonstration",
+    "Authentic Maya family feast lunch & cold bottled water"
+  ],
+  "notIncluded": [
+    "Guide & host gratuities (optional)"
+  ],
+  "whatToBring": [
+    "Comfortable casual clothes, camera, curiosity, and an appetite!"
+  ],
+  "faqs": [
+    {
+      "question": "Can dietary restrictions (vegetarian, gluten-free, dairy-free) be accommodated?",
+      "answer": "Yes! Traditional Maya cooking is naturally corn-based and gluten-free, and because your tour is 100% private, our local hosts happily tailor vegetarian, dairy-free, or mild-spice menus with advance notice."
+    },
+    {
+      "question": "Can we combine the Maya Cooking Class with Xunantunich Mayan Ruins?",
+      "answer": "Absolutely! Pairing Xunantunich Mayan Ruins in the morning with a hands-on Maya cooking & chocolate lunch is one of our favorite full-day private combos (starting at $175/person)."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Colin M.",
+      "source": "TripAdvisor · 5.0★ Review",
+      "rating": 5,
+      "quote": "Guides are amazing, tours are first class, and their knowledge of Belizean culture, traditions, wildlife, and history is exceptional. 100% recommend booking directly with this team."
+    }
+  ],
+  "extraPhotos": [
+    {
+      "src": "/images/maya-village-culture-day.webp",
+      "alt": "Traditional Maya village hospitality and heritage in San Ignacio Belize"
+    },
+    {
+      "src": "/images/san-ignacio-chocolate-culture.webp",
+      "alt": "Crafting stone-ground organic Maya chocolate from scratch"
+    },
+    {
+      "src": "/images/about-belize-culture.webp",
+      "alt": "Local Belizean family guides sharing authentic Cayo traditions"
+    },
+    {
+      "src": "/images/xunantunich-maya-ruins.webp",
+      "alt": "Optional Xunantunich Mayan Ruins pairing with your Maya cooking day"
+    }
+  ]
+}

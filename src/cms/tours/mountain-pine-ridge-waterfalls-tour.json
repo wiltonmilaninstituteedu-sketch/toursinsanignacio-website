@@ -1,0 +1,110 @@
+{
+  "displayOrder": 12,
+  "slug": "mountain-pine-ridge-waterfalls-tour",
+  "name": "Private Mountain Pine Ridge Waterfalls: Big Rock Falls, Rio On Pools & Thousand Foot Falls",
+  "shortTitle": "Mountain Pine Ridge Waterfalls",
+  "category": "Waterfalls & Adventure",
+  "privacyBadge": "100% Private Waterfall Day",
+  "privacyNote": "100% private 4x4 waterfall-chasing day across Belize's highland pine forest—all fees, authentic Belizean lunch, towels & bottled water included.",
+  "cancellationNote": "Free cancellation or rescheduling up to 48 hours before departure.",
+  "startingPriceUsd": 110,
+  "otaTypicalUsd": 150,
+  "priceTiers": [
+    {
+      "label": "Standard Private Rate (2–4+ Guests)",
+      "guests": "2+",
+      "perPersonFrom": 110,
+      "note": "All fees, lunch, fresh towels & bottled water included"
+    }
+  ],
+  "duration": "6–7 Hours (Full Day)",
+  "departureTime": "8:00 AM",
+  "difficulty": "Moderate",
+  "pickupArea": "San Ignacio / Santa Elena",
+  "heroImage": "/images/mountain-pine-ridge-rio-on-pools.webp",
+  "galleryImages": [
+    "/images/mountain-pine-ridge-rio-on-pools.webp",
+    "/images/hero-san-ignacio-belize-jungle.webp",
+    "/images/hero-river-valley-aerial.webp"
+  ],
+  "imageAlt": "Cascading granite waterfalls and natural swimming pools at Rio On Pools in Mountain Pine Ridge Belize",
+  "metaTitle": "Mountain Pine Ridge Waterfalls Tour Belize | CMATours",
+  "metaDescription": "Chase Belize’s top waterfalls on a private 4x4 tour from San Ignacio: Big Rock Falls, Rio On Pools, Rio Frio Cave & 1000-Ft Falls. Lunch included. From $110.",
+  "tagline": "Escape to Belize's cool highland granite canyons: swim beneath 150-foot Big Rock Falls, soak in Rio On Pools, and gaze over Thousand Foot Falls.",
+  "overview": [
+    "Trade tropical humidity for fragrant Caribbean pine breezes and thunderous mountain waterfalls! Just 45 minutes south of San Ignacio, the 106,000-acre Mountain Pine Ridge Forest Reserve feels like a hidden highland sanctuary of granite canyons and crystal swimming holes.",
+    "In your private CMATours 4x4, gaze over 1,600-foot Thousand Foot Falls, walk through giant Rio Frio Cave, swim beneath the roaring 150-foot curtain of Big Rock Falls, and lounge in the natural rock pools of Rio On Pools—with all entrance fees, authentic Belizean lunch, cold bottled water, and fresh towels included."
+  ],
+  "highlights": [
+    "100% private 4x4 waterfall-hopping adventure at your own relaxed pace",
+    "Swim in the refreshing emerald plunge pool below 150-foot Big Rock Falls (towels provided!)",
+    "Relax in terraced natural granite jacuzzis at Rio On Pools",
+    "Marvel at 1,600-foot Thousand Foot Falls & walk inside massive Rio Frio Cave",
+    "All entrance fees, authentic Belizean lunch, fresh towels & cold bottled water included"
+  ],
+  "itinerary": [
+    {
+      "time": "8:00 AM",
+      "title": "Private 4x4 Departure from San Ignacio",
+      "detail": "Climb into the cool highland granite plateau of Mountain Pine Ridge."
+    },
+    {
+      "time": "9:30 AM",
+      "title": "Thousand Foot Falls & Rio Frio Cave",
+      "detail": "Take in Central America's tallest waterfall overlook, then stroll beneath towering limestone cave arches."
+    },
+    {
+      "time": "12:00 PM",
+      "title": "Swim & Belizean Lunch at Rio On Pools",
+      "detail": "Slide down natural granite pools, dry off with fresh towels, and enjoy authentic Belizean lunch."
+    },
+    {
+      "time": "1:45 PM",
+      "title": "Big Rock Falls",
+      "detail": "Descend the wooden stair trail to swim beneath a thunderous 150-foot waterfall before cruising back to San Ignacio by ~3:30 PM."
+    }
+  ],
+  "included": [
+    "100% private AC 4x4 vehicle & licensed local Belizean guide",
+    "All Mountain Pine Ridge reserve access & entrance fees",
+    "Authentic Belizean lunch, fresh towels & cold bottled water"
+  ],
+  "notIncluded": [
+    "Guide gratuities (optional)"
+  ],
+  "whatToBring": [
+    "Water shoes or grippy hiking sandals, swimsuit, dry change of clothes, sunscreen & camera (towels provided!)"
+  ],
+  "faqs": [
+    {
+      "question": "Can we visit Mountain Pine Ridge waterfalls AND Caracol in one day?",
+      "answer": "Yes! Our #1 most-booked Caracol tour ($145) already includes Rio Frio Cave and Rio On Pools. Pick this dedicated $110 Mountain Pine Ridge tour if you'd like extra swimming time at Big Rock Falls and Thousand Foot Falls without the longer Caracol drive."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Courtney K.",
+      "source": "Peek · 5.0★ Review",
+      "rating": 5,
+      "quote": "Absolutely recommend!! Spending a private day chasing waterfalls and exploring Cayo with CMATours was the highlight of our Belize vacation."
+    }
+  ],
+  "extraPhotos": [
+    {
+      "src": "/images/mountain-pine-ridge-rio-on-pools.webp",
+      "alt": "Natural granite rock pools and cascades at Rio On Pools Belize"
+    },
+    {
+      "src": "/images/blue-hole-inland-belize.webp",
+      "alt": "Crystal-clear jungle swimming holes across Cayo District"
+    },
+    {
+      "src": "/images/hero-river-valley-aerial.webp",
+      "alt": "Panoramic aerial view of Mountain Pine Ridge canyons and rivers"
+    },
+    {
+      "src": "/images/caracol-maya-ruins-belize.webp",
+      "alt": "Lush Chiquibul and Pine Ridge forest reserve landscapes"
+    }
+  ]
+}

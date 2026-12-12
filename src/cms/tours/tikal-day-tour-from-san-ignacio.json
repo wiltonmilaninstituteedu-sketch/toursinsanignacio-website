@@ -1,0 +1,126 @@
+{
+  "displayOrder": 5,
+  "slug": "tikal-day-tour-from-san-ignacio",
+  "name": "Private Tikal Maya Ruins Day Tour from San Ignacio (Guatemala)",
+  "shortTitle": "Tikal in Guatemala",
+  "category": "Maya Ruins",
+  "mostBookedRank": 5,
+  "privacyBadge": "100% Private · #5 Most Booked",
+  "privacyNote": "Seamless 100% private cross-border excursion from San Ignacio to UNESCO World Heritage Tikal—personal border escort, private transport, licensed Tikal guide, park tickets & lunch included.",
+  "cancellationNote": "Free cancellation or rescheduling up to 72 hours before departure (cross-border coordination). 30% card deposit or full payment.",
+  "startingPriceUsd": 200,
+  "otaTypicalUsd": 265,
+  "priceTiers": [
+    {
+      "label": "Standard Private Rate (2–4 Guests)",
+      "guests": "2–4",
+      "perPersonFrom": 200,
+      "note": "Includes Tikal entrance ticket, private border escort, lunch & water"
+    },
+    {
+      "label": "Private Groups (5+ Guests)",
+      "guests": "5+",
+      "perPersonFrom": 200,
+      "note": "Custom private group discounts available on request"
+    }
+  ],
+  "duration": "9–10 Hrs (Full Day)",
+  "departureTime": "6:30–7:00 AM",
+  "difficulty": "Moderate",
+  "pickupArea": "San Ignacio / Santa Elena (20 min from Guatemala border)",
+  "heroImage": "/images/tikal-guatemala-day-tour.webp",
+  "galleryImages": [
+    "/images/tikal-guatemala-day-tour.webp",
+    "/images/tikal-temple-pyramids.webp",
+    "/images/tour-guests-maya-temple.webp"
+  ],
+  "imageAlt": "Towering ancient Maya pyramids of Tikal National Park visited on a private day tour from San Ignacio Belize",
+  "metaTitle": "Private Tikal Day Tour from San Ignacio Belize | CMATours",
+  "metaDescription": "Visit UNESCO Tikal National Park in Guatemala on a stress-free 100% private day trip from San Ignacio. Park fees, lunch & border escort included. From $200.",
+  "tagline": "Stand above the Petén jungle canopy atop 200-foot Temple IV at UNESCO World Heritage Tikal—just 2 hours from San Ignacio with personal border escort.",
+  "overview": [
+    "Staying in San Ignacio puts you just 20 minutes from the Belize–Guatemala western border—making a day trip to Tikal National Park one of Central America's greatest bucket-list experiences. Towering above emerald rainforest filled with spider monkeys, howler monkeys, and toucans, Tikal's Great Plaza and Temple IV are truly awe-inspiring.",
+    "CMATours removes every bit of border stress: we escort you personally through Belize departure and Guatemala entry, pair you with a dedicated private A/C vehicle and licensed Tikal guide, include park entrance tickets, sit-down lunch, and cold bottled water, and return you smoothly to your San Ignacio hotel."
+  ],
+  "highlights": [
+    "100% private cross-border tour starting at $200/pp (vs. $265+ on big booking sites)",
+    "Personal step-by-step escort through the Belize–Guatemala border",
+    "Climb Temple IV for the iconic panoramic canopy view featured in Star Wars",
+    "Explore the Great Plaza (Temples I & II), Mundo Perdido, and Temple V",
+    "Tikal National Park entrance fees, fresh sit-down lunch & bottled water included"
+  ],
+  "itinerary": [
+    {
+      "time": "6:45 AM",
+      "title": "Private Pickup in San Ignacio",
+      "detail": "Early start to beat both border lines and afternoon heat—just 20 minutes to the Benque Viejo / Melchor border."
+    },
+    {
+      "time": "7:15 AM",
+      "title": "Assisted Border Crossing",
+      "detail": "Personal walk-through at Belize exit & Guatemala entry ($20 USD cash Belize exit fee paid directly to immigration)."
+    },
+    {
+      "time": "9:30 AM",
+      "title": "Private Guided Tikal Exploration",
+      "detail": "3.5–4 unhurried hours exploring shaded jungle trails, Great Plaza, Lost World, and Temple IV with wildlife spotting."
+    },
+    {
+      "time": "1:30 PM",
+      "title": "Sit-Down Lunch & Return",
+      "detail": "Enjoy a hot lunch inside the park before smooth assisted border return to San Ignacio by late afternoon."
+    }
+  ],
+  "included": [
+    "100% private AC vehicles on both sides of the border",
+    "Dedicated private licensed Tikal National Park guide",
+    "Tikal National Park entrance fees",
+    "Fresh sit-down lunch & cold bottled water",
+    "Personal border-crossing escort"
+  ],
+  "notIncluded": [
+    "Belize border exit fee ($20 USD / $40 BZD cash per person paid directly at immigration)",
+    "Guide & driver gratuities (optional)"
+  ],
+  "whatToBring": [
+    "Original valid Passport (6+ months validity required)",
+    "$20 USD cash per person in clean bills for Belize border exit fee",
+    "Breathable walking shoes, light clothing, hat, sunscreen, bug spray & camera"
+  ],
+  "faqs": [
+    {
+      "question": "Do US or Canadian citizens need a visa for Tikal?",
+      "answer": "No advance visa is needed—just your original valid passport plus $20 USD cash for the Belize exit fee (zero fee to re-enter Belize)."
+    },
+    {
+      "question": "Is the border crossing safe and easy?",
+      "answer": "Yes! Our team escorts you personally through every step and uses vetted private tourist vehicles on both sides."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Cynthia",
+      "source": "Verified Guest · Full-Week Cayo Trip",
+      "rating": 5,
+      "quote": "Doing our private day trips out of San Ignacio with Classic Maya Adventure Tours made every crossing and temple visit feel effortless, safe, and deeply personal."
+    }
+  ],
+  "extraPhotos": [
+    {
+      "src": "/images/tikal-temple-pyramids.webp",
+      "alt": "Towering Mayan pyramids rising above the Petén rainforest at Tikal"
+    },
+    {
+      "src": "/images/tikal-guatemala-day-tour.webp",
+      "alt": "Grand Plaza and Temple I on a private Tikal day trip from San Ignacio"
+    },
+    {
+      "src": "/images/tour-guests-maya-temple.webp",
+      "alt": "Private CMATours guests exploring ancient Mayan temples"
+    },
+    {
+      "src": "/images/belize-birding-tour.webp",
+      "alt": "Tropical toucans and wildlife spotted along Tikal rainforest trails"
+    }
+  ]
+}

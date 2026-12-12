@@ -1,0 +1,141 @@
+{
+  "displayOrder": 1,
+  "slug": "caracol-maya-ruins-tour",
+  "name": "Private Caracol Maya Ruins, Rio Frio Cave & Rio On Pools",
+  "shortTitle": "Caracol + Waterfalls & Rio On Pools",
+  "category": "Maya Ruins",
+  "mostBookedRank": 1,
+  "privacyBadge": "100% Private · #1 Most Booked",
+  "privacyNote": "Your own private AC 4x4/van and dedicated licensed Belizean guide for the entire day—set your own pace at every temple, cave, and waterfall.",
+  "cancellationNote": "Free cancellation or rescheduling up to 48 hours before departure. 30% card deposit or full payment.",
+  "startingPriceUsd": 145,
+  "otaTypicalUsd": 195,
+  "priceTiers": [
+    {
+      "label": "Standard Private Rate (2–4 Guests)",
+      "guests": "2–4",
+      "perPersonFrom": 145,
+      "note": "All fees, lunch, bottled water & towels included"
+    },
+    {
+      "label": "Private Groups (5+ Guests)",
+      "guests": "5+",
+      "perPersonFrom": 145,
+      "note": "Custom private group discounts available on request"
+    }
+  ],
+  "duration": "8–9 Hrs (Full Day)",
+  "departureTime": "7:30 AM",
+  "difficulty": "Moderate",
+  "pickupArea": "San Ignacio / Santa Elena (Out-of-district pickups quoted custom)",
+  "heroImage": "/images/caracol-maya-ruins-belize.webp",
+  "galleryImages": [
+    "/images/caracol-maya-ruins-belize.webp",
+    "/images/caracol-caana-temple.webp",
+    "/images/mountain-pine-ridge-rio-on-pools.webp"
+  ],
+  "imageAlt": "Caana Sky Palace temple at Caracol Maya Ruins in the Chiquibul Rainforest Belize",
+  "metaTitle": "Private Caracol Mayan Ruins & Rio On Pools | CMATours",
+  "metaDescription": "Our #1 private San Ignacio tour: climb Caana at Caracol Mayan Ruins, walk Rio Frio Cave & swim Rio On Pools. Fees, lunch & towels included. From $145 USD.",
+  "tagline": "Climb Caana—still the tallest man-made structure in Belize—deep inside the Chiquibul jungle, then swim beneath Mountain Pine Ridge waterfalls.",
+  "overview": [
+    "Hidden deep inside the Chiquibul Forest Reserve, Caracol was once a mighty Maya metropolis of over 120,000 inhabitants that famously defeated rival Tikal. Standing atop Caana ('Sky Place') at 141 feet high, you look out across endless untouched rainforest canopy with howler monkeys echoing below and almost zero crowds.",
+    "Because this tour is 100% private with CMATours, we depart early in a comfortable AC 4x4, pause whenever wildlife crosses the Mountain Pine Ridge road, walk beneath the soaring arches of Rio Frio Cave, and cool off in the granite cascades of Rio On Pools—with all entrance fees, authentic Belizean lunch, cold bottled water, and fresh towels included."
+  ],
+  "highlights": [
+    "100% private full-day expedition—never rushed by a crowded tour bus",
+    "Climb Caana ('Sky Place'), the tallest Maya temple in Belize, and explore vast royal plazas",
+    "Walk through the dramatic 65-foot limestone arches of Rio Frio Cave",
+    "Swim and relax in the terraced natural rock jacuzzis of Rio On Pools (towels provided!)",
+    "All entrance fees, authentic Belizean lunch, and cold bottled water included"
+  ],
+  "itinerary": [
+    {
+      "time": "7:30 AM",
+      "title": "Private Hotel Pickup",
+      "detail": "Depart San Ignacio heading south into the scenic Mountain Pine Ridge Forest Reserve as tropical jungle shifts into fragrant Caribbean pine forest."
+    },
+    {
+      "time": "9:30 AM",
+      "title": "Private Guided Exploration of Caracol",
+      "detail": "Spend 2.5–3 hours exploring the Astronomical Plaza, Ball Court, ancient stelae, and climbing Caana with your private guide."
+    },
+    {
+      "time": "12:30 PM",
+      "title": "Authentic Belizean Lunch",
+      "detail": "Enjoy freshly prepared Belizean lunch with cold bottled water right beneath the jungle canopy."
+    },
+    {
+      "time": "2:00 PM",
+      "title": "Rio Frio Cave",
+      "detail": "Explore one of Belize's most photogenic open-air river caves, featuring massive stalactites and sunlit sandy riverbanks."
+    },
+    {
+      "time": "3:00 PM",
+      "title": "Swim at Rio On Pools",
+      "detail": "Cool off in cascading granite pools and mini waterfalls (fresh towels provided!) before returning to San Ignacio around 4:30 PM."
+    }
+  ],
+  "included": [
+    "100% private AC 4x4 vehicle & licensed local Belizean guide",
+    "All Caracol & Mountain Pine Ridge entrance fees",
+    "Authentic Belizean lunch & cold bottled water",
+    "Fresh towels for swimming at Rio On Pools",
+    "San Ignacio / Santa Elena hotel pickup & drop-off"
+  ],
+  "notIncluded": [
+    "Guide gratuities (optional)",
+    "Out-of-district pickup surcharge (quoted custom)"
+  ],
+  "whatToBring": [
+    "Comfortable walking/hiking shoes with good grip for stone temple steps",
+    "Swimsuit worn under clothes (or change at Rio On Pools—towels provided!)",
+    "Bug spray, sunscreen, hat, and camera/phone (fully allowed!)"
+  ],
+  "faqs": [
+    {
+      "question": "How is the road to Caracol now?",
+      "answer": "Major stretches of the Caracol road have been upgraded and paved, making the drive much smoother than years past—and our spotless private AC 4x4 vehicles keep the entire journey comfortable."
+    },
+    {
+      "question": "Can we still climb the temples at Caracol?",
+      "answer": "Yes! Unlike many sites in Mexico, visitors can still climb to the top of Caana (141 feet) for breathtaking 360-degree views over the Chiquibul rainforest."
+    },
+    {
+      "question": "Are entrance fees, lunch, and towels really all included?",
+      "answer": "Yes! Every CMATours excursion includes all park entrance fees, authentic Belizean lunch, cold bottled water, and fresh towels whenever swimming or water is involved."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Mike R.",
+      "source": "TripAdvisor · 5.0★ Review",
+      "rating": 5,
+      "quote": "I spoke with CMATours directly and Wilton was extremely helpful in picking out the perfect day for us. We toured Caracol with Damian—he was professional, knowledgeable, and we had a fabulous day!"
+    },
+    {
+      "author": "Bruce H.",
+      "source": "TripAdvisor · 5.0★ Review",
+      "rating": 5,
+      "quote": "Agusto and his brother Damian were very friendly and knowledgeable guides. Agusto took us to the Caracol Maya ruins—unhurried, informative, and truly unforgettable."
+    }
+  ],
+  "extraPhotos": [
+    {
+      "src": "/images/caracol-caana-temple.webp",
+      "alt": "Climbing Caana sky palace temple at Caracol Mayan Ruins Belize"
+    },
+    {
+      "src": "/images/tour-guests-maya-temple.webp",
+      "alt": "CMATours guests exploring ancient Mayan temples in Belize"
+    },
+    {
+      "src": "/images/mountain-pine-ridge-rio-on-pools.webp",
+      "alt": "Swimming in Rio On Pools waterfalls after Caracol Mayan Ruins"
+    },
+    {
+      "src": "/images/hero-river-valley-aerial.webp",
+      "alt": "Lush Cayo rainforest canopy and Mountain Pine Ridge valley"
+    }
+  ]
+}

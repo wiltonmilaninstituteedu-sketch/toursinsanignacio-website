@@ -1,0 +1,104 @@
+{
+  "displayOrder": 10,
+  "slug": "pontoon-boat-river-tour-belize",
+  "name": "Private Jungle Pontoon Boat Waterfall River Tour (Vaca Lake)",
+  "shortTitle": "Pontoon Boat River Tour",
+  "category": "Waterfalls & Adventure",
+  "privacyBadge": "100% Private River Cruise",
+  "privacyNote": "Relaxing 100% private pontoon cruise along scenic Vaca Lake canyon—hidden waterfalls, wildlife spotting, lunch, fees & towels included.",
+  "cancellationNote": "Free cancellation or rescheduling up to 48 hours before departure.",
+  "startingPriceUsd": 135,
+  "otaTypicalUsd": 175,
+  "priceTiers": [
+    {
+      "label": "Standard Private Rate (2–4+ Guests)",
+      "guests": "2+",
+      "perPersonFrom": 135,
+      "note": "All fees, lunch, fresh towels & bottled water included"
+    }
+  ],
+  "duration": "5–6 Hours (Full Day)",
+  "departureTime": "8:30 AM",
+  "difficulty": "Easy",
+  "pickupArea": "San Ignacio / Santa Elena",
+  "heroImage": "/images/pontoon-boat-river-tour.webp",
+  "galleryImages": [
+    "/images/pontoon-boat-river-tour.webp",
+    "/images/hero-river-valley-aerial.webp",
+    "/images/mountain-pine-ridge-rio-on-pools.webp"
+  ],
+  "imageAlt": "Private jungle pontoon boat river and waterfall cruise near San Ignacio Belize",
+  "metaTitle": "Private Jungle Pontoon Boat Waterfall Tour Belize | CMATours",
+  "metaDescription": "Cruise serene Vaca Lake canyon on a private pontoon boat from San Ignacio—spot howler monkeys, swim under secluded waterfalls & enjoy lunch. From $135 USD.",
+  "tagline": "Glide peacefully through emerald jungle cliffs on Vaca Lake, swim beneath hidden lakeside waterfalls, and enjoy lunch surrounded by nature.",
+  "overview": [
+    "Looking for a scenic, relaxing waterfall day that's easy on the legs and magical for all ages? Our private Jungle Pontoon Boat Tour winds deep into the lush canyon of Vaca Lake along the Macal River, spotting howler monkeys, spider monkeys, iguanas, and tropical birds perched right along the limestone walls.",
+    "Anchor right beside three secluded cascading waterfalls where you can swim, jump, or float in cool mountain water—with all entrance fees, authentic Belizean lunch, cold bottled water, and fresh towels included."
+  ],
+  "highlights": [
+    "100% private lakeside relaxation—zero strenuous hiking required",
+    "Swim beneath secluded canyon waterfalls accessible only by boat (towels provided!)",
+    "Abundant wildlife sightings: monkeys, toucans, crocodiles & soaring raptors",
+    "All fees, authentic Belizean lunch & cold bottled water included"
+  ],
+  "itinerary": [
+    {
+      "time": "8:30 AM",
+      "title": "Private Pickup in San Ignacio",
+      "detail": "Scenic 35-minute drive through Benque Viejo into the quiet Vaca Lake foothills."
+    },
+    {
+      "time": "9:30 AM",
+      "title": "Canyon Cruise & Hidden Waterfalls",
+      "detail": "Board your pontoon boat for wildlife viewing and refreshing swims at secluded jungle waterfalls."
+    },
+    {
+      "time": "12:30 PM",
+      "title": "Lakeside Lunch & Return",
+      "detail": "Dry off with fresh towels, savor a freshly prepared Belizean lunch & cold water, and cruise gently back before San Ignacio drop-off."
+    }
+  ],
+  "included": [
+    "100% private AC vehicle & licensed local Belizean guide",
+    "Private pontoon boat charter & all entrance fees",
+    "Authentic Belizean lunch, fresh towels & cold bottled water"
+  ],
+  "notIncluded": [
+    "Guide gratuities (optional)"
+  ],
+  "whatToBring": [
+    "Swimsuit, reef-safe sunscreen, hat, water shoes, and camera"
+  ],
+  "faqs": [
+    {
+      "question": "Is the Pontoon Boat tour good for young kids or grandparents?",
+      "answer": "Yes! It's one of our favorite multi-generational Cayo tours because there is virtually no hiking required, shaded seating onboard, and calm freshwater waterfall swimming."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Kathryn K.",
+      "source": "TripAdvisor · 5.0★ Review",
+      "rating": 5,
+      "quote": "A fun, relaxing adventure for teens through older adults! The CMATours guides are attentive, knowledgeable, and take care of every detail."
+    }
+  ],
+  "extraPhotos": [
+    {
+      "src": "/images/pontoon-boat-river-tour.webp",
+      "alt": "Cruising emerald jungle cliffs on a private Vaca Lake pontoon boat"
+    },
+    {
+      "src": "/images/mountain-pine-ridge-rio-on-pools.webp",
+      "alt": "Refreshing freshwater jungle waterfalls in Cayo District Belize"
+    },
+    {
+      "src": "/images/hero-river-valley-aerial.webp",
+      "alt": "Scenic Macal River valley winding through pristine Belize rainforest"
+    },
+    {
+      "src": "/images/belize-birding-tour.webp",
+      "alt": "Tropical birds and wildlife along the quiet banks of Vaca Lake"
+    }
+  ]
+}

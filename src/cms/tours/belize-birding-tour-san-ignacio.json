@@ -1,0 +1,113 @@
+{
+  "displayOrder": 6,
+  "slug": "belize-birding-tour-san-ignacio",
+  "name": "Private Belize Birding Expedition (Custom Locations & Hours)",
+  "shortTitle": "Belize Birding Tour",
+  "category": "Culture & Birding",
+  "mostBookedRank": 6,
+  "privacyBadge": "100% Private · #6 Most Booked",
+  "privacyNote": "100% private birding tailored to your target species, preferred habitat, and duration—led by co-founder Agusto Ixtecoc & our specialist birding guides.",
+  "cancellationNote": "Free cancellation or rescheduling up to 48 hours before departure.",
+  "startingPriceUsd": 95,
+  "soloNote": "Price adjusts by birding location & hours requested",
+  "otaTypicalUsd": 135,
+  "priceTiers": [
+    {
+      "label": "Half-Day Local Cayo Birding",
+      "guests": "2+",
+      "perPersonFrom": 95,
+      "note": "Final price depends on birding locations & hours requested"
+    },
+    {
+      "label": "Full-Day / Multi-Habitat Birding",
+      "guests": "2+",
+      "perPersonFrom": 135,
+      "note": "Custom route (Pine Ridge, El Pilar, Aguacate Lagoon, etc.)"
+    }
+  ],
+  "duration": "Custom (Half-Day Dawn to Full-Day)",
+  "departureTime": "5:30 AM – 6:00 AM (Peak Dawn Chorus)",
+  "difficulty": "Easy",
+  "pickupArea": "San Ignacio / Santa Elena & Cayo Jungle Lodges",
+  "heroImage": "/images/belize-birding-tour.webp",
+  "galleryImages": [
+    "/images/belize-birding-tour.webp",
+    "/images/roseate-spoonbill-belize-birds.webp",
+    "/images/hero-san-ignacio-belize-jungle.webp"
+  ],
+  "imageAlt": "Spotting tropical birds including Keel-Billed Toucans and Trogons on a private Belize birding tour",
+  "metaTitle": "Private Belize Birding Tours from San Ignacio | CMATours",
+  "metaDescription": "Spot Keel-Billed Toucans, Scarlet Macaws & Trogons on a private birding tour from San Ignacio. Custom routes & hours from $95 USD. Fees & lunch included.",
+  "tagline": "Track Belize's 590+ bird species—from Keel-Billed Toucans and Collared Aracaris to Scarlet Macaws—at your exact pace and preferred habitats.",
+  "overview": [
+    "Belize's Cayo District is a birder's paradise where lowland broadleaf jungle, river valleys, Mayan ruins, and Mountain Pine Ridge highlands converge within 45 minutes of San Ignacio. Whether you're a casual nature lover hoping for your first Keel-Billed Toucan or a serious life-lister targeting Orange-breasted Falcons, King Vultures, and Scarlet Macaws, our private birding tours adapt completely to you.",
+    "Co-founder Agusto Ixtecoc and our licensed birding guides know the exact morning roosts, fruiting trees, and quiet trails across Cayo. Because every birder has different goals, pricing starts at $95 USD/person and adjusts transparently based on the birding sites you want to explore and how many hours you'd like in the field—with entrance fees, lunch, and cold bottled water included."
+  ],
+  "highlights": [
+    "100% private birding pace—spend as long as you want photographing each sighting",
+    "Customize habitat focus: Mountain Pine Ridge, El Pilar, Aguacate Lagoon, Cahal Pech, or Macal River trails",
+    "Target Belize icons: Keel-Billed Toucan, Blue-Crowned Motmot, Slaty-Tailed Trogon, Oropendolas & Scarlet Macaws (seasonal)",
+    "All reserve entrance fees, authentic Belizean lunch & cold bottled water included"
+  ],
+  "itinerary": [
+    {
+      "time": "5:45 AM",
+      "title": "Dawn Pickup in San Ignacio",
+      "detail": "Meet your private birding guide right before sunrise to catch the peak rainforest dawn chorus."
+    },
+    {
+      "time": "6:15 AM",
+      "title": "Primary Habitat Birding Walk",
+      "detail": "Explore quiet forest edges, riverbanks, or pine ridge overlooks tailored to your target list."
+    },
+    {
+      "time": "10:30 AM",
+      "title": "Secondary Hotspot / Meal & Return",
+      "detail": "Continue to a second micro-habitat or enjoy authentic Belizean cuisine & cold bottled water before return."
+    }
+  ],
+  "included": [
+    "100% private AC vehicle & specialist local Belizean birding guide",
+    "All reserve & park entrance fees",
+    "Authentic Belizean lunch (or hearty morning meal for early half-day) & cold bottled water",
+    "San Ignacio / Santa Elena hotel pickup & drop-off"
+  ],
+  "notIncluded": [
+    "Guide gratuities (optional)"
+  ],
+  "whatToBring": [
+    "Binoculars / spotting camera, neutral-colored breathable clothing, closed-toe walking shoes, and bug spray"
+  ],
+  "faqs": [
+    {
+      "question": "How is the price for a private Birding Tour determined?",
+      "answer": "Birding starts at $95 USD/person and depends on which birding locations you want to visit (e.g., local San Ignacio trails vs. Mountain Pine Ridge or Aguacate Lagoon) and how many hours you'd like to spend birding. Message our team with your target birds for an exact custom quote!"
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Verified Cayo Birding Guests",
+      "source": "CMATours Guest Review · 5.0★",
+      "rating": 5,
+      "quote": "We found the guides at CMATours to be excellent, with a thorough knowledge of the area, the wildlife, and the Mayan sites. If you are birders, these folks are great guides!"
+    }
+  ],
+  "extraPhotos": [
+    {
+      "src": "/images/roseate-spoonbill-belize-birds.webp",
+      "alt": "Roseate Spoonbill and wading birds photographed on a Belize birding tour"
+    },
+    {
+      "src": "/images/belize-birding-tour.webp",
+      "alt": "Spotting tropical birds with Agusto Ixtecoc in Cayo District Belize"
+    },
+    {
+      "src": "/images/hero-san-ignacio-belize-jungle.webp",
+      "alt": "Lush Cayo rainforest river corridor rich in Belize birdlife"
+    },
+    {
+      "src": "/images/cahal-pech-maya-ruins.webp",
+      "alt": "Forest-edge birding trails around San Ignacio and Cahal Pech"
+    }
+  ]
+}

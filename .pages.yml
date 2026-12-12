@@ -1,0 +1,648 @@
+media:
+  - name: images
+    label: Website Photos
+    input: public/images
+    output: /images
+    categories: [image]
+    rename: safe
+  - name: downloads
+    label: PDF Downloads
+    input: public/downloads
+    output: /downloads
+    categories: [document]
+
+content:
+  - name: tours
+    label: Tours & Prices
+    type: collection
+    path: src/cms/tours
+    format: json
+    filename: '{fields.slug}.json'
+    create:
+      label: Add New Tour
+    view:
+      fields: [displayOrder, shortTitle, category, startingPriceUsd]
+      primary: shortTitle
+      sort: [displayOrder, startingPriceUsd, shortTitle]
+      default:
+        sort: displayOrder
+        order: asc
+    fields:
+      - name: displayOrder
+        label: Display Order (1–6 show on Homepage Most Booked)
+        type: number
+        default: 14
+      - name: shortTitle
+        label: Short Card Title
+        type: string
+        required: true
+      - name: name
+        label: Full Tour Title (H1)
+        type: string
+        required: true
+      - name: slug
+        label: URL Slug (lowercase, hyphens only)
+        type: string
+        required: true
+        pattern: '^[a-z0-9-]+$'
+        description: 'Example: `maya-cooking-class-culture-belize`'
+      - name: category
+        label: Category
+        type: select
+        required: true
+        options:
+          values:
+            - Maya Ruins
+            - Caving & Underworld
+            - Culture & Birding
+            - Waterfalls & Adventure
+      - name: startingPriceUsd
+        label: Starting Price (USD / person)
+        type: number
+        required: true
+      - name: otaTypicalUsd
+        label: Typical Viator / Booking Site Price (USD)
+        type: number
+        default: 185
+      - name: soloNote
+        label: Optional Solo / Combo Note (shown on card)
+        type: string
+      - name: cardPaymentUrl
+        label: Direct Card Payment Link (Optional — overrides site default)
+        type: string
+        description: 'Paste a Stripe / Square / Peek payment link for this tour when ready.'
+      - name: duration
+        label: Duration
+        type: string
+        required: true
+      - name: departureTime
+        label: Departure Time
+        type: string
+        required: true
+      - name: difficulty
+        label: Difficulty Level
+        type: select
+        required: true
+        options:
+          values:
+            - Easy
+            - Moderate
+            - Active / Challenging
+      - name: pickupArea
+        label: Pickup Area
+        type: string
+        default: San Ignacio / Santa Elena
+      - name: privacyBadge
+        label: Card Top Badge
+        type: string
+        default: 100% Private Tour
+      - name: isSemiPrivate
+        label: Partial Private Tour (ATM Cave only)
+        type: boolean
+        default: false
+      - name: privacyNote
+        label: Privacy Guarantee Callout
+        type: text
+      - name: cancellationNote
+        label: Deposit & Cancellation Note
+        type: text
+      - name: heroImage
+        label: Main Hero Photo
+        type: image
+        required: true
+      - name: imageAlt
+        label: Main Photo SEO Description (Alt Text)
+        type: string
+        required: true
+      - name: galleryImages
+        label: Top 3 Gallery Photos (below Overview)
+        type: image
+        list: true
+      - name: extraPhotos
+        label: Bottom 4 Highlight Photos (after FAQs)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{index}. {alt}'
+        fields:
+          - name: src
+            label: Photo
+            type: image
+            required: true
+          - name: alt
+            label: Photo Description (SEO Alt Text)
+            type: string
+            required: true
+      - name: metaTitle
+        label: Google SEO Title (keep under 62 characters)
+        type: string
+        required: true
+      - name: metaDescription
+        label: Google SEO Meta Description (125–158 characters)
+        type: text
+        required: true
+      - name: tagline
+        label: Short Tour Summary (shown on Tour Card & Hero)
+        type: text
+        required: true
+      - name: overview
+        label: Overview Paragraphs
+        type: text
+        list: true
+      - name: highlights
+        label: Tour Highlights (Bullet Points)
+        type: string
+        list: true
+      - name: priceTiers
+        label: Pricing Tiers (Sidebar List)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{label} — From ${perPersonFrom}/pp'
+        fields:
+          - name: label
+            label: Tier Label
+            type: string
+            required: true
+          - name: guests
+            label: Group Size
+            type: string
+          - name: perPersonFrom
+            label: Starting Price (USD / pp)
+            type: number
+            required: true
+          - name: note
+            label: Note
+            type: string
+      - name: itinerary
+        label: Step-by-Step Itinerary
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{time} — {title}'
+        fields:
+          - name: time
+            label: Time
+            type: string
+          - name: title
+            label: Stop Title
+            type: string
+          - name: detail
+            label: Details
+            type: text
+      - name: included
+        label: Included in Tour
+        type: string
+        list: true
+      - name: notIncluded
+        label: Not Included
+        type: string
+        list: true
+      - name: whatToBring
+        label: What to Wear & Bring
+        type: string
+        list: true
+      - name: faqs
+        label: Frequently Asked Questions
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{index}. {question}'
+        fields:
+          - name: question
+            label: Question
+            type: string
+            required: true
+          - name: answer
+            label: Answer
+            type: text
+            required: true
+      - name: reviews
+        label: Verified Reviews for This Tour
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{author} ({source})'
+        fields:
+          - name: author
+            label: Guest Name
+            type: string
+            required: true
+          - name: source
+            label: Platform (e.g., TripAdvisor · 5.0★ Review)
+            type: string
+            required: true
+          - name: rating
+            label: Rating (1–5)
+            type: number
+            default: 5
+          - name: quote
+            label: Review Quote
+            type: text
+            required: true
+
+  - name: guides
+    label: Blog Posts & Travel Guides
+    type: collection
+    path: src/cms/guides
+    format: json
+    filename: '{fields.slug}.json'
+    create:
+      label: Add New Blog Post
+    view:
+      fields: [displayOrder, title, category, publishedDate]
+      primary: title
+      sort: [displayOrder, publishedDate, title]
+      default:
+        sort: displayOrder
+        order: asc
+    fields:
+      - name: displayOrder
+        label: Display Order
+        type: number
+        default: 13
+      - name: title
+        label: Article Headline (H1)
+        type: string
+        required: true
+      - name: slug
+        label: URL Slug (lowercase, hyphens only)
+        type: string
+        required: true
+        pattern: '^[a-z0-9-]+$'
+      - name: category
+        label: Category
+        type: string
+        default: Belize Planning
+      - name: readTime
+        label: Reading Time (e.g., 6 min read)
+        type: string
+        default: 5 min read
+      - name: publishedDate
+        label: Publish Date (YYYY-MM-DD)
+        type: string
+        default: '2026-12-12'
+      - name: heroImage
+        label: Cover Photo
+        type: image
+        required: true
+      - name: imageAlt
+        label: Cover Photo SEO Alt Text
+        type: string
+        required: true
+      - name: metaTitle
+        label: Google SEO Title (under 62 characters)
+        type: string
+        required: true
+      - name: metaDescription
+        label: Google SEO Meta Description (125–158 characters)
+        type: text
+        required: true
+      - name: excerpt
+        label: Short Card Summary
+        type: text
+        required: true
+      - name: relatedTourSlug
+        label: Related Tour URL Slug (for CTA button)
+        type: string
+        default: caracol-maya-ruins-tour
+      - name: relatedTourLabel
+        label: Related Tour Button Text
+        type: string
+        default: Explore Our Private Belize Tours
+      - name: sections
+        label: Article Sections
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{index}. {heading}'
+        fields:
+          - name: heading
+            label: Section Heading (H2)
+            type: string
+            required: true
+          - name: paragraphs
+            label: Paragraphs
+            type: text
+            list: true
+          - name: bullets
+            label: Optional Bullet Points
+            type: string
+            list: true
+
+  - name: reviews
+    label: Guest Reviews & Photos
+    type: file
+    path: src/cms/reviews.json
+    format: json
+    list: true
+    fields:
+      - name: author
+        label: Guest Name
+        type: string
+        required: true
+      - name: source
+        label: Review Source (e.g., TripAdvisor · 5.0★ Review)
+        type: string
+        required: true
+      - name: rating
+        label: Stars (1–5)
+        type: number
+        default: 5
+      - name: tour
+        label: Tour Name
+        type: string
+        required: true
+      - name: photo
+        label: Traveler Photo (Optional)
+        type: image
+      - name: photoAlt
+        label: Photo Description (SEO Alt Text)
+        type: string
+      - name: quote
+        label: Review Text
+        type: text
+        required: true
+
+  - name: team
+    label: Meet Our Guides & Founders
+    type: file
+    path: src/cms/team.json
+    format: json
+    fields:
+      - name: founders
+        label: Co-Founders (Ixtecoc Brothers)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{name} — {role}'
+        fields:
+          - name: name
+            label: Full Name
+            type: string
+            required: true
+          - name: role
+            label: Role / Title
+            type: string
+            required: true
+          - name: image
+            label: Guide Portrait Photo
+            type: image
+            required: true
+          - name: specialty
+            label: Specialties
+            type: string
+          - name: bio
+            label: Bio
+            type: text
+      - name: extendedGuides
+        label: Meet Our Guides (Add Portraits Anytime!)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{name} — {role}'
+        fields:
+          - name: name
+            label: Guide Name
+            type: string
+            required: true
+          - name: initials
+            label: Monogram Initials (shown until photo is uploaded)
+            type: string
+          - name: image
+            label: Guide Portrait Photo (Upload anytime)
+            type: image
+          - name: role
+            label: Role / Title
+            type: string
+            required: true
+          - name: specialty
+            label: Specialties
+            type: string
+          - name: bio
+            label: Bio
+            type: text
+
+  - name: packages
+    label: Packages, Combos & Transfers
+    type: file
+    path: src/cms/packages.json
+    format: json
+    fields:
+      - name: mainlandPackages
+        label: 3–5 Day Multi-Day Packages
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{name} (From ${startingPriceUsd}/pp)'
+        fields:
+          - name: id
+            label: ID
+            type: string
+            required: true
+          - name: name
+            label: Package Name
+            type: string
+            required: true
+          - name: duration
+            label: Duration
+            type: string
+          - name: badge
+            label: Top Badge
+            type: string
+          - name: startingPriceUsd
+            label: Starting Price (USD / person)
+            type: number
+            required: true
+          - name: savingsNote
+            label: Savings / Promo Note
+            type: string
+          - name: idealFor
+            label: Ideal For
+            type: string
+          - name: image
+            label: Package Photo
+            type: image
+            required: true
+          - name: imageAlt
+            label: Photo Alt Text
+            type: string
+          - name: summary
+            label: Package Summary
+            type: text
+          - name: includes
+            label: Included Items
+            type: string
+            list: true
+          - name: days
+            label: Day-by-Day Sample Flow
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: '{day} — {title}'
+            fields:
+              - name: day
+                label: Day
+                type: string
+              - name: title
+                label: Day Title
+                type: string
+              - name: detail
+                label: Description
+                type: text
+      - name: oneDayCombos
+        label: 1-Day Private Combos & Culture Days
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{name} (From ${startingPriceUsd}/pp)'
+        fields:
+          - name: name
+            label: Combo Name
+            type: string
+            required: true
+          - name: startingPriceUsd
+            label: Starting Price (USD / person)
+            type: number
+            required: true
+          - name: duration
+            label: Duration
+            type: string
+          - name: image
+            label: Combo Photo
+            type: image
+            required: true
+          - name: summary
+            label: Description
+            type: text
+      - name: transferRoutes
+        label: Private Belize Transfer Routes
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{route} (${flatRate1to4Usd} flat 1–4)'
+        fields:
+          - name: id
+            label: Route ID
+            type: string
+          - name: route
+            label: Route Name
+            type: string
+            required: true
+          - name: driveTime
+            label: Drive Time
+            type: string
+          - name: flatRate1to4Usd
+            label: Flat Rate (1–4 Guests, USD)
+            type: number
+            required: true
+          - name: extraPaxUsd
+            label: Additional Guest Rate (5+, USD)
+            type: number
+            required: true
+          - name: popularEnRouteStops
+            label: Optional Stops Along the Way
+            type: string
+            list: true
+          - name: description
+            label: Description
+            type: text
+
+  - name: settings
+    label: Site Settings & Payment Links
+    type: file
+    path: src/cms/settings.json
+    format: json
+    fields:
+      - name: name
+        label: Business Name
+        type: string
+      - name: shortName
+        label: Short Brand Name
+        type: string
+      - name: tagline
+        label: Brand Tagline
+        type: string
+      - name: email
+        label: Display Reservations Email
+        type: string
+      - name: phoneDisplay
+        label: Display Phone & WhatsApp Number
+        type: string
+      - name: whatsappNumber
+        label: WhatsApp Digits Only (e.g., 5016738687)
+        type: string
+      - name: promoCode
+        label: Direct Booking Discount Code
+        type: string
+      - name: yearsExperience
+        label: Years Experience Stat (e.g., 15+)
+        type: string
+      - name: tripAdvisorRating
+        label: TripAdvisor Rating (e.g., 5.0)
+        type: string
+      - name: integrations
+        label: Payment Links, Forms & Google Reviews
+        type: object
+        fields:
+          - name: defaultCardPaymentUrl
+            label: Default Direct Card Payment URL (Stripe / Square / Peek)
+            type: string
+            description: 'Paste your main direct card checkout URL here.'
+          - name: web3formsAccessKey
+            label: Web3Forms Access Key (Optional — automatic email alerts for leads)
+            type: string
+          - name: googleReviewUrl
+            label: Google Review Link
+            type: string
+      - name: belizeZooAddon
+        label: Belize Zoo Add-On Settings
+        type: object
+        fields:
+          - name: name
+            label: Title
+            type: string
+          - name: priceUsdPerPerson
+            label: Add-On Price (USD / person)
+            type: number
+          - name: image
+            label: Photo
+            type: image
+          - name: summary
+            label: Description
+            type: text
+      - name: universalInclusions
+        label: Universal Tour Inclusions
+        type: string
+        list: true
+      - name: policies
+        label: Booking & Cancellation Policies
+        type: object
+        fields:
+          - name: deposit
+            label: Deposit Policy
+            type: text
+          - name: standardCancel
+            label: Standard Cancellation Policy
+            type: text
+          - name: atmCancel
+            label: ATM Cave Cancellation Policy
+            type: text
+          - name: weatherGuarantee
+            label: Weather Guarantee
+            type: text
+          - name: privateRule
+            label: Private Tour Guarantee
+            type: text

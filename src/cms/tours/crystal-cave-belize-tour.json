@@ -1,0 +1,105 @@
+{
+  "displayOrder": 8,
+  "slug": "crystal-cave-belize-tour",
+  "name": "Private Crystal Cave (Mountain Cow) Extreme Caving & Inland Blue Hole",
+  "shortTitle": "Crystal Cave Expedition",
+  "category": "Caving & Underworld",
+  "privacyBadge": "100% Private Expedition",
+  "privacyNote": "100% private wilderness caving expedition with a certified adventure guide—raw, crowd-free, and cameras ARE allowed!",
+  "cancellationNote": "Free cancellation or rescheduling up to 48 hours before departure + 100% Weather Guarantee.",
+  "startingPriceUsd": 135,
+  "otaTypicalUsd": 175,
+  "priceTiers": [
+    {
+      "label": "Standard Private Rate (2–4+ Guests)",
+      "guests": "2+",
+      "perPersonFrom": 135,
+      "note": "All fees, lunch, caving gear, towels & bottled water included"
+    }
+  ],
+  "duration": "7–8 Hrs (Full Day)",
+  "departureTime": "8:00 AM",
+  "difficulty": "Active / Challenging",
+  "pickupArea": "San Ignacio / Santa Elena",
+  "heroImage": "/images/crystal-cave-belize.webp",
+  "galleryImages": [
+    "/images/crystal-cave-belize.webp",
+    "/images/blue-hole-inland-belize.webp",
+    "/images/jungle-cave-sinkhole.webp"
+  ],
+  "imageAlt": "Ancient Maya pottery and crystal stalactites inside Crystal Cave Belize",
+  "metaTitle": "Private Crystal Cave Tour & Blue Hole Belize | CMATours",
+  "metaDescription": "Explore Belize’s wild Crystal Cave in Blue Hole National Park—ancient Maya artifacts, crystals & Inland Blue Hole swim. Fees, lunch & gear included. From $135.",
+  "tagline": "Scramble into glittering crystal chambers and untouched Maya fire pits—finished with a refreshing swim in St. Herman's Inland Blue Hole.",
+  "overview": [
+    "Located inside St. Herman's Blue Hole National Park along the lush Hummingbird Highway, Crystal Cave (Mountain Cow Cave) is Belize's premier off-the-beaten-path caving adventure. If you want raw jungle caving free of crowds—and want to photograph real ancient Maya cave pottery (cameras ARE permitted here!)—Crystal Cave is unforgettable.",
+    "After a steep 50-minute rainforest hike, descend into massive crystal-lined caverns filled with calcified columns, ancient pottery shards, and obsidian blades. Afterward, rinse off with a swim in the sapphire-blue waters of the Inland Blue Hole cenote—with all entrance fees, caving gear, authentic Belizean lunch, cold water, and fresh towels included."
+  ],
+  "highlights": [
+    "100% private expedition—often the only group inside the entire cave",
+    "Cameras ARE allowed (unlike ATM Cave!) to photograph real ancient Maya cave relics",
+    "Wash off the adventure mud with a swim in St. Herman's Inland Blue Hole (towels provided!)",
+    "All entrance fees, helmets, headlamps, safety gear, authentic Belizean lunch & bottled water included"
+  ],
+  "itinerary": [
+    {
+      "time": "8:00 AM",
+      "title": "Private Pickup & Hummingbird Highway Drive",
+      "detail": "Scenic 1.25-hour drive from San Ignacio through karst mountains to Blue Hole National Park."
+    },
+    {
+      "time": "9:30 AM",
+      "title": "Rainforest Ridge Hike & 3-Hour Cave Exploration",
+      "detail": "50-minute jungle hike to the sinkhole entrance, then scramble through crystal halls and ancient Maya fire pits."
+    },
+    {
+      "time": "2:00 PM",
+      "title": "Inland Blue Hole Swim, Towels & Belizean Lunch",
+      "detail": "Swim in the cool cenote, dry off with fresh towels, and enjoy a hearty Belizean lunch before returning to San Ignacio."
+    }
+  ],
+  "included": [
+    "100% private AC vehicle & certified caving guide",
+    "St. Herman's Blue Hole & Crystal Cave entrance fees",
+    "Helmet, headlamp, safety gear & fresh towels",
+    "Authentic Belizean lunch & cold bottled water"
+  ],
+  "notIncluded": [
+    "Guide gratuities (optional)"
+  ],
+  "whatToBring": [
+    "Sturdy hiking shoes that can get muddy, clothes you don't mind getting muddy, swimsuit, and dry change of clothes (towels provided!)"
+  ],
+  "faqs": [
+    {
+      "question": "How does Crystal Cave compare to ATM Cave?",
+      "answer": "ATM Cave involves river wading/swimming with a strict camera ban, while Crystal Cave is drier mud/rock scrambling with steeper climbs, almost zero crowds, and cameras ARE allowed!"
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Amber M.",
+      "source": "Peek · 5.0★ Review",
+      "rating": 5,
+      "quote": "Best tour company we have ever used! I cannot say enough good things about this team—attentive, deeply knowledgeable, and made our cave adventure unforgettable."
+    }
+  ],
+  "extraPhotos": [
+    {
+      "src": "/images/crystal-cave-belize.webp",
+      "alt": "Sparkling stalactites and ancient Maya artifacts in Crystal Cave Belize"
+    },
+    {
+      "src": "/images/blue-hole-inland-belize.webp",
+      "alt": "Cooling off in the turquoise waters of St. Herman's Inland Blue Hole"
+    },
+    {
+      "src": "/images/jungle-cave-sinkhole.webp",
+      "alt": "Dramatic rainforest cave formations in Blue Hole National Park"
+    },
+    {
+      "src": "/images/atm-cave-underworld.webp",
+      "alt": "Crystalline subterranean passages explored with local caving guides"
+    }
+  ]
+}

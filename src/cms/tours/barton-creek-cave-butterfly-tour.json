@@ -1,0 +1,131 @@
+{
+  "displayOrder": 2,
+  "slug": "barton-creek-cave-butterfly-tour",
+  "name": "Private Barton Creek Cave Canoeing & Green Hills Butterfly Ranch",
+  "shortTitle": "Barton Creek & Green Hills Butterfly",
+  "category": "Caving & Underworld",
+  "mostBookedRank": 2,
+  "privacyBadge": "100% Private · #2 Most Booked",
+  "privacyNote": "100% private AC transport, personal guide steering your canoe inside Barton Creek Cave, optional refreshing creek swim break (towels provided!), and Green Hills Butterfly Ranch.",
+  "cancellationNote": "Free cancellation or rescheduling up to 48 hours before departure + 100% Weather/River-Closure Guarantee.",
+  "startingPriceUsd": 145,
+  "soloNote": "Barton Creek Cave solo starts at $115/pp",
+  "otaTypicalUsd": 185,
+  "priceTiers": [
+    {
+      "label": "Barton Creek & Green Hills Package (Full Day)",
+      "guests": "2+",
+      "perPersonFrom": 145,
+      "note": "Includes cave, Butterfly Ranch, lunch, fees, towels & swim break"
+    },
+    {
+      "label": "Barton Creek Cave Canoeing Only",
+      "guests": "2+",
+      "perPersonFrom": 115,
+      "note": "Includes entrance fees, lunch, gear, towels & optional swim break"
+    }
+  ],
+  "duration": "5–6 Hours (Combo Package) · 4 Hours (Cave Only)",
+  "departureTime": "8:30 AM or 1:00 PM",
+  "difficulty": "Easy",
+  "pickupArea": "San Ignacio / Santa Elena",
+  "heroImage": "/images/barton-creek-cave-canoeing.webp",
+  "galleryImages": [
+    "/images/barton-creek-cave-canoeing.webp",
+    "/images/barton-creek-paddle.webp",
+    "/images/green-hills-butterfly-ranch.webp"
+  ],
+  "imageAlt": "Private canoeing inside Barton Creek Cave paired with Green Hills Butterfly Ranch in Belize",
+  "metaTitle": "Barton Creek Cave & Butterfly Ranch ($145) | CMATours",
+  "metaDescription": "Private Barton Creek Cave canoeing & Green Hills Butterfly Ranch package ($145, fees & lunch included), or cave solo from $115 with optional creek swim.",
+  "tagline": "Glide silently by canoe through ancient Maya cave chambers with an optional creek swim break, paired with Belize's Blue Morpho butterfly sanctuary.",
+  "overview": [
+    "Want to experience the awe of Belize's ancient Mayan caves without strenuous hiking or tight crawls? Barton Creek Cave is pure magic. Your scenic drive winds right through the traditional horse-and-buggy Mennonite community of Upper Barton Creek before arriving at an emerald jungle creek.",
+    "Your private guide steers your canoe a full mile inside the subterranean river with high-powered spotlights illuminating towering stalactites and ceremonial pottery ledges. Guests can also take a refreshing swim break in the crystal-clear creek either before or after the cave paddle (fresh towels included!). Our signature Barton Creek & Green Hills Butterfly Ranch package is $145 USD/person (or $115 USD/person for Barton Creek Cave solo)—always including entrance fees, authentic Belizean lunch, and cold bottled water."
+  ],
+  "highlights": [
+    "Signature $145 Package: Barton Creek Cave + Green Hills Butterfly Ranch with lunch & fees included",
+    "Barton Creek Cave standalone also available starting at $115/pp",
+    "Zero strenuous hiking—ideal for families, couples, seniors & photography lovers (cameras allowed!)",
+    "Take a refreshing swim break in the clear creek either before or after your cave canoe tour (towels provided!)",
+    "Scenic drive through an authentic traditional Mennonite farming village"
+  ],
+  "itinerary": [
+    {
+      "time": "8:30 AM",
+      "title": "Scenic Mennonite Community Drive",
+      "detail": "Depart San Ignacio past rolling green pastures and horse-drawn buggies in Upper Barton Creek."
+    },
+    {
+      "time": "9:30 AM",
+      "title": "Barton Creek Cave Canoeing + Optional Swim Break",
+      "detail": "Paddle 1 mile inside ancient Maya ceremonial chambers with your guide—plus enjoy a relaxing swim in the emerald creek before or after the cave (towels provided!)."
+    },
+    {
+      "time": "11:45 AM",
+      "title": "Green Hills Butterfly Ranch (Package Highlight)",
+      "detail": "Walk among hundreds of iridescent Blue Morpho butterflies and watch dozens of hummingbirds feeding on the veranda."
+    },
+    {
+      "time": "1:00 PM",
+      "title": "Authentic Belizean Lunch & Return",
+      "detail": "Enjoy freshly prepared Belizean lunch and cold water before private drop-off at your San Ignacio hotel."
+    }
+  ],
+  "included": [
+    "100% private AC vehicle & licensed local Belizean guide",
+    "All Barton Creek Cave (& Green Hills Butterfly Ranch on $145 package) entrance fees",
+    "Canoes, paddles, life vests, cave spotlights & fresh towels",
+    "Authentic Belizean lunch & cold bottled water"
+  ],
+  "notIncluded": [
+    "Guide gratuities (optional)"
+  ],
+  "whatToBring": [
+    "Swimsuit (if you'd like to enjoy the creek swim break—towels provided!)",
+    "Comfortable clothes, water-friendly sandals or sneakers, and light bug spray",
+    "Camera / phone (fully allowed inside Barton Creek Cave & Butterfly Ranch!)"
+  ],
+  "faqs": [
+    {
+      "question": "Can we swim during the Barton Creek Cave tour?",
+      "answer": "Yes! Guests are welcome to take a short, refreshing swim break in the clear creek either right before or after paddling inside the cave—and we always bring fresh towels for you."
+    },
+    {
+      "question": "What is the price for Barton Creek alone vs. with Green Hills Butterfly Ranch?",
+      "answer": "Our complete Barton Creek Cave & Green Hills Butterfly Ranch package is $145 USD/person (lunch, all entrance fees, gear & towels included). Barton Creek Cave standalone starts at $115 USD/person."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Bruce H.",
+      "source": "TripAdvisor · 5.0★ Review",
+      "rating": 5,
+      "quote": "Damian was our driver and guide to Barton Creek Cave via a traditional Mennonite village. Friendly, deeply knowledgeable, and zero rush from start to finish."
+    },
+    {
+      "author": "JK",
+      "source": "TripAdvisor · 5.0★ Family Review",
+      "rating": 5,
+      "quote": "Damian was as wonderful as the river and the caves. He was super-knowledgeable about the geology, the flora, and fauna—and so helpful with the kids too!"
+    }
+  ],
+  "extraPhotos": [
+    {
+      "src": "/images/barton-creek-paddle.webp",
+      "alt": "Paddling silently by canoe inside Barton Creek Cave Belize"
+    },
+    {
+      "src": "/images/green-hills-butterfly-ranch.webp",
+      "alt": "Vibrant Blue Morpho butterflies at Green Hills Butterfly Ranch"
+    },
+    {
+      "src": "/images/barton-creek-cave-canoeing.webp",
+      "alt": "Limestone arches and calm river waters of Barton Creek Cave"
+    },
+    {
+      "src": "/images/about-belize-culture.webp",
+      "alt": "Scenic Cayo countryside and Mennonite village route to Barton Creek"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "founders": [
+    {
+      "name": "Damian Ixtecoc",
+      "role": "Co-Founder & Lead Archaeology & Caving Guide",
+      "image": "/images/damian-ixtecoc-guide.webp",
+      "specialty": "Caracol, Barton Creek, Cave Tubing, Crystal Cave & Maya History",
+      "bio": "Born and raised in Cayo with over 15 years in Belize tourism, Damian brings ancient Maya cities and sacred caves to life with deep archaeological insight, warm family hospitality, and steady safety leadership."
+    },
+    {
+      "name": "Agusto Ixtecoc",
+      "role": "Co-Founder & Birding, Wildlife & Ruins Guide",
+      "image": "/images/agusto-ixtecoc-guide.webp",
+      "specialty": "Belize Birding, Caracol, Xunantunich & Rainforest Ecology",
+      "bio": "Known for spotting toucans, trogons, howler monkeys, and medicinal jungle plants before anyone else sees them, Agusto blends deep Mayan heritage with an easygoing, unhurried private-tour pace."
+    },
+    {
+      "name": "Wilton Ixtecoc",
+      "role": "Co-Founder, Trip Concierge & Licensed Guide",
+      "image": "/images/wilton-ixtecoc-guide.webp",
+      "specialty": "Custom Mainland Itineraries, Transfers & Direct Guest Care",
+      "bio": "The friendly voice you'll reach on WhatsApp or email—and often your guide on the trail too. Wilton coordinates BZE airport pickups, multi-day Cayo itineraries, and direct card bookings personally."
+    }
+  ],
+  "extendedGuides": [
+    {
+      "name": "Joe (Jose)",
+      "initials": "JJ",
+      "image": "",
+      "role": "Licensed Belizean Adventure & Ruins Guide",
+      "specialty": "Mayan Ruins, Cave Tubing, Culture & Private Day Tours",
+      "bio": "Beloved by families and couples for his lively storytelling, sharp eye for wildlife, and calm, attentive hosting throughout Cayo District."
+    },
+    {
+      "name": "Darwin",
+      "initials": "DW",
+      "image": "",
+      "role": "Licensed Inland Belize & Wildlife Guide",
+      "specialty": "Caracol, Xunantunich, Mountain Pine Ridge & Culture Tours",
+      "bio": "Deeply knowledgeable about Belizean flora, fauna, and ancient Maya civilization, ensuring every private excursion moves at your exact pace."
+    },
+    {
+      "name": "Philip",
+      "initials": "PH",
+      "image": "",
+      "role": "Licensed Cayo District & Transfers Guide",
+      "specialty": "Inland Excursions, Barton Creek, Birding & Countrywide Transfers",
+      "bio": "Experienced local guide and safe driver known for spotless vehicles, warm Belizean hospitality, and insider tips across Cayo."
+    },
+    {
+      "name": "Chiko",
+      "initials": "CH",
+      "image": "",
+      "role": "Certified ATM Cave Specialist Guide",
+      "specialty": "Actun Tunichil Muknal (ATM Cave) Licensed Guide",
+      "bio": "Specially certified by Belize's Institute of Archaeology to lead small max-6 groups safely through the rivers, climbs, and sacred ceremonial chambers of ATM Cave."
+    },
+    {
+      "name": "Pedro",
+      "initials": "PD",
+      "image": "",
+      "role": "Certified ATM Cave Specialist Guide",
+      "specialty": "Actun Tunichil Muknal (ATM Cave) Licensed Guide",
+      "bio": "Veteran licensed ATM Cave guide combining meticulous cave safety with rich archaeological storytelling inside the Mayan Underworld."
+    }
+  ]
+}

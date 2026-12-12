@@ -1,0 +1,104 @@
+{
+  "displayOrder": 11,
+  "slug": "horseback-riding-xunantunich-belize",
+  "name": "Private Horseback Riding Adventure to Xunantunich Maya Ruins",
+  "shortTitle": "Horseback Riding Tour",
+  "category": "Waterfalls & Adventure",
+  "privacyBadge": "100% Private Trail Ride",
+  "privacyNote": "100% private horseback riding along tranquil Mopan River jungle trails—all entrance fees, authentic Belizean lunch & bottled water included.",
+  "cancellationNote": "Free cancellation or rescheduling up to 48 hours before departure.",
+  "startingPriceUsd": 115,
+  "otaTypicalUsd": 150,
+  "priceTiers": [
+    {
+      "label": "Standard Private Rate (2–4+ Guests)",
+      "guests": "2+",
+      "perPersonFrom": 115,
+      "note": "All fees, horses, lunch & bottled water included"
+    }
+  ],
+  "duration": "4–5 Hours",
+  "departureTime": "8:00 AM",
+  "difficulty": "Easy",
+  "pickupArea": "San Ignacio / Santa Elena",
+  "heroImage": "/images/horseback-riding-cayo.webp",
+  "galleryImages": [
+    "/images/horseback-riding-cayo.webp",
+    "/images/xunantunich-maya-ruins.webp",
+    "/images/hero-san-ignacio-belize-jungle.webp"
+  ],
+  "imageAlt": "Private horseback riding along jungle trails toward Xunantunich Maya Ruins in Belize",
+  "metaTitle": "Horseback Riding Tour to Xunantunich Belize | CMATours",
+  "metaDescription": "Ride gentle horses along Mopan River jungle trails straight to Xunantunich Mayan Ruins on a 100% private San Ignacio tour. Fees & lunch included. From $115.",
+  "tagline": "Saddle up on gentle, well-cared-for Belizean horses and ride shaded riverbank trails right to the foothills of Xunantunich Maya Ruins.",
+  "overview": [
+    "Trade pavement for quiet jungle bridle paths on our 100% private Horseback Riding adventure near San Ignacio. Suitable for complete beginners and experienced riders alike, our calm, well-loved horses carry you past tropical pastures, ceiba trees, and sparkling bends of the Mopan River toward the majestic limestone ridge of Xunantunich.",
+    "Every horseback riding tour includes private hotel transport, all entrance fees, authentic Belizean lunch, and cold bottled water."
+  ],
+  "highlights": [
+    "100% private ride matched to your comfort level (beginner-friendly!)",
+    "Ride shaded jungle & riverbank trails through the scenic Mopan River valley",
+    "Optional guided climb of Xunantunich Maya Ruins included along the route",
+    "All entrance fees, authentic Belizean lunch & cold bottled water included"
+  ],
+  "itinerary": [
+    {
+      "time": "8:00 AM",
+      "title": "Private Pickup & Ranch Arrival",
+      "detail": "Meet your gentle horses, receive a brief safety orientation, and hit the shaded jungle trail."
+    },
+    {
+      "time": "9:00 AM",
+      "title": "Scenic Riverbank & Rainforest Ride",
+      "detail": "Spot tropical birds, iguanas, and towering ceiba trees along the Mopan River."
+    },
+    {
+      "time": "11:30 AM",
+      "title": "Authentic Belizean Lunch & Return",
+      "detail": "Enjoy freshly prepared Belizean lunch & cold bottled water before private drop-off in San Ignacio."
+    }
+  ],
+  "included": [
+    "100% private AC vehicle & licensed local Belizean guide",
+    "Healthy, gentle horses, saddles & safety orientation",
+    "All park/trail entrance fees, authentic Belizean lunch & cold bottled water"
+  ],
+  "notIncluded": [
+    "Guide gratuities (optional)"
+  ],
+  "whatToBring": [
+    "Long lightweight pants or riding shorts, closed-toe shoes/boots, sunscreen & bug spray"
+  ],
+  "faqs": [
+    {
+      "question": "Do I need prior horseback riding experience?",
+      "answer": "Not at all! The horses are calm, well-trained trail horses, and because your tour is private, our wranglers and guides move at a relaxed walking pace suited to beginners and families."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Michelle B.",
+      "source": "Peek · 5.0★ Review",
+      "rating": 5,
+      "quote": "Fantastic experience! Book them—every single detail from pickup to lunch was smooth, friendly, and memorable."
+    }
+  ],
+  "extraPhotos": [
+    {
+      "src": "/images/horseback-riding-cayo.webp",
+      "alt": "Gentle Belizean trail horses riding toward Xunantunich Mayan Ruins"
+    },
+    {
+      "src": "/images/xunantunich-maya-ruins.webp",
+      "alt": "Arriving at majestic El Castillo temple at Xunantunich Belize"
+    },
+    {
+      "src": "/images/xunantunich-stucco-frieze.webp",
+      "alt": "Carved ancient Maya glyphs and frieze at Xunantunich"
+    },
+    {
+      "src": "/images/hero-san-ignacio-belize-jungle.webp",
+      "alt": "Shaded Mopan River valley trails outside San Ignacio Belize"
+    }
+  ]
+}

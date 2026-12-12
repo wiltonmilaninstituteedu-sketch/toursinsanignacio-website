@@ -1,0 +1,130 @@
+{
+  "displayOrder": 7,
+  "slug": "atm-cave-tour-belize",
+  "name": "ATM Cave Tour (Actun Tunichil Muknal)",
+  "shortTitle": "ATM Cave (Xibalba)",
+  "category": "Caving & Underworld",
+  "isSemiPrivate": true,
+  "privacyBadge": "Private Transport · Max-6 Pre-Booked Cave Group",
+  "privacyNote": "Your round-trip AC transportation from San Ignacio is 100% private. At the Tapir Mountain trailhead, per Belize Institute of Archaeology rules, you join a small pre-booked cave group capped at 6 guests led by certified ATM specialist guides (Chiko & Pedro).",
+  "cancellationNote": "Advance pre-booking is required (daily permits sell out early). Cancellations carry a 50% refund because certified ATM cave guides and park permits are charged upfront upon booking. 100% Weather/River-Closure Guarantee applies if park officials close the cave.",
+  "startingPriceUsd": 160,
+  "otaTypicalUsd": 185,
+  "priceTiers": [
+    {
+      "label": "Pre-Booked ATM Cave (2–6 Guests)",
+      "guests": "2–6",
+      "perPersonFrom": 160,
+      "note": "100% private round-trip transport + max-6 cave permit group"
+    }
+  ],
+  "duration": "7–8 Hrs (Full Day)",
+  "departureTime": "7:30–8:00 AM",
+  "difficulty": "Active / Challenging",
+  "pickupArea": "San Ignacio / Santa Elena Hotels (Out-of-district pickups quoted custom)",
+  "heroImage": "/images/atm-cave-belize-tour.webp",
+  "galleryImages": [
+    "/images/atm-cave-belize-tour.webp",
+    "/images/atm-cave-underworld.webp",
+    "/images/jungle-cave-sinkhole.webp"
+  ],
+  "imageAlt": "Exploring the ancient Mayan underworld river entrance on an ATM Cave tour from San Ignacio Belize",
+  "metaTitle": "ATM Cave Tour from San Ignacio, Belize | CMATours",
+  "metaDescription": "Pre-book your ATM Cave tour from San Ignacio: 100% private hotel transport + small max-6 cave group. All fees, lunch, gear & towels included. From $160 USD.",
+  "tagline": "Journey into Xibalba—the sacred Maya cave ranked #1 by National Geographic—with private hotel transport and small-group max-6 cave access.",
+  "overview": [
+    "Actun Tunichil Muknal (ATM Cave) is Belize's most extraordinary living archaeological museum. Deep inside Tapir Mountain Nature Reserve, you'll hike 45 minutes through lush rainforest, wade across three clear jungle streams, swim into the dramatic cave mouth, and climb into dry upper chambers holding 1,000-year-old ceremonial Maya pottery and calcified skeletal remains—including the famed Crystal Maiden.",
+    "Because Belize's Institute of Archaeology strictly caps daily permits and requires specially licensed ATM guides (such as our trusted ATM specialists Chiko and Pedro), advance pre-booking is essential. With CMATours, your round-trip AC vehicle transport from San Ignacio remains 100% private while your cave group is strictly capped at 6 guests—with all entrance fees, authentic Belizean lunch, caving gear, fresh towels, and cold bottled water included."
+  ],
+  "highlights": [
+    "100% private round-trip AC vehicle pickup & drop-off at your San Ignacio / Cayo hotel",
+    "Small capped cave group (maximum 6 guests) with certified ATM specialist guides (Chiko / Pedro)",
+    "45-minute jungle hike with 3 river crossings and a refreshing cave-mouth swim",
+    "Explore sparkling stalactites, ancient Maya pottery, and sacred ceremonial chambers",
+    "All entrance fees, authentic Belizean lunch, helmet, headlamp, fresh towels & bottled water included"
+  ],
+  "itinerary": [
+    {
+      "time": "7:45 AM",
+      "title": "Private Pickup in San Ignacio",
+      "detail": "Your CMATours driver picks your party up directly from your hotel in a spotless AC vehicle—zero waiting on other hotels."
+    },
+    {
+      "time": "8:45 AM",
+      "title": "Jungle Trail & River Crossings",
+      "detail": "Arrive at Tapir Mountain Nature Reserve, gear up with helmets/headlamps, and hike 45 minutes across three jungle streams."
+    },
+    {
+      "time": "9:45 AM",
+      "title": "Enter the Mayan Underworld (Xibalba)",
+      "detail": "Swim ~15 feet into the cave entrance, then spend ~3 hours wading, climbing boulders, and ascending in socks into the sacred Artifact Chamber."
+    },
+    {
+      "time": "1:30 PM",
+      "title": "Fresh Towels & Authentic Belizean Lunch",
+      "detail": "Hike back to the trailhead, dry off with provided towels, change into dry clothes, and enjoy a hearty Belizean lunch & cold water."
+    },
+    {
+      "time": "3:30 PM",
+      "title": "Private Drop-Off at Your Hotel",
+      "detail": "Relax on the scenic private drive back to San Ignacio or Santa Elena."
+    }
+  ],
+  "included": [
+    "100% private round-trip AC transportation (San Ignacio / Santa Elena)",
+    "Certified ATM Cave specialist guide (Chiko / Pedro — max 6 guests in cave)",
+    "All Tapir Mountain park & archaeological entrance fees",
+    "Helmet, headlamp, safety gear & fresh towels",
+    "Authentic Belizean lunch & cold bottled water"
+  ],
+  "notIncluded": [
+    "Guide gratuities (optional)",
+    "Out-of-district pickup surcharge (quoted custom)"
+  ],
+  "whatToBring": [
+    "Closed-toe sturdy water shoes or sneakers that can get soaked (NO flip-flops or open sandals)",
+    "Extra pair of clean socks (mandatory inside the dry Artifact Chamber)",
+    "Swimsuit worn under quick-dry shorts and t-shirt + dry change of clothes (towels provided!)",
+    "Note: NO cameras, GoPros, or phones are permitted inside ATM Cave per Belize law"
+  ],
+  "faqs": [
+    {
+      "question": "Why is ATM Cave partial-private instead of 100% private inside the cave?",
+      "answer": "Belize's Institute of Archaeology strictly caps daily ATM permits and licensed guides. With CMATours, your round-trip transportation from San Ignacio remains 100% private, and at the trailhead you join a small pre-booked cave group capped at 6 guests."
+    },
+    {
+      "question": "What is the cancellation policy for ATM Cave?",
+      "answer": "Because certified ATM cave guides and permits must be paid upfront once booked, ATM Cave cancellations receive a 50% refund. If park officials close the cave due to high river water, you receive a 100% refund or free reschedule/tour swap."
+    },
+    {
+      "question": "Can I bring my phone or GoPro inside ATM Cave?",
+      "answer": "No—Belize law strictly prohibits all cameras, phones, and GoPros inside ATM Cave to protect the ancient relics. Devices stay safely locked inside your private CMATours vehicle."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "GridGuy",
+      "source": "TripAdvisor · 5.0★ Review",
+      "rating": 5,
+      "quote": "The whole day was very professional—picked up right on time in a spotless 4Runner with lunch and cold drinks already onboard. Booking directly with CMATours made the entire experience seamless!"
+    }
+  ],
+  "extraPhotos": [
+    {
+      "src": "/images/atm-cave-underworld.webp",
+      "alt": "Sacred crystalline chambers inside Actun Tunichil Muknal ATM Cave"
+    },
+    {
+      "src": "/images/atm-cave-belize-tour.webp",
+      "alt": "Wading into the emerald river entrance of ATM Cave Belize"
+    },
+    {
+      "src": "/images/jungle-cave-sinkhole.webp",
+      "alt": "Limestone rainforest cave formations of the Belizean Underworld"
+    },
+    {
+      "src": "/images/hero-river-valley-aerial.webp",
+      "alt": "Tapir Mountain Nature Reserve jungle surrounding ATM Cave"
+    }
+  ]
+}
