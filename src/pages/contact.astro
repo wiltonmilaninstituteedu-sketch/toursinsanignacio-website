@@ -76,12 +76,12 @@ const waContact = buildWhatsAppUrl(
             ></textarea>
           </div>
 
-          <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
-            <button type="submit" class="btn btn-primary">Get My Free Quote</button>
-            <a href={waContact} target="_blank" rel="noopener" class="btn btn-whatsapp">Chat Now on WhatsApp</a>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center;">
+            <button type="submit" id="ct-submit-btn" class="btn btn-primary">Submit Now</button>
+            <a href={waContact} target="_blank" rel="noopener" class="btn btn-whatsapp">Or Chat on WhatsApp</a>
           </div>
 
-          <div id="ct-feedback" style="display: none; margin-top: 1rem; padding: 0.9rem; border-radius: 8px; background: var(--emerald-100); color: var(--emerald-950); font-size: 0.9rem;"></div>
+          <div id="ct-feedback" style="display: none; margin-top: 1rem; padding: 1rem; border-radius: 8px; background: var(--emerald-100); color: var(--emerald-950); font-size: 0.92rem; line-height: 1.55;"></div>
         </form>
       </div>
 
@@ -151,14 +151,16 @@ const waContact = buildWhatsAppUrl(
   (() => {
     const form = document.getElementById('contact-quote-form');
     const fb = document.getElementById('ct-feedback');
+    const submitBtn = document.getElementById('ct-submit-btn');
+
     form?.addEventListener('submit', async (e) => {
       e.preventDefault();
-      const name = document.getElementById('ct-name').value;
-      const email = document.getElementById('ct-email').value;
-      const dates = document.getElementById('ct-dates').value;
-      const guests = document.getElementById('ct-guests').value;
-      const hotel = document.getElementById('ct-hotel').value;
-      const message = document.getElementById('ct-message').value;
+      const name = document.getElementById('ct-name').value.trim();
+      const email = document.getElementById('ct-email').value.trim();
+      const dates = document.getElementById('ct-dates').value.trim();
+      const guests = document.getElementById('ct-guests').value.trim();
+      const hotel = document.getElementById('ct-hotel').value.trim();
+      const message = document.getElementById('ct-message').value.trim();
 
       const text = [
         `Hi CMATours team! New direct quote inquiry from toursinsanignacio.com:`,
@@ -170,25 +172,43 @@ const waContact = buildWhatsAppUrl(
         `• Message: ${message}`,
       ].filter(Boolean).join('\n');
 
+      let emailed = false;
       if (siteConfig.integrations.web3formsAccessKey) {
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'Sending...';
+        }
         try {
-          await fetch('https://api.web3forms.com/submit', {
+          const res = await fetch('https://api.web3forms.com/submit', {
             method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
             body: JSON.stringify({
               access_key: siteConfig.integrations.web3formsAccessKey,
-              subject: `New Contact Inquiry from ${name}`,
+              subject: `New Belize Tour Quote Inquiry from ${name}`,
               from_name: name,
               email,
+              replyto: email,
               message: text,
             }),
           });
+          const data = await res.json().catch(() => ({}));
+          emailed = Boolean(res.ok && data.success);
         } catch (_) {}
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Submit Now';
+        }
       }
 
       const waHref = `https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent(text)}`;
       const mailHref = `mailto:${siteConfig.email}?subject=${encodeURIComponent('Belize Tour Quote Request - ' + name)}&body=${encodeURIComponent(text)}`;
-      fb.innerHTML = `<strong>Message prepared for Wilton!</strong> Tap <a href="${waHref}" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">Send via WhatsApp</a> for the fastest reply, or <a href="${mailHref}" style="text-decoration:underline;font-weight:700;">open in your email app</a>.`;
+
+      if (emailed) {
+        form.reset();
+        fb.innerHTML = `<strong>✓ Thank you! Your inquiry has been sent to our team by email.</strong> We&rsquo;ll reply directly to <strong>${email}</strong> shortly.<div style="margin-top:0.75rem;"><a href="${waHref}" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">Optional: Want an Even Faster Reply? Send on WhatsApp &rarr;</a></div>`;
+      } else {
+        fb.innerHTML = `<strong>Ready to send to our CMATours team!</strong> Click <a href="${mailHref}" style="text-decoration:underline;font-weight:700;">Email ${siteConfig.email}</a> to send right now, or <a href="${waHref}" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">send via WhatsApp (+501 673-8687)</a> for the fastest reply.`;
+      }
       fb.style.display = 'block';
     });
   })();

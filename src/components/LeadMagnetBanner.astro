@@ -68,13 +68,14 @@ const { compact = false } = Astro.props;
           try {
             await fetch('https://api.web3forms.com/submit', {
               method: 'POST',
-              headers: { 'Content-Type': 'application/json' },
+              headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
               body: JSON.stringify({
                 access_key: web3Key,
-                subject: 'New Belize Insider Planner PDF Lead',
+                subject: 'New Belize Adventure Planning Guide Lead (PDF Download)',
                 from_name: String(firstName),
                 email: String(email),
-                message: `Lead downloaded the 6-Page San Ignacio Insider Planner PDF.\nName: ${firstName}\nEmail: ${email}\nTravel Month: ${travelMonth}`,
+                replyto: String(email),
+                message: `New lead downloaded the 6-Page Belize Adventure Planning Guide PDF.\nName: ${firstName}\nEmail: ${email}\nTarget Travel Month: ${travelMonth || 'Not specified'}`,
               }),
             });
           } catch (_) {}
