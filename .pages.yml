@@ -664,6 +664,10 @@ content:
       - name: email
         label: Display Reservations Email (Header/Footer/Contact)
         type: string
+      - name: fallbackEmail
+        label: Form Leads Inbox Email (Where Website Forms Send Emails)
+        type: string
+        description: 'All Contact Form, Book Now, and PDF Guide leads are sent directly to this inbox (e.g., cmatours.bz@gmail.com).'
       - name: phoneDisplay
         label: Display Phone & WhatsApp Number
         type: string

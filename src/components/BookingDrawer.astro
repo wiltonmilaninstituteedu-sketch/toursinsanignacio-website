@@ -303,11 +303,15 @@ const bookingOptions = [
       if (s.opt.cardUrl) window.open(s.opt.cardUrl, '_blank', 'noopener');
 
       let emailed = false;
+      let needsActivation = false;
+      const inboxEmail = siteConfig.fallbackEmail || siteConfig.email;
+
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending Request...';
+      }
+
       if (siteConfig.integrations.web3formsAccessKey) {
-        if (submitBtn) {
-          submitBtn.disabled = true;
-          submitBtn.textContent = 'Sending Request...';
-        }
         try {
           const res = await fetch('https://api.web3forms.com/submit', {
             method: 'POST',
@@ -322,21 +326,54 @@ const bookingOptions = [
             }),
           });
           const data = await res.json().catch(() => ({}));
-          emailed = Boolean(res.ok && data.success);
+          emailed = Boolean(res.ok && (data.success === true || data.success === 'true'));
         } catch (_) {}
-        if (submitBtn) {
-          submitBtn.disabled = false;
-          submitBtn.textContent = originalLabel;
-        }
+      } else if (inboxEmail) {
+        try {
+          const res = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(inboxEmail)}`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify({
+              name: nameInput?.value || 'Website Guest',
+              email: emailInput?.value || '',
+              _replyto: emailInput?.value || '',
+              _subject: `New Belize Tour Availability Request: ${s.opt.label}`,
+              _template: 'table',
+              _captcha: 'false',
+              Tour_or_Service: s.opt.label,
+              Group_Size: s.guests >= 7 ? '7+ Guests' : `${s.guests} Guests`,
+              Start_Date: dateInput?.value || 'Flexible',
+              End_Date: endDateInput?.value || 'Single Day',
+              Pickup: pickupSel?.value || 'San Ignacio',
+              Promo_Code: s.promoValid ? siteConfig.promoCode : 'None',
+              Estimated_Total: `From $${s.total} USD`,
+              Full_Details: msg,
+            }),
+          });
+          const data = await res.json().catch(() => ({}));
+          const msgStr = String(data.message || '').toLowerCase();
+          if (msgStr.includes('activat')) {
+            needsActivation = true;
+          } else {
+            emailed = Boolean(res.ok && (data.success === true || data.success === 'true'));
+          }
+        } catch (_) {}
+      }
+
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.textContent = originalLabel;
       }
 
       const waUrl = `https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent(msg)}`;
-      const mailtoUrl = `mailto:${siteConfig.email}?subject=${encodeURIComponent('Availability & Direct Card Link: ' + s.opt.label)}&body=${encodeURIComponent(msg)}`;
+      const mailtoUrl = `mailto:${inboxEmail}?subject=${encodeURIComponent('Availability & Direct Card Link: ' + s.opt.label)}&body=${encodeURIComponent(msg)}`;
       if (feedback) {
         if (emailed) {
           feedback.innerHTML = `<strong>✓ Request sent by email!</strong> Our San Ignacio team has received your inquiry and will reply to your email shortly.<div style="margin-top:0.65rem;"><a href="${waUrl}" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">Optional: Also Send on WhatsApp &rarr;</a></div>`;
+        } else if (needsActivation) {
+          feedback.innerHTML = `<strong>1-time activation email sent to ${inboxEmail}!</strong> Open that email (check Spam too), click <strong>Activate Form</strong> once, and submit again — then all bookings arrive automatically.`;
         } else {
-          feedback.innerHTML = `<strong>Your request is ready!</strong> Tap <a href="${mailtoUrl}" style="text-decoration: underline; font-weight: 700;">Send via Email (${siteConfig.email})</a> or <a href="${waUrl}" target="_blank" rel="noopener" style="text-decoration: underline; font-weight: 700;">Chat on WhatsApp (+501 673-8687)</a> for an instant reply.`;
+          feedback.innerHTML = `<strong>Your request is ready!</strong> Tap <a href="${mailtoUrl}" style="text-decoration: underline; font-weight: 700;">Send via Email (${inboxEmail})</a> or <a href="${waUrl}" target="_blank" rel="noopener" style="text-decoration: underline; font-weight: 700;">Chat on WhatsApp (+501 673-8687)</a> for an instant reply.`;
         }
         feedback.style.display = 'block';
       }

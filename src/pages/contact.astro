@@ -173,11 +173,15 @@ const waContact = buildWhatsAppUrl(
       ].filter(Boolean).join('\n');
 
       let emailed = false;
+      let needsActivation = false;
+      const inboxEmail = siteConfig.fallbackEmail || siteConfig.email;
+
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending...';
+      }
+
       if (siteConfig.integrations.web3formsAccessKey) {
-        if (submitBtn) {
-          submitBtn.disabled = true;
-          submitBtn.textContent = 'Sending...';
-        }
         try {
           const res = await fetch('https://api.web3forms.com/submit', {
             method: 'POST',
@@ -192,22 +196,51 @@ const waContact = buildWhatsAppUrl(
             }),
           });
           const data = await res.json().catch(() => ({}));
-          emailed = Boolean(res.ok && data.success);
+          emailed = Boolean(res.ok && (data.success === true || data.success === 'true'));
         } catch (_) {}
-        if (submitBtn) {
-          submitBtn.disabled = false;
-          submitBtn.textContent = 'Submit Now';
-        }
+      } else if (inboxEmail) {
+        try {
+          const res = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(inboxEmail)}`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify({
+              name,
+              email,
+              _replyto: email,
+              _subject: `New Belize Tour Quote Inquiry from ${name}`,
+              _template: 'table',
+              _captcha: 'false',
+              Dates: dates || 'Not specified',
+              Guests: guests || 'Not specified',
+              Hotel_or_Flight: hotel || 'Not specified',
+              Message: message,
+            }),
+          });
+          const data = await res.json().catch(() => ({}));
+          const msgStr = String(data.message || '').toLowerCase();
+          if (msgStr.includes('activat')) {
+            needsActivation = true;
+          } else {
+            emailed = Boolean(res.ok && (data.success === true || data.success === 'true'));
+          }
+        } catch (_) {}
+      }
+
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Submit Now';
       }
 
       const waHref = `https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent(text)}`;
-      const mailHref = `mailto:${siteConfig.email}?subject=${encodeURIComponent('Belize Tour Quote Request - ' + name)}&body=${encodeURIComponent(text)}`;
+      const mailHref = `mailto:${inboxEmail}?subject=${encodeURIComponent('Belize Tour Quote Request - ' + name)}&body=${encodeURIComponent(text)}`;
 
       if (emailed) {
         form.reset();
         fb.innerHTML = `<strong>✓ Thank you! Your inquiry has been sent to our team by email.</strong> We&rsquo;ll reply directly to <strong>${email}</strong> shortly.<div style="margin-top:0.75rem;"><a href="${waHref}" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">Optional: Want an Even Faster Reply? Send on WhatsApp &rarr;</a></div>`;
+      } else if (needsActivation) {
+        fb.innerHTML = `<strong>Almost ready (1-time email verification)!</strong> FormSubmit just sent a 1-click <strong>Activate Form</strong> link to <strong>${inboxEmail}</strong>. Open that email (check Spam/Promotions too), click Activate once, and submit again — after that every message arrives automatically!<div style="margin-top:0.75rem;"><a href="${waHref}" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">Or Send on WhatsApp Now &rarr;</a></div>`;
       } else {
-        fb.innerHTML = `<strong>Ready to send to our CMATours team!</strong> Click <a href="${mailHref}" style="text-decoration:underline;font-weight:700;">Email ${siteConfig.email}</a> to send right now, or <a href="${waHref}" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">send via WhatsApp (+501 673-8687)</a> for the fastest reply.`;
+        fb.innerHTML = `<strong>Ready to send to our CMATours team!</strong> Click <a href="${mailHref}" style="text-decoration:underline;font-weight:700;">Email ${inboxEmail}</a> to send right now, or <a href="${waHref}" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">send via WhatsApp (+501 673-8687)</a> for the fastest reply.`;
       }
       fb.style.display = 'block';
     });

@@ -52,7 +52,7 @@ const { compact = false } = Astro.props;
   </div>
 </section>
 
-<script is:inline define:vars={{ web3Key: SITE.integrations.web3formsAccessKey }}>
+<script is:inline define:vars={{ web3Key: SITE.integrations.web3formsAccessKey, inboxEmail: SITE.fallbackEmail || SITE.email }}>
   (() => {
     document.querySelectorAll('.lead-capture-form').forEach((form) => {
       if (form.dataset.bound === '1') return;
@@ -60,9 +60,9 @@ const { compact = false } = Astro.props;
       form.addEventListener('submit', async (e) => {
         e.preventDefault();
         const fd = new FormData(form);
-        const firstName = fd.get('firstName') || '';
-        const email = fd.get('email') || '';
-        const travelMonth = fd.get('travelMonth') || '';
+        const firstName = String(fd.get('firstName') || '');
+        const email = String(fd.get('email') || '');
+        const travelMonth = String(fd.get('travelMonth') || '');
 
         if (web3Key) {
           try {
@@ -72,10 +72,27 @@ const { compact = false } = Astro.props;
               body: JSON.stringify({
                 access_key: web3Key,
                 subject: 'New Belize Adventure Planning Guide Lead (PDF Download)',
-                from_name: String(firstName),
-                email: String(email),
-                replyto: String(email),
+                from_name: firstName,
+                email,
+                replyto: email,
                 message: `New lead downloaded the 6-Page Belize Adventure Planning Guide PDF.\nName: ${firstName}\nEmail: ${email}\nTarget Travel Month: ${travelMonth || 'Not specified'}`,
+              }),
+            });
+          } catch (_) {}
+        } else if (inboxEmail) {
+          try {
+            await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(inboxEmail)}`, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+              body: JSON.stringify({
+                name: firstName,
+                email,
+                _replyto: email,
+                _subject: 'New Belize Adventure Planning Guide Lead (PDF Download)',
+                _template: 'table',
+                _captcha: 'false',
+                Target_Travel_Month: travelMonth || 'Not specified',
+                Lead_Magnet: '6-Page Belize Adventure Planning Guide (PDF)',
               }),
             });
           } catch (_) {}
