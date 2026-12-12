@@ -599,6 +599,10 @@ content:
         label: Header & Footer Logo Image
         type: image
         description: 'Updates your logo in the top header, footer, and browser tab icon across every page.'
+      - name: homeHeroImage
+        label: Homepage Hero Background Photo
+        type: image
+        description: 'The big full-width banner photo behind "Your Next Belize Adventure Awaits" on your homepage.'
       - name: btbBadgeImage
         label: Footer BTB Gold Standard Badge Image
         type: image
@@ -627,9 +631,12 @@ content:
         label: WhatsApp Digits Only (e.g., 5016738687)
         type: string
       - name: address
-        label: Office Address (Shown in Footer, Contact Page & Google Schema)
+        label: Main Office Address (Footer, About Us Map & Contact Page)
         type: object
         fields:
+          - name: label
+            label: Office Heading
+            type: string
           - name: full
             label: Full Address Line (Displayed in Footer & Contact Page)
             type: string
@@ -646,7 +653,29 @@ content:
             label: Country
             type: string
           - name: mapsUrl
-            label: Google Maps Link
+            label: Google Maps Button Link
+            type: string
+          - name: mapEmbedUrl
+            label: Google Maps Embed URL
+            type: string
+      - name: secondAddress
+        label: Second Office Address (About Us Map & Contact Page)
+        type: object
+        fields:
+          - name: label
+            label: Second Office Heading
+            type: string
+          - name: full
+            label: Full Second Address Line
+            type: string
+          - name: note
+            label: Short Location Description
+            type: text
+          - name: mapsUrl
+            label: Google Maps Button Link
+            type: string
+          - name: mapEmbedUrl
+            label: Google Maps Embed URL
             type: string
       - name: hours
         label: Office & Reservations Hours

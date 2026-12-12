@@ -3,6 +3,7 @@
   "shortName": "CMATours",
   "logoImage": "/images/cmatours-logo.png",
   "btbBadgeImage": "/images/btb-gold-standard.png",
+  "homeHeroImage": "/images/hero-san-ignacio-belize-jungle.webp",
   "footerDescription": "Family-owned San Ignacio tour operator with 15+ years in Belize tourism. 100% private Mayan ruins, caves & countrywide transfers—priced like regular group tours.",
   "tagline": "Private Family-Guided Belize Tours from San Ignacio — Priced Like Regular Group Tours",
   "domain": "https://www.toursinsanignacio.com",
@@ -12,14 +13,23 @@
   "phoneHref": "tel:+5016738687",
   "whatsappNumber": "5016738687",
   "address": {
-    "street": "#87 George Price Highway",
+    "label": "Main Office · Santa Elena / San Ignacio",
+    "street": "#83 George Price Highway",
     "city": "Santa Elena",
     "district": "Cayo District",
     "country": "Belize",
-    "full": "#87 George Price Highway, Santa Elena, Cayo, Belize",
+    "full": "#83 George Price Highway, Santa Elena, Cayo, Belize",
     "lat": 17.1588,
     "lng": -89.0696,
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Classic+Maya+Adventure+Tours+87+George+Price+Highway+Santa+Elena+Belize"
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=83+George+Price+Highway,+Santa+Elena,+Cayo,+Belize",
+    "mapEmbedUrl": "https://maps.google.com/maps?q=83+George+Price+Highway,+Santa+Elena,+Cayo,+Belize&t=&z=15&ie=UTF8&iwloc=&output=embed"
+  },
+  "secondAddress": {
+    "label": "Mountain Pine Ridge Base · San Antonio Village",
+    "full": "San Antonio Village, Mt. Pine Ridge Junction, Cayo, Belize",
+    "note": "Convenient gateway base right at the Mountain Pine Ridge junction for Caracol, waterfalls, and highland adventures.",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=San+Antonio+Village+Mountain+Pine+Ridge+Junction+Cayo+Belize",
+    "mapEmbedUrl": "https://maps.google.com/maps?q=San+Antonio+Village,+Cayo,+Belize&t=&z=14&ie=UTF8&iwloc=&output=embed"
   },
   "hours": {
     "office": "Mon–Sat: 8:00 AM – 5:00 PM (Belize / Central Time)",
@@ -31,16 +41,16 @@
   "promoCode": "DIRECTBELIZE",
   "promoSavings": "an Exclusive Direct Discount",
   "socials": {
-    "tripadvisor": "https://www.tripadvisor.com/",
+    "tripadvisor": "https://www.tripadvisor.com/Attraction_Review-g291971-d20160306-Reviews-Classic_Maya_Adventure_Tours_CMATours-San_Ignacio_Cayo.html",
     "instagram": "https://www.instagram.com/cmatours.bz/",
-    "facebook": "https://www.facebook.com/CMAToursBelize/",
+    "facebook": "https://www.facebook.com/CmaTours.bz",
     "tiktok": "https://www.tiktok.com/@cmatours.bz"
   },
   "integrations": {
     "defaultCardPaymentUrl": "",
     "web3formsAccessKey": "",
     "formspreeEndpoint": "",
-    "googleReviewUrl": "https://www.google.com/maps/search/?api=1&query=Classic+Maya+Adventure+Tours+Santa+Elena+Belize"
+    "googleReviewUrl": "https://www.google.com/maps/search/?api=1&query=Classic+Maya+Adventure+Tours+83+George+Price+Highway+Santa+Elena+Belize"
   },
   "universalInclusions": [
     "All national park & Mayan ruins entrance fees included",

@@ -56,9 +56,14 @@ const tourReviewGroups = FLAGSHIP_TOURS.filter((t) => t.reviews && t.reviews.len
         </div>
       </div>
 
-      <div class="section-header">
-        <span class="eyebrow">Featured Verified Testimonials</span>
-        <h2>What Travelers Say About Touring Directly with CMATours</h2>
+      <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1rem; margin-bottom: 2rem;">
+        <div>
+          <span class="eyebrow">Featured Verified Testimonials</span>
+          <h2 style="margin-bottom: 0;">What Travelers Say About Touring Directly with CMATours</h2>
+        </div>
+        <a href={SITE.socials.tripadvisor} target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+          Read More Reviews on TripAdvisor &rarr;
+        </a>
       </div>
 
       <div class="grid-3">
@@ -152,7 +157,8 @@ const tourReviewGroups = FLAGSHIP_TOURS.filter((t) => t.reviews && t.reviews.len
           As a locally owned Belize family business, your 30-second Google or TripAdvisor review helps American travelers find us directly instead of big commission booking sites. Thank you!
         </p>
         <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem;">
-          <a href={SITE.integrations.googleReviewUrl} target="_blank" rel="noopener" class="btn btn-primary btn-sm">Leave a Google Review</a>
+          <a href={SITE.socials.tripadvisor} target="_blank" rel="noopener" class="btn btn-primary btn-sm">Read TripAdvisor Reviews &rarr;</a>
+          <a href={SITE.integrations.googleReviewUrl} target="_blank" rel="noopener" class="btn btn-outline btn-sm">Leave a Google Review</a>
           <a href={waReviewCta} target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">Chat on WhatsApp</a>
         </div>
       </div>

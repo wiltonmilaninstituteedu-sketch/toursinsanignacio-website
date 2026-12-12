@@ -25,10 +25,10 @@ const galleryItems = [
     <img src="/images/about-belize-culture.webp" alt="Classic Maya Adventure Tours family-owned Belize guides" class="hero-bg" />
     <div class="container">
       <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>About Us &amp; Guides</span></div>
-      <span class="eyebrow" style="color: #f4b783;">Founded 2019 · 15+ Years in Belize Tourism · #87 George Price Highway</span>
+      <span class="eyebrow" style="color: #f4b783;">Founded 2019 · 15+ Years in Belize Tourism · Two Cayo Locations</span>
       <h1>Meet the Family &amp; Licensed Guides Behind CMATours</h1>
       <p>
-        We&rsquo;re a tight-knit local team based right in Santa Elena / San Ignacio—combining 15+ years of guiding expertise with 100% private inland Belize adventures priced like regular shared tours.
+        We&rsquo;re a tight-knit local team based right in Santa Elena / San Ignacio and San Antonio Village—combining 15+ years of guiding expertise with 100% private inland Belize adventures priced like regular shared tours.
       </p>
     </div>
   </section>
@@ -43,13 +43,13 @@ const galleryItems = [
             When brothers Damian, Agusto, and Wilton Ixtecoc launched Classic Maya Adventure Tours (CMATours) in 2019 out of Santa Elena / San Ignacio, they already carried over 15 years of hands-on Belize tourism experience. They built CMATours around a simple promise: deliver <strong>100% private tours</strong>—your own spotless A/C vehicle, your own licensed guide, park entrance fees, authentic Belizean lunch, cold bottled water, gear, and towels included—without inflated resort or third-party booking markups.
           </p>
           <p>
-            Today our team operates directly from <strong>{SITE.address.full}</strong> with our full roster of licensed Belizean guides—including <strong>Joe (Jose)</strong>, <strong>Darwin</strong>, <strong>Philip</strong>, and certified ATM Cave specialists <strong>Chiko</strong> and <strong>Pedro</strong>—earning a <strong>5.0★ rating on TripAdvisor</strong>.
+            Today our team operates from two convenient Cayo District locations—<strong>{SITE.address.full}</strong> and <strong>{SITE.secondAddress.full}</strong>—with our full roster of licensed Belizean guides including <strong>Joe (Jose)</strong>, <strong>Darwin</strong>, <strong>Philip</strong>, and certified ATM Cave specialists <strong>Chiko</strong> and <strong>Pedro</strong>, earning a <strong>5.0★ rating on TripAdvisor</strong>.
           </p>
           <div style="display: flex; align-items: center; gap: 1rem; margin-top: 1.5rem; padding: 1rem; background: var(--bg-white); border: 1px solid var(--border-warm); border-radius: var(--radius-md);">
-            <img src="/images/btb-gold-standard.png" alt="Belize Tourism Board Gold Standard Certification Badge" style="height: 64px; width: auto;" />
+            <img src={SITE.btbBadgeImage} alt="Belize Tourism Board Gold Standard Certification Badge" style="height: 64px; width: auto;" />
             <div>
               <strong style="color: var(--emerald-950); display: block;">Belize Tourism Board Gold Standard Certified</strong>
-              <span style="font-size: 0.86rem; color: var(--ink-600);">Licensed local tour operator · Clean insured AC vehicles · Certified archaeological &amp; caving guides</span>
+              <span style="font-size: 0.86rem; color: var(--ink-600);">Licensed local tour operator · Clean insured A/C vehicles · Certified archaeological &amp; caving guides</span>
             </div>
           </div>
         </div>
@@ -123,8 +123,71 @@ const galleryItems = [
     </div>
   </section>
 
+  <!-- Two Cayo District Office Locations with Interactive Google Maps -->
+  <section class="section" id="locations">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="eyebrow">Locally Based in Cayo District, Belize</span>
+        <h2>Find Us at Our Two Cayo Locations</h2>
+        <p class="lead">
+          We offer free door-to-door pickup at all San Ignacio &amp; Santa Elena hotels—and you&rsquo;re always welcome to visit either of our two local Cayo bases.
+        </p>
+      </div>
+
+      <div class="grid-2" style="gap: 1.5rem;">
+        <article class="card">
+          <div class="card-body">
+            <span class="eyebrow" style="margin-bottom: 0.3rem;">Location 1 · Main Office</span>
+            <h3 class="card-title">{SITE.address.label}</h3>
+            <p style="margin: 0; font-weight: 700; color: var(--emerald-950);">{SITE.address.full}</p>
+            <p style="margin: 0.35rem 0 0; font-size: 0.9rem; color: var(--ink-600);">
+              Right along the George Price Highway in Santa Elena / San Ignacio—minutes from town hotels, Cahal Pech, and Xunantunich.
+            </p>
+            <div class="map-frame-wrap">
+              <iframe
+                src={SITE.address.mapEmbedUrl}
+                title="Google Map — Classic Maya Adventure Tours Main Office at #83 George Price Highway, Santa Elena, Belize"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
+              <a href={SITE.address.mapsUrl} target="_blank" rel="noopener" class="btn btn-primary btn-sm">Open in Google Maps &rarr;</a>
+              <a href={SITE.phoneHref} class="btn btn-outline btn-sm">Call {SITE.phoneDisplay}</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-body">
+            <span class="eyebrow" style="margin-bottom: 0.3rem;">Location 2 · Mountain Pine Ridge Gateway</span>
+            <h3 class="card-title">{SITE.secondAddress.label}</h3>
+            <p style="margin: 0; font-weight: 700; color: var(--emerald-950);">{SITE.secondAddress.full}</p>
+            <p style="margin: 0.35rem 0 0; font-size: 0.9rem; color: var(--ink-600);">
+              {SITE.secondAddress.note}
+            </p>
+            <div class="map-frame-wrap">
+              <iframe
+                src={SITE.secondAddress.mapEmbedUrl}
+                title="Google Map — Classic Maya Adventure Tours Base at San Antonio Village, Mt. Pine Ridge Junction, Belize"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
+              <a href={SITE.secondAddress.mapsUrl} target="_blank" rel="noopener" class="btn btn-primary btn-sm">Open in Google Maps &rarr;</a>
+              <a href="/contact/" class="btn btn-outline btn-sm">Message Our Team</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <!-- Authentic Photo Gallery -->
-  <section class="section" id="gallery">
+  <section class="section section-stone" id="gallery">
     <div class="container">
       <div class="section-header centered">
         <span class="eyebrow">100% Authentic Belize Moments</span>
@@ -142,7 +205,7 @@ const galleryItems = [
   </section>
 
   <!-- Verified Reviews -->
-  <section class="section section-stone">
+  <section class="section">
     <div class="container">
       <div class="section-header centered">
         <span class="eyebrow">5.0★ TripAdvisor Rating</span>
@@ -161,6 +224,9 @@ const galleryItems = [
             </div>
           </blockquote>
         ))}
+      </div>
+      <div style="text-align: center; margin-top: 1.75rem;">
+        <a href={SITE.socials.tripadvisor} target="_blank" rel="noopener" class="btn btn-outline btn-sm">Read More Reviews on TripAdvisor &rarr;</a>
       </div>
     </div>
   </section>
