@@ -2,24 +2,24 @@
   "founders": [
     {
       "name": "Damian Ixtecoc",
-      "role": "Co-Founder & Lead Archaeology & Caving Guide",
+      "role": "Co-Founder & Licensed Local Belizean Guide",
       "image": "/images/damian-ixtecoc-guide.webp",
-      "specialty": "Caracol, Barton Creek, Cave Tubing, Crystal Cave & Maya History",
-      "bio": "Born and raised in Cayo with over 15 years in Belize tourism, Damian brings ancient Maya cities and sacred caves to life with deep archaeological insight, warm family hospitality, and steady safety leadership."
+      "specialty": "All Inland Belize Tours · Archaeology, Birding, Cave Tubing, Caving & Local Culture",
+      "bio": "Born and raised in Cayo with 15+ years in Belize tourism, Damian leads all of our private inland tours—from ancient Maya archaeology and sacred caves to river tubing and birding. Deeply passionate about Belize's living culture, he loves sharing stories and teaching guests about his home country."
     },
     {
       "name": "Agusto Ixtecoc",
-      "role": "Co-Founder & Birding, Wildlife & Ruins Guide",
+      "role": "Co-Founder & Licensed Local Belizean Guide",
       "image": "/images/agusto-ixtecoc-guide.webp",
-      "specialty": "Belize Birding, Caracol, Xunantunich & Rainforest Ecology",
-      "bio": "Known for spotting toucans, trogons, howler monkeys, and medicinal jungle plants before anyone else sees them, Agusto blends deep Mayan heritage with an easygoing, unhurried private-tour pace."
+      "specialty": "All Inland Belize Tours · Archaeology, Birding, Cave Tubing, Caving & Local Culture",
+      "bio": "A proud Cayo local fascinated by Belize's history, wildlife, and traditions, Agusto leads our full lineup of private excursions across Mayan ruins, birding trails, cave tubing, and caving—always eager to welcome guests warmly and share the authentic culture of Belize."
     },
     {
       "name": "Wilton Ixtecoc",
-      "role": "Co-Founder, Trip Concierge & Licensed Guide",
+      "role": "Co-Founder, Trip Concierge & Licensed Local Guide",
       "image": "/images/wilton-ixtecoc-guide.webp",
-      "specialty": "Custom Mainland Itineraries, Transfers & Direct Guest Care",
-      "bio": "The friendly voice you'll reach on WhatsApp or email—and often your guide on the trail too. Wilton coordinates BZE airport pickups, multi-day Cayo itineraries, and direct card bookings personally."
+      "specialty": "All Inland Belize Tours · Archaeology, Birding, Cave Tubing, Caving & Custom Trips",
+      "bio": "The friendly local voice behind your WhatsApp and email plans—and an active licensed guide on every tour from archaeology and birding to cave tubing and caving. Wilton loves helping travelers discover Belize's natural beauty, warm people, and vibrant culture at their own pace."
     }
   ],
   "extendedGuides": [
@@ -27,41 +27,41 @@
       "name": "Joe (Jose)",
       "initials": "JJ",
       "image": "",
-      "role": "Licensed Belizean Adventure & Ruins Guide",
-      "specialty": "Mayan Ruins, Cave Tubing, Culture & Private Day Tours",
-      "bio": "Beloved by families and couples for his lively storytelling, sharp eye for wildlife, and calm, attentive hosting throughout Cayo District."
+      "role": "Licensed Local Belizean Guide",
+      "specialty": "All Inland Tours · Archaeology, Birding, Cave Tubing, Caving & Local Culture",
+      "bio": "A proud local guide deeply connected to Belizean heritage and everyday culture. Joe leads all of our inland adventures—combining archaeology, birding, cave tubing, and caving with warm storytelling and a genuine passion for teaching travelers about Belize."
     },
     {
       "name": "Darwin",
       "initials": "DW",
       "image": "",
-      "role": "Licensed Inland Belize & Wildlife Guide",
-      "specialty": "Caracol, Xunantunich, Mountain Pine Ridge & Culture Tours",
-      "bio": "Deeply knowledgeable about Belizean flora, fauna, and ancient Maya civilization, ensuring every private excursion moves at your exact pace."
+      "role": "Licensed Local Belizean Guide",
+      "specialty": "All Inland Tours · Archaeology, Birding, Cave Tubing, Caving & Local Culture",
+      "bio": "Fascinated by Belize's ancient Maya sites, tropical birds, limestone caves, and rich cultural traditions, Darwin leads every tour across our inland lineup and loves introducing visitors to the real heart of Cayo and Belize."
     },
     {
       "name": "Philip",
       "initials": "PH",
       "image": "",
-      "role": "Licensed Cayo District & Transfers Guide",
-      "specialty": "Inland Excursions, Barton Creek, Birding & Countrywide Transfers",
-      "bio": "Experienced local guide and safe driver known for spotless vehicles, warm Belizean hospitality, and insider tips across Cayo."
+      "role": "Licensed Local Belizean Guide",
+      "specialty": "All Inland Tours · Archaeology, Birding, Cave Tubing, Caving & Local Culture",
+      "bio": "A knowledgeable local Belizean guide who leads our complete range of private excursions—archaeology, birding, cave tubing, and caving—known for warm hospitality, smooth guiding, and sharing authentic insight into Belizean life and culture."
     },
     {
-      "name": "Chiko",
-      "initials": "CH",
+      "name": "Francisco (Chico)",
+      "initials": "FC",
       "image": "",
-      "role": "Certified ATM Cave Specialist Guide",
-      "specialty": "Actun Tunichil Muknal (ATM Cave) Licensed Guide",
-      "bio": "Specially certified by Belize's Institute of Archaeology to lead small max-6 groups safely through the rivers, climbs, and sacred ceremonial chambers of ATM Cave."
+      "role": "Certified ATM Cave Specialist Guide (ATM Only)",
+      "specialty": "Actun Tunichil Muknal (ATM Cave) Only · Licensed Specialist",
+      "bio": "A dedicated local Belizean guide specially certified by Belize's Institute of Archaeology to guide ATM Cave exclusively. Passionate about Belize's Maya heritage and caving safety, Chico brings the sacred underworld of ATM to life for small max-6 groups."
     },
     {
       "name": "Pedro",
       "initials": "PD",
       "image": "",
-      "role": "Certified ATM Cave Specialist Guide",
-      "specialty": "Actun Tunichil Muknal (ATM Cave) Licensed Guide",
-      "bio": "Veteran licensed ATM Cave guide combining meticulous cave safety with rich archaeological storytelling inside the Mayan Underworld."
+      "role": "Certified ATM Cave Specialist Guide (ATM Only)",
+      "specialty": "Actun Tunichil Muknal (ATM Cave) Only · Licensed Specialist",
+      "bio": "A proud local guide certified specifically for Actun Tunichil Muknal (ATM Cave) only. Combining meticulous cave safety with deep love for Belizean culture and Maya archaeology, Pedro makes every ATM expedition unforgettable."
     }
   ]
 }
