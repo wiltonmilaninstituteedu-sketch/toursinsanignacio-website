@@ -24,7 +24,10 @@
         "Extra pair of clean socks (strictly required inside ATM Cave's dry Artifact Chamber).",
         "Quick-dry hiking shorts, lightweight breathable shirts & a swimsuit.",
         "Leave bulky beach towels at home—CMATours provides fresh towels on every water, cave, river & waterfall tour!"
-      ]
+      ],
+      "image": "/images/cave-tubing-river-group.webp",
+      "imageAlt": "Travelers equipped with helmets, headlamps and water gear on a private Belize cave tour",
+      "imageCaption": "Travel light! CMATours provides all caving helmets, headlamps, life jackets, cold water, and fresh towels."
     },
     {
       "heading": "Documents, Money & Jungle Gear",
@@ -37,6 +40,20 @@
         "Waterproof phone pouch (for Cave Tubing, Barton Creek & waterfalls—note cameras are banned inside ATM Cave).",
         "Light rain poncho if visiting during the lush green season (June–November)."
       ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "src": "/images/atm-cave-belize-tour.webp",
+      "alt": "Closed-toe trail shoes and socks ready for ATM Cave in Belize"
+    },
+    {
+      "src": "/images/mountain-pine-ridge-rio-on-pools.webp",
+      "alt": "Swimwear and water shoes at Mountain Pine Ridge waterfalls"
+    },
+    {
+      "src": "/images/xunantunich-maya-ruins.webp",
+      "alt": "Lightweight sun-friendly layers for climbing Mayan ruins"
     }
   ]
 }

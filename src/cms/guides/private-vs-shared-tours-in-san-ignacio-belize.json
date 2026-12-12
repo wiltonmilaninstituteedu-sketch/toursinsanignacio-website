@@ -19,7 +19,24 @@
       "paragraphs": [
         "When you book on Viator, Booking.com, or resort desks, 20–35% of your ticket goes straight to middleman commissions. Because Classic Maya Adventure Tours is a direct local operator in Santa Elena/San Ignacio with 15+ years in Belize tourism, we pass those savings directly to you—offering 100% private tours (with all fees, lunch, bottled water, caving gear & towels included!) at virtually the same rate others charge for crowded shared vans.",
         "The only exception is ATM Cave due to Belize's strict daily park permit rules—and even on ATM Cave, your round-trip transport remains 100% private while your cave group is strictly capped at 6 guests."
-      ]
+      ],
+      "image": "/images/tour-guests-maya-temple.webp",
+      "imageAlt": "Private family tour guests exploring Belize Mayan temples at their own pace",
+      "imageCaption": "Private vehicles and local guides let you arrive ahead of crowded buses and linger wherever you love most."
+    }
+  ],
+  "galleryImages": [
+    {
+      "src": "/images/damian-ixtecoc-guide.webp",
+      "alt": "Co-founder Damian Ixtecoc leading private Belize tours"
+    },
+    {
+      "src": "/images/agusto-ixtecoc-guide.webp",
+      "alt": "Co-founder Agusto Ixtecoc guiding birding and Mayan ruins tours"
+    },
+    {
+      "src": "/images/wilton-ixtecoc-guide.webp",
+      "alt": "Co-founder Wilton Ixtecoc coordinating custom San Ignacio trips"
     }
   ]
 }

@@ -270,6 +270,10 @@ content:
         label: Article Headline (H1)
         type: string
         required: true
+      - name: author
+        label: Author Name
+        type: string
+        default: Classic Maya Adventure Tours Team
       - name: slug
         label: URL Slug (lowercase, hyphens only)
         type: string
@@ -288,11 +292,11 @@ content:
         type: string
         default: '2026-12-12'
       - name: heroImage
-        label: Cover Photo
+        label: Cover Photo (Top of Article)
         type: image
         required: true
       - name: imageAlt
-        label: Cover Photo SEO Alt Text
+        label: Cover Photo SEO Alt Text & Caption
         type: string
         required: true
       - name: metaTitle
@@ -316,7 +320,7 @@ content:
         type: string
         default: Explore Our Private Belize Tours
       - name: sections
-        label: Article Sections
+        label: Article Sections (Each Section Can Include a Photo!)
         type: object
         list:
           collapsible:
@@ -335,6 +339,31 @@ content:
             label: Optional Bullet Points
             type: string
             list: true
+          - name: image
+            label: Section Photo (Optional — shown right below this section)
+            type: image
+          - name: imageAlt
+            label: Photo SEO Alt Text (Optional)
+            type: string
+          - name: imageCaption
+            label: Photo Caption (Optional)
+            type: string
+      - name: galleryImages
+        label: Bottom 3-Photo Highlights Gallery (Optional)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{index}. {alt}'
+        fields:
+          - name: src
+            label: Photo
+            type: image
+            required: true
+          - name: alt
+            label: Photo Description (SEO Alt Text)
+            type: string
+            required: true
 
   - name: reviews
     label: Guest Reviews & Photos

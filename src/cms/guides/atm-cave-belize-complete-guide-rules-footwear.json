@@ -19,7 +19,10 @@
       "paragraphs": [
         "Unlike Maya ruins where you can walk up and buy a ticket at the gate, Actun Tunichil Muknal (ATM Cave) is a strictly protected archaeological monument. Belize's Institute of Archaeology caps daily visitors and allows only specially certified ATM guides (like our licensed ATM specialists Chiko and Pedro) to enter.",
         "During US winter/spring peak travel months (December through April), ATM Cave spots sell out weeks ahead. With CMATours, your round-trip AC transportation from San Ignacio remains 100% private, and at the trailhead you join a small pre-booked cave group capped at 6 guests."
-      ]
+      ],
+      "image": "/images/atm-cave-underworld.webp",
+      "imageAlt": "Sacred limestone chambers inside Actun Tunichil Muknal ATM Cave in Belize",
+      "imageCaption": "Inside Actun Tunichil Muknal (ATM Cave) — ancient Maya ceremonial chambers explored in capped max-6 groups."
     },
     {
       "heading": "2. Exact Footwear, Socks & Packing Rules",
@@ -38,6 +41,20 @@
       "paragraphs": [
         "Because certified ATM cave guides and daily permits are reserved and charged upfront, ATM Cave cancellations carry a 50% refund. However, if park officials close the cave due to high river water, our 100% Weather/River-Closure Guarantee gives you a free reschedule, tour swap, or full refund."
       ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "src": "/images/atm-cave-belize-tour.webp",
+      "alt": "Wading into the emerald river entrance of ATM Cave Belize"
+    },
+    {
+      "src": "/images/jungle-cave-sinkhole.webp",
+      "alt": "Limestone cave formations in Tapir Mountain Nature Reserve"
+    },
+    {
+      "src": "/images/hero-river-valley-aerial.webp",
+      "alt": "Pristine Cayo rainforest valley surrounding ATM Cave"
     }
   ]
 }

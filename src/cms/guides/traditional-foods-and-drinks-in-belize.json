@@ -24,13 +24,30 @@
         "Fry Jacks: Pillowy golden fried dough served hot for breakfast alongside refried beans, eggs, cheese, bacon, and fresh tropical fruit.",
         "Tamales / Bollos: Seasoned corn masa filled with savory spiced chicken or pork, wrapped and steamed in fragrant plantain leaves.",
         "Escabeche & Cochinita Pibil: Tangy Maya onion-and-vinegar poultry soup (Escabeche) and slow pit-roasted achiote pork (Pibil), plus street-side tacos and Salvadoran-style pupusas."
-      ]
+      ],
+      "image": "/images/maya-village-culture-day.webp",
+      "imageAlt": "Authentic Maya cooking and traditional Belizean village heritage in San Ignacio",
+      "imageCaption": "Every CMATours tour includes a freshly prepared Belizean lunch—or try our hands-on Maya Cooking Class!"
     },
     {
       "heading": "Iconic Belizean Drinks",
       "paragraphs": [
         "Cool off after a day climbing Caracol or tubing Nohoch Che'en with Belize's two signature drinks: classic Caribbean Rum Punch (made with Belizean Travelers Liquor rum, lime, pineapple, and orange juice) and ice-cold Belikin Beer—Belize's beloved local lager. We don't export our local beer, so make sure to enjoy a cold Belikin while you're here!"
       ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "src": "/images/san-ignacio-chocolate-culture.webp",
+      "alt": "Stone-grinding traditional organic Maya chocolate in Belize"
+    },
+    {
+      "src": "/images/about-belize-culture.webp",
+      "alt": "Sharing authentic Belizean food and culture in Cayo District"
+    },
+    {
+      "src": "/images/cahal-pech-maya-ruins.webp",
+      "alt": "Exploring ancient Maya history right above San Ignacio Town"
     }
   ]
 }

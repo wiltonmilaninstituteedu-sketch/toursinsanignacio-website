@@ -56,6 +56,15 @@ const articleSchema = {
       <article>
         <p class="lead" style="color: var(--ink-900); font-weight: 500;">{guide.excerpt}</p>
 
+        <figure style="margin: 1.5rem 0 2rem; border-radius: var(--radius-md); overflow: hidden; border: 1px solid var(--border-warm); background: var(--bg-white);">
+          <div style="aspect-ratio: 16 / 9; overflow: hidden;">
+            <img src={guide.heroImage} alt={guide.imageAlt} style="width: 100%; height: 100%; object-fit: cover;" decoding="async" />
+          </div>
+          <figcaption style="padding: 0.65rem 1rem; font-size: 0.82rem; color: var(--ink-600); border-top: 1px solid var(--border-subtle);">
+            {guide.imageAlt}
+          </figcaption>
+        </figure>
+
         {guide.sections.map((sec) => (
           <div style="margin: 2rem 0;">
             <h2>{sec.heading}</h2>
@@ -65,11 +74,42 @@ const articleSchema = {
                 {sec.bullets.map((b) => <li>{b}</li>)}
               </ul>
             )}
+            {sec.image && (
+              <figure style="margin: 1.35rem 0 0; border-radius: var(--radius-md); overflow: hidden; border: 1px solid var(--border-warm); background: var(--bg-white);">
+                <div style="aspect-ratio: 16 / 10; overflow: hidden;">
+                  <img
+                    src={sec.image}
+                    alt={sec.imageAlt || sec.heading}
+                    style="width: 100%; height: 100%; object-fit: cover;"
+                    decoding="async"
+                  />
+                </div>
+                {(sec.imageCaption || sec.imageAlt) && (
+                  <figcaption style="padding: 0.6rem 0.95rem; font-size: 0.82rem; color: var(--ink-600); border-top: 1px solid var(--border-subtle);">
+                    {sec.imageCaption || sec.imageAlt}
+                  </figcaption>
+                )}
+              </figure>
+            )}
           </div>
         ))}
 
+        {guide.galleryImages && guide.galleryImages.length > 0 && (
+          <div style="margin: 2.25rem 0;">
+            <span class="eyebrow">Real Belize Snapshots</span>
+            <h3 style="margin-bottom: 0.9rem;">Photo Highlights from San Ignacio &amp; Cayo</h3>
+            <div class="grid-3" style="gap: 0.85rem;">
+              {guide.galleryImages.map((img) => (
+                <figure style="margin: 0; border-radius: var(--radius-sm); overflow: hidden; aspect-ratio: 4 / 3; border: 1px solid var(--border-warm);">
+                  <img src={img.src} alt={img.alt} style="width: 100%; height: 100%; object-fit: cover;" decoding="async" />
+                </figure>
+              ))}
+            </div>
+          </div>
+        )}
+
         <div class="policy-callout emerald" style="margin-top: 2.25rem;">
-          <strong>Ready to experience this with a local Ixtecoc family guide?</strong><br />
+          <strong>Ready to experience this with a local Belizean guide?</strong><br />
           Book directly on ToursInSanIgnacio.com for 100% private Belize adventures at regular-tour rates (zero third-party booking markups).
           <div style="margin-top: 0.9rem; display: flex; flex-wrap: wrap; gap: 0.65rem;">
             <a href={`/tours/${guide.relatedTourSlug}/`} class="btn btn-primary btn-sm">{guide.relatedTourLabel}</a>
@@ -83,11 +123,11 @@ const articleSchema = {
           <span class="eyebrow">Direct San Ignacio Concierge</span>
           <h3 style="margin-bottom: 0.5rem;">Need Help Planning Your Cayo Days?</h3>
           <p style="font-size: 0.92rem;">
-            Tell Wilton your arrival date, hotel, and must-do list—he&rsquo;ll map out a seamless private inland itinerary and transfer plan at regular-tour value.
+            Share your arrival date, hotel, and must-do list with our local San Ignacio team—we&rsquo;ll map out a seamless private itinerary and airport transfer plan at regular-tour value.
           </p>
           <div style="display: grid; gap: 0.6rem;">
             <a href="/packages/#trip-builder" class="btn btn-primary btn-block btn-sm">Open Interactive Trip Builder</a>
-            <a href={waGuide} target="_blank" rel="noopener" class="btn btn-whatsapp btn-block btn-sm">WhatsApp +501 673-8687</a>
+            <a href={waGuide} target="_blank" rel="noopener" class="btn btn-whatsapp btn-block btn-sm">Chat on WhatsApp (+501 673-8687)</a>
             <a href="/free-belize-trip-planner/" class="btn btn-outline btn-block btn-sm">Download Free 6-Page PDF</a>
           </div>
         </div>

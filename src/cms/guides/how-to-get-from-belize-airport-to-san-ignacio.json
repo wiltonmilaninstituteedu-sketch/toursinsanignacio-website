@@ -18,7 +18,10 @@
       "heading": "Option 1: Private AC Transfer ($150 Flat for 1–4 Guests)",
       "paragraphs": [
         "After clearing customs at Philip Goldson International Airport (BZE), a private transfer gets you to your San Ignacio hotel in ~2 hours with zero stress. At $150 USD flat per private AC vehicle for 1–4 guests (+$15 per additional guest)—and the exact same $150 rate to/from the Belize City Water Taxi or Municipal Airport—a private vehicle for a family or group often costs LESS than shared shuttles."
-      ]
+      ],
+      "image": "/images/belize-zoo-wildlife.webp",
+      "imageAlt": "Rescued Belizean wildlife at The Belize Zoo right off the George Price Highway",
+      "imageCaption": "Turn travel day into an adventure: add The Belize Zoo along the highway from BZE Airport for just $45/person."
     },
     {
       "heading": "Option 2: Renting a Car at BZE Airport (The Hidden Costs)",
@@ -31,6 +34,20 @@
       "paragraphs": [
         "Both The Belize Zoo (Mile 29) and Nohoch Che'en Cave Tubing (Mile 37) sit right off the George Price Highway between BZE Airport and San Ignacio. With a private CMATours transfer, your luggage stays safely locked inside our AC vehicle while you explore The Belize Zoo for just $45 USD/person (all entrance fees included!)—saving an entire day of your vacation."
       ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "src": "/images/belize-airport-private-transfer.webp",
+      "alt": "Private air-conditioned SUV transfer from Belize International Airport to San Ignacio"
+    },
+    {
+      "src": "/images/cave-tubing-nohoch-cheen.webp",
+      "alt": "Nohoch Che’en Cave Tubing stop right off the George Price Highway"
+    },
+    {
+      "src": "/images/hero-san-ignacio-belize-jungle.webp",
+      "alt": "Arriving in the lush green hills of San Ignacio and Cayo District"
     }
   ]
 }

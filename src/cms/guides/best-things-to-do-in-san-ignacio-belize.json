@@ -26,7 +26,24 @@
         "4. Cave Tubing & Rainforest Zip Lining ($170/pp full day · $125 tubing solo): Canopy ziplining + private river cave floating.",
         "5. Tikal National Park Day Tour in Guatemala ($200/pp): UNESCO World Heritage pyramids just 20 minutes from the border.",
         "6. Dawn Belize Birding ($95/pp) & Pre-Booked ATM Cave ($160/pp): World-class toucans/trogons and National Geographic's #1 sacred cave."
-      ]
+      ],
+      "image": "/images/mountain-pine-ridge-rio-on-pools.webp",
+      "imageAlt": "Swimming in natural granite pools at Rio On Pools in Mountain Pine Ridge Belize",
+      "imageCaption": "From towering Mayan ruins and sacred caves to highland waterfalls and Maya cooking classes, Cayo has it all."
+    }
+  ],
+  "galleryImages": [
+    {
+      "src": "/images/caracol-caana-temple.webp",
+      "alt": "Caracol Mayan Ruins deep inside Chiquibul rainforest"
+    },
+    {
+      "src": "/images/barton-creek-paddle.webp",
+      "alt": "Serene cave canoeing inside Barton Creek Cave"
+    },
+    {
+      "src": "/images/ziplining-belize-rainforest.webp",
+      "alt": "Canopy ziplining high above the Belizean jungle"
     }
   ]
 }

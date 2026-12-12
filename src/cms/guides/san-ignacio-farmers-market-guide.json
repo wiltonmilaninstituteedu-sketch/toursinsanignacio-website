@@ -18,7 +18,10 @@
       "heading": "When Is the Best Time to Visit San Ignacio Market?",
       "paragraphs": [
         "Located right alongside the Macal River in downtown San Ignacio, the market operates every day of the week, but Saturday morning (6:30 AM – 11:30 AM) is the main event! Farmers, Mennonite families, and Maya artisans travel from villages all across the Cayo District to sell fresh harvest, spices, honey, hot sauces, carved slate, and woven crafts."
-      ]
+      ],
+      "image": "/images/san-ignacio-chocolate-culture.webp",
+      "imageAlt": "Fresh organic Belizean cacao and Maya chocolate crafting in San Ignacio",
+      "imageCaption": "Pair your Saturday morning San Ignacio Market stroll with hands-on Maya chocolate making and Cahal Pech Ruins."
     },
     {
       "heading": "What to Eat & Buy at the Market",
@@ -31,6 +34,20 @@
         "Handmade Belizean souvenirs: Maya slate carvings, woven baskets, beaded jewelry, organic cacao & local spices.",
         "Respectful bargaining tip: Prices are already very fair—friendly smiles go far, and supporting local families directly makes a huge difference."
       ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "src": "/images/maya-village-culture-day.webp",
+      "alt": "Traditional Maya village crafts and cultural traditions in Cayo"
+    },
+    {
+      "src": "/images/green-iguana-san-ignacio.webp",
+      "alt": "Meeting endangered Green Iguanas in San Ignacio Town"
+    },
+    {
+      "src": "/images/about-belize-culture.webp",
+      "alt": "Warm local Belizean hospitality in San Ignacio and Santa Elena"
     }
   ]
 }

@@ -18,13 +18,30 @@
       "heading": "Why It's Called 'The Best Little Zoo in the World'",
       "paragraphs": [
         "Unlike conventional zoos filled with exotic animals from around the globe, The Belize Zoo is a beloved wildlife rescue sanctuary featuring exclusively native Belizean species—including jaguars, Baird's tapirs (Belize's national animal), pumas, ocelots, spider monkeys, keel-billed toucans, scarlet macaws, and harpy eagles—all living in lush shaded forest habitats."
-      ]
+      ],
+      "image": "/images/belize-airport-private-transfer.webp",
+      "imageAlt": "Private A/C SUV keeping guest luggage safe during an en-route Belize Zoo visit",
+      "imageCaption": "Your luggage stays locked safely inside our private A/C vehicle while your family explores The Belize Zoo."
     },
     {
       "heading": "How to Visit with CMATours (+$45 USD / Person Add-On)",
       "paragraphs": [
         "Because The Belize Zoo sits halfway between Belize City and San Ignacio (Mile 29 on the George Price Highway), we never ask you to waste a whole separate day driving back and forth. Instead, we offer The Belize Zoo as a super-convenient $45 USD/person add-on (all entrance fees included!) paired with either your private BZE Airport / Water Taxi transfer ($150 flat 1–4) or our Cave Tubing tour ($125 + $45 = $170/pp)—while your luggage stays safely locked inside our AC vehicle."
       ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "src": "/images/belize-zoo-wildlife.webp",
+      "alt": "Native rescued Belizean jaguars, tapirs and toucans at The Belize Zoo"
+    },
+    {
+      "src": "/images/cave-tubing-nohoch-cheen.webp",
+      "alt": "Pair The Belize Zoo with Nohoch Che’en Cave Tubing along the highway"
+    },
+    {
+      "src": "/images/roseate-spoonbill-belize-birds.webp",
+      "alt": "Belize’s incredible wild birds and tropical ecosystems"
     }
   ]
 }

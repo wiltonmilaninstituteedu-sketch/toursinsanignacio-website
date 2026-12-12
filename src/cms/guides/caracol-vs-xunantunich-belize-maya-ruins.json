@@ -18,13 +18,30 @@
       "heading": "Choose Xunantunich (& Cahal Pech 'Maya Day') for Half-Day or Easy Pacing",
       "paragraphs": [
         "Located just 15 minutes from San Ignacio across a hand-cranked river ferry, Xunantunich (from $95/pp solo, or $145/pp combined with hilltop Cahal Pech in our signature 'Maya Day' package) is unbeatable for easy access, dramatic stucco carvings, and sweeping views from 130-foot El Castillo."
-      ]
+      ],
+      "image": "/images/xunantunich-stucco-frieze.webp",
+      "imageAlt": "Carved ancient Maya stucco frieze atop El Castillo temple at Xunantunich",
+      "imageCaption": "Xunantunich sits just 20 minutes from San Ignacio and pairs easily with Cahal Pech for our $145 Maya Day."
     },
     {
       "heading": "Choose Caracol + Rio Frio Cave & Rio On Pools for Raw Jungle Scale + Waterfalls",
       "paragraphs": [
         "Caracol ($145/pp) is our #1 most-booked tour for good reason: it's Belize's largest ancient Maya city tucked deep inside the Chiquibul rainforest, home to 141-foot Caana (still the tallest structure in Belize) and paired with Rio Frio Cave and swimming at Rio On Pools waterfalls—all fees, lunch, bottled water, and fresh towels included!"
       ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "src": "/images/caracol-caana-temple.webp",
+      "alt": "Climbing Caana sky palace at Caracol Mayan Ruins in Belize"
+    },
+    {
+      "src": "/images/mountain-pine-ridge-rio-on-pools.webp",
+      "alt": "Swimming in Rio On Pools waterfalls after touring Caracol"
+    },
+    {
+      "src": "/images/cahal-pech-maya-ruins.webp",
+      "alt": "Shaded limestone courtyards at Cahal Pech Mayan Ruins"
     }
   ]
 }

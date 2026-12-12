@@ -23,13 +23,30 @@
         "Day 1: Private BZE Airport pickup ($150 flat 1–4) → add The Belize Zoo (+$45/pp) en route → check in & dinner in San Ignacio.",
         "Day 2: Private Caracol + Rio Frio Cave & Rio On Pools ($145/pp) OR pre-booked ATM Cave ($160/pp).",
         "Day 3: Barton Creek & Green Hills Butterfly ($145/pp) or Maya Day ($145/pp) → private transfer straight to the Belize City Water Taxi ($150 flat 1–4)."
-      ]
+      ],
+      "image": "/images/barton-creek-cave-canoeing.webp",
+      "imageAlt": "Private canoeing inside ancient Barton Creek Cave in Cayo District Belize",
+      "imageCaption": "Balancing active days (Caracol or ATM Cave) with relaxed days (Barton Creek & Maya Cooking) makes the ideal Cayo stay."
     },
     {
       "heading": "4–5 Days in San Ignacio (Add ATM Cave, Cave Tubing & UNESCO Tikal)",
       "paragraphs": [
         "Adding 1–2 extra nights lets you experience BOTH Caracol and ATM Cave without rushing, plus Cave Tubing & Zip Lining ($170/pp), Dawn Birding ($95/pp), or our private cross-border day trip to Tikal National Park ($200/pp) before heading south to Dangriga, Hopkins, or Placencia."
       ]
+    }
+  ],
+  "galleryImages": [
+    {
+      "src": "/images/caracol-maya-ruins-belize.webp",
+      "alt": "Caracol Mayan Ruins surrounded by Chiquibul rainforest"
+    },
+    {
+      "src": "/images/cave-tubing-river-group.webp",
+      "alt": "Family cave tubing through Nohoch Che’en river caves"
+    },
+    {
+      "src": "/images/maya-village-culture-day.webp",
+      "alt": "Authentic Maya village culture and cooking in San Ignacio"
     }
   ]
 }
