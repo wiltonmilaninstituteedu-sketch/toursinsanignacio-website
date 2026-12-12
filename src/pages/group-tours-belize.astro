@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { SITE, buildWhatsAppUrl } from '../data/site';
+import { SITE, PAGE_HEADERS, buildWhatsAppUrl } from '../data/site';
 
 const waGroup = buildWhatsAppUrl(
   "Hi CMATours team! We're planning a private group / family trip to San Ignacio, Belize (5+ guests) and would love a custom group quote."
@@ -11,9 +11,10 @@ const waGroup = buildWhatsAppUrl(
   title="Private Group & Family Tours in San Ignacio, Belize | CMATours"
   description="Planning a Belize family reunion or group trip (5–14+ guests)? Enjoy private San Ignacio tours, $150+ flat BZE airport transfers & custom group savings."
   canonicalPath="/group-tours-belize/"
+  ogImage={PAGE_HEADERS.groupTours}
 >
   <section class="page-hero">
-    <img src="/images/cave-tubing-river-group.webp" alt="Private group and family reunion adventure in San Ignacio Belize" class="hero-bg" />
+    <img src={PAGE_HEADERS.groupTours} alt="Private group and family reunion adventure in San Ignacio Belize" class="hero-bg" />
     <div class="container">
       <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>Private Group &amp; Family Tours</span></div>
       <span class="eyebrow" style="color: #f4b783;">Multi-Gen Families · Friend Getaways · Birding Clubs · Retreats (5–14+ Guests)</span>

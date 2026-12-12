@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import LeadMagnetBanner from '../components/LeadMagnetBanner.astro';
-import { SITE, FOUNDERS, EXTENDED_GUIDES, VERIFIED_REVIEWS } from '../data/site';
+import { SITE, PAGE_HEADERS, FOUNDERS, EXTENDED_GUIDES, VERIFIED_REVIEWS } from '../data/site';
 
 const galleryItems = [
   { src: '/images/caracol-maya-ruins-belize.webp', alt: 'Caracol Caana Maya temple surrounded by Chiquibul rainforest in Belize' },
@@ -20,9 +20,10 @@ const galleryItems = [
   title="About Us & Local Belize Guides | CMATours San Ignacio"
   description="Founded in 2019 with 15+ years in Belize tourism. Meet co-founders Damian, Agusto & Wilton Ixtecoc plus our 5 licensed San Ignacio & ATM Cave guides."
   canonicalPath="/about/"
+  ogImage={PAGE_HEADERS.about}
 >
   <section class="page-hero">
-    <img src="/images/about-belize-culture.webp" alt="Classic Maya Adventure Tours family-owned Belize guides" class="hero-bg" />
+    <img src={PAGE_HEADERS.about} alt="Classic Maya Adventure Tours family-owned Belize guides" class="hero-bg" />
     <div class="container">
       <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>About Us &amp; Guides</span></div>
       <span class="eyebrow" style="color: #f4b783;">Founded 2019 · 15+ Years in Belize Tourism · Two Cayo Locations</span>

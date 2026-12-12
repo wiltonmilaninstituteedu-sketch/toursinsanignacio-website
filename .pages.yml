@@ -589,6 +589,53 @@ content:
             label: Description
             type: text
 
+  - name: page_headers
+    label: Page Header Images
+    type: file
+    path: src/cms/page-headers.json
+    format: json
+    fields:
+      - name: home
+        label: Homepage Top Banner Photo (/)
+        type: image
+        description: 'Full-width hero photo behind "Your Next Belize Adventure Awaits" on the Homepage.'
+      - name: tours
+        label: All Tours Page Header Photo (/tours/)
+        type: image
+      - name: packages
+        label: Packages & Trip Builder Header Photo (/packages/)
+        type: image
+      - name: transfers
+        label: Airport Transfers & Shuttles Header Photo (/belize-airport-transfers/)
+        type: image
+      - name: groupTours
+        label: Private Group Tours Header Photo (/group-tours-belize/)
+        type: image
+      - name: about
+        label: About Us Page Header Photo (/about/)
+        type: image
+      - name: reviews
+        label: Guest Reviews Page Header Photo (/reviews/)
+        type: image
+      - name: guides
+        label: Belize Travel Guides / Blog Header Photo (/belize-travel-guides/)
+        type: image
+      - name: faq
+        label: FAQ Page Header Photo (/faq/)
+        type: image
+      - name: contact
+        label: Contact & Free Quote Header Photo (/contact/)
+        type: image
+      - name: tripPlanner
+        label: Free Belize Trip Planner Header Photo (/free-belize-trip-planner/)
+        type: image
+      - name: terms
+        label: Terms & Cancellation Policy Header Photo (/terms/)
+        type: image
+      - name: privacy
+        label: Privacy Policy Header Photo (/privacy/)
+        type: image
+
   - name: settings
     label: Header, Footer & Site Settings
     type: file
@@ -599,10 +646,6 @@ content:
         label: Header & Footer Logo Image
         type: image
         description: 'Updates your logo in the top header, footer, and browser tab icon across every page.'
-      - name: homeHeroImage
-        label: Homepage Hero Background Photo
-        type: image
-        description: 'The big full-width banner photo behind "Your Next Belize Adventure Awaits" on your homepage.'
       - name: btbBadgeImage
         label: Footer BTB Gold Standard Badge Image
         type: image

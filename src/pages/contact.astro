@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { SITE, buildWhatsAppUrl } from '../data/site';
+import { SITE, PAGE_HEADERS, buildWhatsAppUrl } from '../data/site';
 
 const waContact = buildWhatsAppUrl(
   "Hi CMATours team! I'm planning a trip to San Ignacio, Belize and would love a custom quote for private tours or airport transfers."
@@ -11,9 +11,10 @@ const waContact = buildWhatsAppUrl(
   title="Contact & Free Belize Tour Quote | CMATours San Ignacio"
   description="Contact CMATours at #83 George Price Hwy, Santa Elena & San Antonio Village, Belize. WhatsApp +501 673-8687 or email bookings@toursinsanignacio.com."
   canonicalPath="/contact/"
+  ogImage={PAGE_HEADERS.contact}
 >
   <section class="page-hero">
-    <img src="/images/xunantunich-maya-ruins.webp" alt="Contact Classic Maya Adventure Tours in San Ignacio Belize" class="hero-bg" />
+    <img src={PAGE_HEADERS.contact} alt="Contact Classic Maya Adventure Tours in San Ignacio Belize" class="hero-bg" />
     <div class="container">
       <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>Contact &amp; Free Quote</span></div>
       <span class="eyebrow" style="color: #f4b783;">Talk Directly to Our Local San Ignacio Team · Zero Call Centers</span>

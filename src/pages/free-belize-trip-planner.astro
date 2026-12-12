@@ -1,16 +1,17 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import LeadMagnetBanner from '../components/LeadMagnetBanner.astro';
-import { SITE } from '../data/site';
+import { SITE, PAGE_HEADERS } from '../data/site';
 ---
 
 <BaseLayout
   title="Free 2026 Belize Adventure Planning Guide (PDF) | CMATours"
   description="Download our free 6-page Belize Adventure Planning Guide (PDF): 3–5 day San Ignacio itineraries, BZE transfer tips, ATM Cave & Tikal sheets + DIRECTBELIZE code."
   canonicalPath="/free-belize-trip-planner/"
+  ogImage={PAGE_HEADERS.tripPlanner}
 >
   <section class="page-hero">
-    <img src="/images/hero-san-ignacio-belize-jungle.webp" alt="San Ignacio Belize jungle adventure planning guide" class="hero-bg" />
+    <img src={PAGE_HEADERS.tripPlanner} alt="San Ignacio Belize jungle adventure planning guide" class="hero-bg" />
     <div class="container">
       <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>Free Belize Planning Guide</span></div>
       <span class="eyebrow" style="color: #f4b783;">Written by Local Belizean Guides · 2026 Edition</span>

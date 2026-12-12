@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { SITE, VERIFIED_REVIEWS, buildWhatsAppUrl } from '../data/site';
+import { SITE, PAGE_HEADERS, VERIFIED_REVIEWS, buildWhatsAppUrl } from '../data/site';
 import { FLAGSHIP_TOURS } from '../data/tours';
 import { MAINLAND_PACKAGES } from '../data/packages';
 
@@ -53,7 +53,7 @@ const waDirect = buildWhatsAppUrl(
   <div class="wander-hero-wrap">
     <section class="wander-hero">
       <img
-        src={SITE.homeHeroImage}
+        src={PAGE_HEADERS.home}
         alt="Aerial view of San Ignacio Belize rainforest rivers, Mayan ruins and Cayo private adventure tours"
         class="hero-bg"
         width="1440"

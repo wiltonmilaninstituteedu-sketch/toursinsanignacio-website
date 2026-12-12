@@ -1,15 +1,16 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { SITE } from '../data/site';
+import { SITE, PAGE_HEADERS } from '../data/site';
 ---
 
 <BaseLayout
   title="Privacy Policy | Classic Maya Adventure Tours Belize"
   description="Privacy policy for Classic Maya Adventure Tours (toursinsanignacio.com), explaining how guest inquiry, booking, and PDF guide download details are protected."
   canonicalPath="/privacy/"
+  ogImage={PAGE_HEADERS.privacy}
 >
   <section class="page-hero">
-    <img src="/images/hero-river-valley-aerial.webp" alt="Belize jungle landscape" class="hero-bg" />
+    <img src={PAGE_HEADERS.privacy} alt="Belize jungle landscape" class="hero-bg" />
     <div class="container">
       <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>Privacy Policy</span></div>
       <h1>Privacy Policy</h1>

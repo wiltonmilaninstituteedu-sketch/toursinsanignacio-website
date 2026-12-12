@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { SITE, buildWhatsAppUrl } from '../data/site';
+import { SITE, PAGE_HEADERS, buildWhatsAppUrl } from '../data/site';
 import BookingDrawer from '../components/BookingDrawer.astro';
 
 interface Props {
@@ -16,7 +16,7 @@ const {
   title,
   description,
   canonicalPath = Astro.url.pathname,
-  ogImage = SITE.homeHeroImage,
+  ogImage = PAGE_HEADERS.home,
   transparentHeader = false,
   schema,
 } = Astro.props;
@@ -51,7 +51,7 @@ const orgSchema = {
   name: `${SITE.name} (${SITE.shortName})`,
   url: SITE.domain,
   logo: `${SITE.domain}${SITE.logoImage}`,
-  image: `${SITE.domain}${SITE.homeHeroImage}`,
+  image: `${SITE.domain}${PAGE_HEADERS.home}`,
   telephone: SITE.phoneDisplay,
   email: SITE.email,
   priceRange: '$$',

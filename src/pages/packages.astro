@@ -2,16 +2,17 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { MAINLAND_PACKAGES, ONE_DAY_COMBOS } from '../data/packages';
 import { FLAGSHIP_TOURS } from '../data/tours';
-import { SITE } from '../data/site';
+import { SITE, PAGE_HEADERS } from '../data/site';
 ---
 
 <BaseLayout
   title="3–5 Day Belize Adventure Packages & Trip Builder | CMATours"
   description="All-in-one San Ignacio, Belize packages: private BZE airport pickup ($150 for 1–4), 3–5 days of private Mayan ruins & cave tours, and coastal transfers."
   canonicalPath="/packages/"
+  ogImage={PAGE_HEADERS.packages}
 >
   <section class="page-hero">
-    <img src="/images/caracol-caana-temple.webp" alt="Caracol Mayan ruins and all-in-one Belize adventure packages" class="hero-bg" />
+    <img src={PAGE_HEADERS.packages} alt="Caracol Mayan ruins and all-in-one Belize adventure packages" class="hero-bg" />
     <div class="container">
       <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>3–5 Day Belize Packages</span></div>
       <span class="eyebrow" style="color: #f4b783;">San Ignacio &amp; Inland Belize Specialists · Door-to-Door Private Care</span>

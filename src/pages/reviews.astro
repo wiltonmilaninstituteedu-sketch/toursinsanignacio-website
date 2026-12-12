@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import LeadMagnetBanner from '../components/LeadMagnetBanner.astro';
-import { SITE, VERIFIED_REVIEWS, buildWhatsAppUrl } from '../data/site';
+import { SITE, PAGE_HEADERS, VERIFIED_REVIEWS, buildWhatsAppUrl } from '../data/site';
 import { FLAGSHIP_TOURS } from '../data/tours';
 
 const waReviewCta = buildWhatsAppUrl(
@@ -21,9 +21,10 @@ const tourReviewGroups = FLAGSHIP_TOURS.filter((t) => t.reviews && t.reviews.len
   title="5.0★ Belize Tour Reviews | CMATours San Ignacio"
   description="Read verified 5-star TripAdvisor & Peek reviews for Classic Maya Adventure Tours in San Ignacio—Caracol, Barton Creek, Cave Tubing, Birding & private tours."
   canonicalPath="/reviews/"
+  ogImage={PAGE_HEADERS.reviews}
 >
   <section class="page-hero">
-    <img src="/images/tour-guests-maya-temple.webp" alt="Happy Classic Maya Adventure Tours guests in Belize" class="hero-bg" />
+    <img src={PAGE_HEADERS.reviews} alt="Happy Classic Maya Adventure Tours guests in Belize" class="hero-bg" />
     <div class="container">
       <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>Guest Reviews</span></div>
       <span class="eyebrow" style="color: #f4b783;">5.0 ★ Rated on TripAdvisor &amp; Peek · 15+ Years in Belize Tourism</span>

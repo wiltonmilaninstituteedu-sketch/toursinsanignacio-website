@@ -1,15 +1,16 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { SITE } from '../data/site';
+import { SITE, PAGE_HEADERS } from '../data/site';
 ---
 
 <BaseLayout
   title="Booking, Cancellation & Weather Policies | CMATours Belize"
   description="Fair, clear policies for CMATours in San Ignacio, Belize: 30% card deposits, 48-hr free cancellation, ATM Cave 50% refund rule & 100% weather guarantee."
   canonicalPath="/terms/"
+  ogImage={PAGE_HEADERS.terms}
 >
   <section class="page-hero">
-    <img src="/images/hero-river-valley-aerial.webp" alt="Belize jungle valley" class="hero-bg" />
+    <img src={PAGE_HEADERS.terms} alt="Belize jungle valley" class="hero-bg" />
     <div class="container">
       <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>Policies &amp; Terms</span></div>
       <h1>Booking, Cancellation &amp; Weather Policies</h1>

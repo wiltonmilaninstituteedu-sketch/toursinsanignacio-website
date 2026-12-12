@@ -2,15 +2,17 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import LeadMagnetBanner from '../../components/LeadMagnetBanner.astro';
 import { TRAVEL_GUIDES } from '../../data/guides';
+import { PAGE_HEADERS } from '../../data/site';
 ---
 
 <BaseLayout
   title="San Ignacio & Inland Belize Travel Guides (2026) | CMATours"
   description="Local Belize travel guides written by San Ignacio family guides: ATM Cave rules, BZE airport transfers, Tikal border tips, packing lists & 3–5 day itineraries."
   canonicalPath="/belize-travel-guides/"
+  ogImage={PAGE_HEADERS.guides}
 >
   <section class="page-hero">
-    <img src="/images/tikal-temple-pyramids.webp" alt="Ancient Maya ruins and Belize travel planning guides" class="hero-bg" />
+    <img src={PAGE_HEADERS.guides} alt="Ancient Maya ruins and Belize travel planning guides" class="hero-bg" />
     <div class="container">
       <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>Belize Travel Guides</span></div>
       <span class="eyebrow" style="color: #f4b783;">Honest Local Advice · Written by Your Guides in Cayo</span>

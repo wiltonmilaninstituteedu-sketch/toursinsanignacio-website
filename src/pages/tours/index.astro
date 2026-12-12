@@ -3,7 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import TourCard from '../../components/TourCard.astro';
 import LeadMagnetBanner from '../../components/LeadMagnetBanner.astro';
 import { FLAGSHIP_TOURS, BELIZE_ZOO_ADDON } from '../../data/tours';
-import { SITE, buildWhatsAppUrl } from '../../data/site';
+import { SITE, PAGE_HEADERS, buildWhatsAppUrl } from '../../data/site';
 
 const categories = ['All Tours', 'Maya Ruins', 'Caving & Underworld', 'Culture & Birding', 'Waterfalls & Adventure'];
 const waCustom = buildWhatsAppUrl("Hi CMATours team! I'm browsing your private Belize tours from San Ignacio and would love to put together a custom itinerary.");
@@ -13,9 +13,10 @@ const waCustom = buildWhatsAppUrl("Hi CMATours team! I'm browsing your private B
   title="All 13 Private Belize Tours from San Ignacio | CMATours"
   description="Browse all 13 private Belize tours from San Ignacio: Caracol Mayan ruins, Barton Creek, Maya Cooking Class, Cave Tubing, Tikal & ATM Cave. Fees included."
   canonicalPath="/tours/"
+  ogImage={PAGE_HEADERS.tours}
 >
   <section class="page-hero">
-    <img src="/images/hero-river-valley-aerial.webp" alt="Cayo District jungle rivers and private Belize adventure tours from San Ignacio" class="hero-bg" />
+    <img src={PAGE_HEADERS.tours} alt="Cayo District jungle rivers and private Belize adventure tours from San Ignacio" class="hero-bg" />
     <div class="container">
       <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>Private Belize Tours</span></div>
       <h1>All 13 Private Belize Tours &amp; Excursions from San Ignacio</h1>

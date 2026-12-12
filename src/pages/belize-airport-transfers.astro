@@ -2,7 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import LeadMagnetBanner from '../components/LeadMagnetBanner.astro';
 import { TRANSFER_ROUTES } from '../data/packages';
-import { SITE, buildWhatsAppUrl } from '../data/site';
+import { SITE, PAGE_HEADERS, buildWhatsAppUrl } from '../data/site';
 
 const waTransfer = buildWhatsAppUrl(
   "Hi CMATours team! I'd like to book a private Belize transfer (BZE Airport / Water Taxi / San Ignacio / Coast). Here are my flight & group details:"
@@ -13,9 +13,10 @@ const waTransfer = buildWhatsAppUrl(
   title="Private Belize Airport (BZE) to San Ignacio Transfers | CMATours"
   description="Private A/C transfers between Belize Airport (BZE) or Water Taxi and San Ignacio ($150 flat for 1–4 guests), Hopkins & Placencia. Optional $45 Belize Zoo stop."
   canonicalPath="/belize-airport-transfers/"
+  ogImage={PAGE_HEADERS.transfers}
 >
   <section class="page-hero">
-    <img src="/images/belize-airport-private-transfer.webp" alt="Private SUV transfer from Belize International Airport BZE to San Ignacio" class="hero-bg" />
+    <img src={PAGE_HEADERS.transfers} alt="Private SUV transfer from Belize International Airport BZE to San Ignacio" class="hero-bg" />
     <div class="container">
       <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>Belize Airport &amp; Private Transfers</span></div>
       <span class="eyebrow" style="color: #f4b783;">Door-to-Door Private A/C Vehicles · Flat Rate for 1–4 Guests</span>
