@@ -599,11 +599,12 @@ p {
 .wander-hero-content {
   position: relative;
   z-index: 2;
-  max-width: 680px;
+  max-width: 840px;
 }
 
 .wander-hero-kicker {
   display: inline-block;
+  max-width: 680px;
   font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.18em;
@@ -615,6 +616,7 @@ p {
 
 .wander-hero h1 {
   color: #ffffff;
+  max-width: 680px;
   font-size: clamp(2.5rem, 5vw, 4.05rem);
   line-height: 1.08;
   margin-bottom: 1rem;
@@ -655,10 +657,17 @@ p {
 .hero-meta-strip {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 0.65rem 1.4rem;
   font-size: 0.86rem;
   font-weight: 600;
   color: rgba(255, 255, 255, 0.9);
+}
+
+@media (min-width: 920px) {
+  .hero-meta-strip {
+    flex-wrap: nowrap;
+  }
 }
 
 /* Floating Availability & Calendar Bar */
