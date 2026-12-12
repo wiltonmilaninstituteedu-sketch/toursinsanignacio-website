@@ -19,9 +19,9 @@ export const TRAVEL_GUIDES: TravelGuide[] = [
   {
     slug: "atm-cave-belize-complete-guide-rules-footwear",
     title: "ATM Cave Belize Complete Guide (2026): Rules, Footwear, Difficulty & Why You Must Pre-Book",
-    metaTitle: "ATM Cave Belize Guide (2026): Rules, Shoes, Camera Ban & Booking Tips",
+    metaTitle: "ATM Cave Belize Guide (2026): Rules, Shoes & Tips",
     metaDescription:
-      "Everything Americans need to know before visiting Actun Tunichil Muknal (ATM Cave) from San Ignacio: strict permit limits, required shoes & socks, camera ban, 50% cancellation rule & private transport tips.",
+      "Everything Americans must know before visiting ATM Cave from San Ignacio: permit limits, required shoes & socks, camera ban, 50% refund rule & transport tips.",
     category: "ATM Cave & Caving",
     readTime: "6 min read",
     publishedDate: "2026-01-15",
@@ -63,9 +63,9 @@ export const TRAVEL_GUIDES: TravelGuide[] = [
   {
     slug: "how-to-get-from-belize-airport-to-san-ignacio",
     title: "How to Get from Belize Airport (BZE) to San Ignacio: Private Transfer vs. Rental Car vs. Bus",
-    metaTitle: "Belize Airport (BZE) to San Ignacio Transfer Guide (2026 Costs & Tips)",
+    metaTitle: "Belize Airport (BZE) to San Ignacio Guide (2026)",
     metaDescription:
-      "Compare private transfers ($150 flat 1–4 guests), rental cars, and buses from Philip Goldson International Airport (BZE) to San Ignacio—plus the +$45/pp Belize Zoo en-route stop.",
+      "Compare private transfers ($150 flat for 1–4 guests), rental cars & buses from Belize International Airport (BZE) to San Ignacio—plus the $45 Belize Zoo stop.",
     category: "Trip Logistics & Transfers",
     readTime: "5 min read",
     publishedDate: "2026-01-22",
@@ -100,9 +100,9 @@ export const TRAVEL_GUIDES: TravelGuide[] = [
   {
     slug: "tikal-day-trip-from-san-ignacio-border-guide",
     title: "Tikal Day Trip from San Ignacio, Belize: Border Crossing Steps, Fees & Insider Tips",
-    metaTitle: "Tikal Day Trip from San Ignacio Belize: 2026 Border Crossing & Tour Guide",
+    metaTitle: "Tikal Day Trip from San Ignacio: 2026 Border Guide",
     metaDescription:
-      "Step-by-step guide to visiting Tikal National Park in Guatemala on a $165 private day tour from San Ignacio—passports, $20 exit fee, timing, and what to pack.",
+      "Step-by-step guide to visiting Tikal National Park in Guatemala on a $165 private day tour from San Ignacio—passports, $20 exit fee, timing & what to pack.",
     category: "Maya Ruins & Cross-Border",
     readTime: "5 min read",
     publishedDate: "2026-02-04",
@@ -141,9 +141,9 @@ export const TRAVEL_GUIDES: TravelGuide[] = [
   {
     slug: "caracol-vs-xunantunich-belize-maya-ruins",
     title: "Caracol vs. Xunantunich: Which Belize Maya Ruins Should You Visit from San Ignacio?",
-    metaTitle: "Caracol vs. Xunantunich Belize: Honest Comparison for 2026 Travelers",
+    metaTitle: "Caracol vs. Xunantunich Belize: 2026 Comparison",
     metaDescription:
-      "Trying to choose between Caracol ($145 w/ waterfalls) and Xunantunich ($95 solo or $145 Maya Day w/ Cahal Pech)? Compare drive time, temple size, wildlife & difficulty.",
+      "Choosing between Caracol ($145 w/ waterfalls) and Xunantunich ($95 solo or $145 Maya Day)? Compare drive times, temple height, wildlife & family difficulty.",
     category: "Maya Ruins",
     readTime: "4 min read",
     publishedDate: "2026-02-12",
@@ -172,9 +172,9 @@ export const TRAVEL_GUIDES: TravelGuide[] = [
   {
     slug: "ultimate-3-to-5-day-san-ignacio-belize-itinerary",
     title: "The Ultimate 3-, 4- & 5-Day San Ignacio Mainland Belize Itinerary (Local Guide)",
-    metaTitle: "3, 4 & 5-Day San Ignacio Belize Itinerary | Local Cayo Guide (2026)",
+    metaTitle: "3, 4 & 5-Day San Ignacio Belize Itinerary (2026)",
     metaDescription:
-      "How many days do you need in San Ignacio, Belize? Follow our local family-designed 3-, 4-, and 5-day inland itinerary covering Caracol, Barton Creek, ATM Cave, Tikal & BZE transfers.",
+      "How many days do you need in San Ignacio, Belize? Follow our local family 3-, 4- & 5-day itineraries covering Caracol, Barton Creek, ATM Cave, Tikal & transfers.",
     category: "Itineraries & Planning",
     readTime: "6 min read",
     publishedDate: "2026-02-20",
@@ -206,9 +206,9 @@ export const TRAVEL_GUIDES: TravelGuide[] = [
   {
     slug: "private-vs-shared-tours-in-san-ignacio-belize",
     title: "Private vs. Shared Tours in San Ignacio, Belize: Why Private Costs Less Than You Think",
-    metaTitle: "Private vs. Shared Tours in San Ignacio Belize | Real Cost Comparison",
+    metaTitle: "Private vs. Shared Tours in San Ignacio, Belize",
     metaDescription:
-      "Compare private vs. shared tours in San Ignacio, Belize. Discover why booking directly with CMATours gets you a 100% private tour with lunch, fees & towels at regular-tour rates.",
+      "Compare private vs. shared tours in San Ignacio. See how booking directly with CMATours gives you a 100% private tour with lunch & fees at regular-tour rates.",
     category: "Smart Booking Tips",
     readTime: "4 min read",
     publishedDate: "2026-03-01",
@@ -233,9 +233,9 @@ export const TRAVEL_GUIDES: TravelGuide[] = [
   {
     slug: "san-ignacio-farmers-market-guide",
     title: "San Ignacio Farmers Market Guide: Best Days, Local Foods, Crafts & Shopping Tips",
-    metaTitle: "San Ignacio Market Belize Guide (2026): Best Days, Food Stalls & Tips",
+    metaTitle: "San Ignacio Farmers Market Belize Guide (2026)",
     metaDescription:
-      "Everything you need to know about visiting the bustling San Ignacio Farmers Market in Belize: why Saturday morning is best, tropical fruits, handmade souvenirs, pupusas & local etiquette.",
+      "Local guide to the bustling San Ignacio Farmers Market in Belize: why Saturday morning is best, tropical fruits, handmade crafts, pupusas & insider tips.",
     category: "San Ignacio Culture",
     readTime: "4 min read",
     publishedDate: "2026-03-05",
@@ -268,9 +268,9 @@ export const TRAVEL_GUIDES: TravelGuide[] = [
   {
     slug: "traditional-foods-and-drinks-in-belize",
     title: "Traditional Foods & Drinks in Belize: What Every Traveler Must Try in San Ignacio",
-    metaTitle: "Traditional Belizean Food & Drinks Guide (Rice & Beans, Fry Jacks, Belikin)",
+    metaTitle: "Traditional Belizean Food & Drinks Guide (2026)",
     metaDescription:
-      "Discover Belize's must-try local dishes & drinks—Rice and Beans, Fry Jacks, Tamales/Bollos, Escabeche, Pupusas, Rum Punch & Belikin Beer—plus how every CMATours tour includes authentic Belizean lunch!",
+      "Must-try Belizean dishes & drinks—Rice & Beans, Fry Jacks, Tamales, Escabeche, Pupusas & Belikin Beer—plus how every CMATours tour includes local lunch.",
     category: "Belize Food & Culture",
     readTime: "4 min read",
     publishedDate: "2026-03-08",
@@ -305,9 +305,9 @@ export const TRAVEL_GUIDES: TravelGuide[] = [
   {
     slug: "belize-packing-checklist-san-ignacio",
     title: "Belize Packing Checklist (2026): Exactly What to Pack for San Ignacio, Caves & Ruins",
-    metaTitle: "Belize Packing List (2026): What to Pack for San Ignacio, ATM Cave & Jungle",
+    metaTitle: "Belize Packing List (2026): San Ignacio & ATM Cave",
     metaDescription:
-      "Pack smart for inland Belize! Complete checklist for San Ignacio Maya ruins, ATM Cave mandatory shoes & socks, waterfalls, rain gear & Tikal border essentials.",
+      "Pack smart for inland Belize! Complete checklist for San Ignacio Mayan ruins, ATM Cave mandatory shoes & socks, waterfalls, rain gear & Tikal border tips.",
     category: "Packing & Prep",
     readTime: "4 min read",
     publishedDate: "2026-03-11",
@@ -344,9 +344,9 @@ export const TRAVEL_GUIDES: TravelGuide[] = [
   {
     slug: "visiting-the-belize-zoo-en-route-guide",
     title: "Visiting The Belize Zoo: Why It's the #1 En-Route Stop from BZE Airport to San Ignacio",
-    metaTitle: "Visiting The Belize Zoo: $45 En-Route Transfer & Cave Tubing Add-On Guide",
+    metaTitle: "Visiting The Belize Zoo: $45 Transfer Add-On Guide",
     metaDescription:
-      "Meet rescued native jaguars, tapirs, harpy eagles & toucans at The Belize Zoo—located right on the highway between BZE Airport and San Ignacio ($45/pp CMATours add-on).",
+      "Meet rescued jaguars, tapirs, harpy eagles & toucans at The Belize Zoo—located right off the highway between BZE Airport and San Ignacio ($45/person add-on).",
     category: "Wildlife & Transfers",
     readTime: "4 min read",
     publishedDate: "2026-03-14",
@@ -375,9 +375,9 @@ export const TRAVEL_GUIDES: TravelGuide[] = [
   {
     slug: "best-things-to-do-in-san-ignacio-belize",
     title: "Best Things to Do in San Ignacio, Belize (2026 Local Guide)",
-    metaTitle: "12 Best Things to Do in San Ignacio, Belize (2026 Local Insider Guide)",
+    metaTitle: "12 Best Things to Do in San Ignacio, Belize (2026)",
     metaDescription:
-      "Discover the top things to do in San Ignacio and the Cayo District of Belize: Caracol, Barton Creek & Butterflies, Xunantunich & Cahal Pech, Cave Tubing, Tikal, ATM Cave & Birding.",
+      "Discover the top things to do in San Ignacio & Cayo, Belize: Caracol Mayan ruins, Barton Creek & Butterflies, Xunantunich, Cave Tubing, Tikal, ATM Cave & Birding.",
     category: "Destination Guides",
     readTime: "5 min read",
     publishedDate: "2026-03-17",
@@ -406,9 +406,9 @@ export const TRAVEL_GUIDES: TravelGuide[] = [
   {
     slug: "10-things-americans-must-know-before-visiting-belize",
     title: "10 Things Americans Must Know Before Visiting Belize (Currency, Language, Safety & Tips)",
-    metaTitle: "10 Things to Know Before Visiting Belize (2026 Guide for US Travelers)",
+    metaTitle: "10 Things to Know Before Visiting Belize (2026)",
     metaDescription:
-      "Essential Belize travel tips for Americans: English official language, 2:1 USD currency, Central Time zone, weather, tipping, safety, and booking direct inland tours in San Ignacio.",
+      "Essential Belize travel tips for Americans: English language, 2:1 USD currency, Central Time, seasons, tipping, safety & booking private San Ignacio tours.",
     category: "Travel Essentials",
     readTime: "5 min read",
     publishedDate: "2026-03-20",

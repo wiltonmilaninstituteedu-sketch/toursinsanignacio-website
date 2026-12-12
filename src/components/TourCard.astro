@@ -17,9 +17,8 @@ const { tour } = Astro.props;
   </a>
   <div class="card-body">
     <div class="card-meta">
-      <span>{tour.duration}</span>
-      <span>·</span>
-      <span>{tour.difficulty}</span>
+      <span style="white-space: nowrap;">{tour.duration}</span>
+      <span style="white-space: nowrap; color: var(--emerald-800);">{tour.difficulty}</span>
     </div>
     <h3 class="card-title">
       <a href={`/tours/${tour.slug}/`}>{tour.shortTitle}</a>

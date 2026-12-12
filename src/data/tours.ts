@@ -83,7 +83,7 @@ export const FLAGSHIP_TOURS: TourItem[] = [
       { label: "Standard Private Rate (2–4 Guests)", guests: "2–4", perPersonFrom: 145, note: "All fees, lunch, bottled water & towels included" },
       { label: "Private Groups (5+ Guests)", guests: "5+", perPersonFrom: 145, note: "Custom private group discounts available on request" },
     ],
-    duration: "8–9 Hours (Full Day)",
+    duration: "8–9 Hrs (Full Day)",
     departureTime: "7:30 AM",
     difficulty: "Moderate",
     pickupArea: "San Ignacio / Santa Elena (Out-of-district pickups quoted custom)",
@@ -94,9 +94,9 @@ export const FLAGSHIP_TOURS: TourItem[] = [
       "/images/mountain-pine-ridge-rio-on-pools.webp",
     ],
     imageAlt: "Caana Sky Palace temple at Caracol Maya Ruins in the Chiquibul Rainforest Belize",
-    metaTitle: "Private Caracol Maya Ruins Tour + Rio On Pools | San Ignacio Belize",
+    metaTitle: "Private Caracol Mayan Ruins & Rio On Pools | CMATours",
     metaDescription:
-      "Our #1 most-booked private San Ignacio tour: climb Caana at Caracol Maya Ruins, walk Rio Frio Cave & swim Rio On Pools. All fees, lunch, towels & water included. From $145 USD.",
+      "Our #1 private San Ignacio tour: climb Caana at Caracol Mayan Ruins, walk Rio Frio Cave & swim Rio On Pools. Fees, lunch & towels included. From $145 USD.",
     tagline: "Climb Caana—still the tallest man-made structure in Belize—deep inside the Chiquibul jungle, then swim beneath Mountain Pine Ridge waterfalls.",
     overview: [
       "Hidden deep inside the Chiquibul Forest Reserve, Caracol was once a mighty Maya metropolis of over 120,000 inhabitants that famously defeated rival Tikal. Standing atop Caana ('Sky Place') at 141 feet high, you look out across endless untouched rainforest canopy with howler monkeys echoing below and almost zero crowds.",
@@ -186,9 +186,9 @@ export const FLAGSHIP_TOURS: TourItem[] = [
       "/images/green-hills-butterfly-ranch.webp",
     ],
     imageAlt: "Private canoeing inside Barton Creek Cave paired with Green Hills Butterfly Ranch in Belize",
-    metaTitle: "Private Barton Creek Cave & Green Hills Butterfly Ranch | $145 Package | CMATours",
+    metaTitle: "Barton Creek Cave & Butterfly Ranch ($145) | CMATours",
     metaDescription:
-      "Book our signature Barton Creek Cave & Green Hills Butterfly Ranch package ($145 USD, lunch, fees & towels included)—or Barton Creek Cave solo from $115 USD with optional creek swim break.",
+      "Private Barton Creek Cave canoeing & Green Hills Butterfly Ranch package ($145, fees & lunch included), or cave solo from $115 with optional creek swim.",
     tagline: "Glide silently by canoe through ancient Maya cave chambers with an optional creek swim break, paired with Belize's Blue Morpho butterfly sanctuary.",
     overview: [
       "Want to experience the awe of Belize's ancient Mayan caves without strenuous hiking or tight crawls? Barton Creek Cave is pure magic. Your scenic drive winds right through the traditional horse-and-buggy Mennonite community of Upper Barton Creek before arriving at an emerald jungle creek.",
@@ -273,9 +273,9 @@ export const FLAGSHIP_TOURS: TourItem[] = [
       "/images/cahal-pech-maya-ruins.webp",
     ],
     imageAlt: "El Castillo pyramid at Xunantunich and hilltop palaces of Cahal Pech Maya Ruins Belize",
-    metaTitle: "Private Xunantunich & Cahal Pech Maya Ruins ('Maya Day' $145) | CMATours",
+    metaTitle: "Xunantunich & Cahal Pech Ruins (Maya Day $145) | CMATours",
     metaDescription:
-      "Cross the hand-cranked Mopan River ferry to Xunantunich & explore Cahal Pech on our $145 'Maya Day' package (lunch & fees included), or visit Xunantunich solo from $95 USD.",
+      "Cross the hand-cranked ferry to Xunantunich Mayan Ruins & explore Cahal Pech ($145 Maya Day, fees & lunch included), or Xunantunich solo from $95 USD.",
     tagline: "Cross a hand-cranked river ferry to climb 130-foot El Castillo at Xunantunich, then wander the shaded royal hilltop courtyards of Cahal Pech.",
     overview: [
       "Perched high above the Mopan River just 15 minutes from San Ignacio, Xunantunich ('Maiden of the Rock') begins with a charming crossing on Belize's historic hand-cranked wooden ferry before ascending into ancient plazas crowned by 130-foot El Castillo and its iconic carved stucco astronomical friezes.",
@@ -352,9 +352,9 @@ export const FLAGSHIP_TOURS: TourItem[] = [
       "/images/ziplining-belize-rainforest.webp",
     ],
     imageAlt: "Private Belize cave tubing and rainforest ziplining adventure at Nohoch Che'en",
-    metaTitle: "Private Belize Cave Tubing & Zip Lining ($170 Full Day) | CMATours",
+    metaTitle: "Private Belize Cave Tubing & Zip Lining ($170) | CMATours",
     metaDescription:
-      "Full-day private Cave Tubing ($125) & Rainforest Zip Lining (+$45) from San Ignacio for $170 USD/pp—or add The Belize Zoo (+$45). All fees, lunch, gear, towels & water included.",
+      "Full-day private Cave Tubing ($125) & Rainforest Zip Lining (+$45) from San Ignacio for $170/pp, or add The Belize Zoo (+$45). Lunch, fees & towels included.",
     tagline: "Soar above the jungle canopy on thrilling rainforest ziplines, then drift effortlessly beneath sparkling stalactites in Nohoch Che'en.",
     overview: [
       "\"Butts up!\" calls your guide as the spring-fed Caves Branch River carries your tube beneath cathedral limestone arches into the ancient Mayan underworld of Nohoch Che'en. Unlike crowded cruise excursions that chain 20 strangers together, your CMATours experience is 100% private—giving families, kids, and couples an unhurried float with all entrance fees, authentic Belizean lunch, helmets, headlamps, tubes, water, and fresh towels included.",
@@ -426,7 +426,7 @@ export const FLAGSHIP_TOURS: TourItem[] = [
       { label: "Standard Private Rate (2–4 Guests)", guests: "2–4", perPersonFrom: 165, note: "Includes Tikal entrance ticket, private border escort, lunch & water" },
       { label: "Private Groups (5+ Guests)", guests: "5+", perPersonFrom: 165, note: "Custom private group discounts available on request" },
     ],
-    duration: "9–10 Hours (Full Day)",
+    duration: "9–10 Hrs (Full Day)",
     departureTime: "6:30 AM – 7:00 AM",
     difficulty: "Moderate",
     pickupArea: "San Ignacio / Santa Elena (20 min from Guatemala border)",
@@ -437,9 +437,9 @@ export const FLAGSHIP_TOURS: TourItem[] = [
       "/images/tour-guests-maya-temple.webp",
     ],
     imageAlt: "Towering ancient Maya pyramids of Tikal National Park visited on a private day tour from San Ignacio Belize",
-    metaTitle: "Private Tikal Day Tour from San Ignacio Belize | Seamless Border Crossing",
+    metaTitle: "Private Tikal Day Tour from San Ignacio Belize | CMATours",
     metaDescription:
-      "Visit UNESCO World Heritage Tikal National Park in Guatemala on a stress-free 100% private day trip from San Ignacio. Park fees, lunch & border escort included. From $165 USD.",
+      "Visit UNESCO Tikal National Park in Guatemala on a stress-free 100% private day trip from San Ignacio. Park fees, lunch & border escort included. From $165.",
     tagline: "Stand above the Petén jungle canopy atop 200-foot Temple IV at UNESCO World Heritage Tikal—just 2 hours from San Ignacio with personal border escort.",
     overview: [
       "Staying in San Ignacio puts you just 20 minutes from the Belize–Guatemala western border—making a day trip to Tikal National Park one of Central America's greatest bucket-list experiences. Towering above emerald rainforest filled with spider monkeys, howler monkeys, and toucans, Tikal's Great Plaza and Temple IV are truly awe-inspiring.",
@@ -521,9 +521,9 @@ export const FLAGSHIP_TOURS: TourItem[] = [
       "/images/hero-san-ignacio-belize-jungle.webp",
     ],
     imageAlt: "Spotting tropical birds including Keel-Billed Toucans and Trogons on a private Belize birding tour",
-    metaTitle: "Private Belize Birding Tours from San Ignacio | Agusto Ixtecoc | CMATours",
+    metaTitle: "Private Belize Birding Tours from San Ignacio | CMATours",
     metaDescription:
-      "Spot Keel-Billed Toucans, Scarlet Macaws, Trogons & Motmots on a 100% private birding tour from San Ignacio. Custom routes & hours starting at $95 USD. Fees, lunch & water included.",
+      "Spot Keel-Billed Toucans, Scarlet Macaws & Trogons on a private birding tour from San Ignacio. Custom routes & hours from $95 USD. Fees & lunch included.",
     tagline: "Track Belize's 590+ bird species—from Keel-Billed Toucans and Collared Aracaris to Scarlet Macaws—at your exact pace and preferred habitats.",
     overview: [
       "Belize's Cayo District is a birder's paradise where lowland broadleaf jungle, river valleys, Mayan ruins, and Mountain Pine Ridge highlands converge within 45 minutes of San Ignacio. Whether you're a casual nature lover hoping for your first Keel-Billed Toucan or a serious life-lister targeting Orange-breasted Falcons, King Vultures, and Scarlet Macaws, our private birding tours adapt completely to you.",
@@ -579,8 +579,8 @@ export const FLAGSHIP_TOURS: TourItem[] = [
     priceTiers: [
       { label: "Pre-Booked ATM Cave (2–6 Guests)", guests: "2–6", perPersonFrom: 160, note: "100% private round-trip transport + max-6 cave permit group" },
     ],
-    duration: "7–8 Hours (Full Day)",
-    departureTime: "7:30 AM – 8:00 AM",
+    duration: "7–8 Hrs (Full Day)",
+    departureTime: "7:30–8:00 AM",
     difficulty: "Active / Challenging",
     pickupArea: "San Ignacio / Santa Elena Hotels (Out-of-district pickups quoted custom)",
     heroImage: "/images/atm-cave-belize-tour.webp",
@@ -590,9 +590,9 @@ export const FLAGSHIP_TOURS: TourItem[] = [
       "/images/jungle-cave-sinkhole.webp",
     ],
     imageAlt: "Exploring the ancient Mayan underworld river entrance on an ATM Cave tour from San Ignacio Belize",
-    metaTitle: "ATM Cave Tour from San Ignacio Belize | Private Transport | CMATours",
+    metaTitle: "ATM Cave Tour from San Ignacio, Belize | CMATours",
     metaDescription:
-      "Book your Actun Tunichil Muknal (ATM) Cave tour from San Ignacio. 100% private round-trip transport + small max-6 pre-booked cave group. All fees, lunch, gear & towels included. From $160 USD.",
+      "Pre-book your ATM Cave tour from San Ignacio: 100% private hotel transport + small max-6 cave group. All fees, lunch, gear & towels included. From $160 USD.",
     tagline: "Journey into Xibalba—the sacred Maya cave ranked #1 by National Geographic—with private hotel transport and small-group max-6 cave access.",
     overview: [
       "Actun Tunichil Muknal (ATM Cave) is Belize's most extraordinary living archaeological museum. Deep inside Tapir Mountain Nature Reserve, you'll hike 45 minutes through lush rainforest, wade across three clear jungle streams, swim into the dramatic cave mouth, and climb into dry upper chambers holding 1,000-year-old ceremonial Maya pottery and calcified skeletal remains—including the famed Crystal Maiden.",
@@ -662,7 +662,7 @@ export const FLAGSHIP_TOURS: TourItem[] = [
     priceTiers: [
       { label: "Standard Private Rate (2–4+ Guests)", guests: "2+", perPersonFrom: 135, note: "All fees, lunch, caving gear, towels & bottled water included" },
     ],
-    duration: "7–8 Hours (Full Day)",
+    duration: "7–8 Hrs (Full Day)",
     departureTime: "8:00 AM",
     difficulty: "Active / Challenging",
     pickupArea: "San Ignacio / Santa Elena",
@@ -673,9 +673,9 @@ export const FLAGSHIP_TOURS: TourItem[] = [
       "/images/jungle-cave-sinkhole.webp",
     ],
     imageAlt: "Ancient Maya pottery and crystal stalactites inside Crystal Cave Belize",
-    metaTitle: "Private Crystal Cave Tour Belize + Inland Blue Hole | CMATours",
+    metaTitle: "Private Crystal Cave Tour & Blue Hole Belize | CMATours",
     metaDescription:
-      "Explore Belize's wild Crystal Cave in St. Herman's Blue Hole National Park—ancient Maya artifacts, glittering crystals & Inland Blue Hole swim. Fees, lunch, gear & towels included. From $135 USD.",
+      "Explore Belize’s wild Crystal Cave in Blue Hole National Park—ancient Maya artifacts, crystals & Inland Blue Hole swim. Fees, lunch & gear included. From $135.",
     tagline: "Scramble into glittering crystal chambers and untouched Maya fire pits—finished with a refreshing swim in St. Herman's Inland Blue Hole.",
     overview: [
       "Located inside St. Herman's Blue Hole National Park along the lush Hummingbird Highway, Crystal Cave (Mountain Cow Cave) is Belize's premier off-the-beaten-path caving adventure. If you want raw jungle caving free of crowds—and want to photograph real ancient Maya cave pottery (cameras ARE permitted here!)—Crystal Cave is unforgettable.",
@@ -739,9 +739,9 @@ export const FLAGSHIP_TOURS: TourItem[] = [
       "/images/green-iguana-san-ignacio.webp",
     ],
     imageAlt: "Hands-on traditional Maya bean-to-bar chocolate making and San Ignacio Day cultural tour in Belize",
-    metaTitle: "Private San Ignacio Day Tour: Maya Chocolate, Iguanas & Market | CMATours",
+    metaTitle: "San Ignacio Day Tour: Chocolate, Iguanas & Market | CMATours",
     metaDescription:
-      "Experience our 100% private San Ignacio Day tour: make stone-ground Maya chocolate, explore the Farmers Market, visit the Green Iguana Project & Cahal Pech. Fees & lunch included. From $115 USD.",
+      "Private San Ignacio culture day: make stone-ground Maya chocolate, explore the Farmers Market, visit the Green Iguana Project & Cahal Pech. From $115 USD.",
     tagline: "Grind organic cacao on volcanic stone, taste tropical fruits at the San Ignacio Market, meet endangered Green Iguanas, and tour Cahal Pech.",
     overview: [
       "Belize's heart lives in the flavors, crafts, and traditions of San Ignacio's Maya and Mestizo communities. Our signature 'San Ignacio Day' is the perfect relaxed, 100% private immersion for families, foodies, and travelers wanting a breather between big jungle expeditions.",
@@ -806,9 +806,9 @@ export const FLAGSHIP_TOURS: TourItem[] = [
       "/images/mountain-pine-ridge-rio-on-pools.webp",
     ],
     imageAlt: "Private jungle pontoon boat river and waterfall cruise near San Ignacio Belize",
-    metaTitle: "Private Jungle Pontoon Boat Waterfall Tour | San Ignacio Belize | CMATours",
+    metaTitle: "Private Jungle Pontoon Boat Waterfall Tour Belize | CMATours",
     metaDescription:
-      "Cruise serene Vaca Lake canyon on a private pontoon boat tour from San Ignacio—spot howler monkeys, swim under secluded waterfalls & enjoy lunch onboard. From $135 USD.",
+      "Cruise serene Vaca Lake canyon on a private pontoon boat from San Ignacio—spot howler monkeys, swim under secluded waterfalls & enjoy lunch. From $135 USD.",
     tagline: "Glide peacefully through emerald jungle cliffs on Vaca Lake, swim beneath hidden lakeside waterfalls, and enjoy lunch surrounded by nature.",
     overview: [
       "Looking for a scenic, relaxing waterfall day that's easy on the legs and magical for all ages? Our private Jungle Pontoon Boat Tour winds deep into the lush canyon of Vaca Lake along the Macal River, spotting howler monkeys, spider monkeys, iguanas, and tropical birds perched right along the limestone walls.",
@@ -871,9 +871,9 @@ export const FLAGSHIP_TOURS: TourItem[] = [
       "/images/hero-san-ignacio-belize-jungle.webp",
     ],
     imageAlt: "Private horseback riding along jungle trails toward Xunantunich Maya Ruins in Belize",
-    metaTitle: "Private Horseback Riding Tour to Xunantunich | San Ignacio Belize | CMATours",
+    metaTitle: "Horseback Riding Tour to Xunantunich Belize | CMATours",
     metaDescription:
-      "Ride healthy, gentle horses along Mopan River jungle trails straight to Xunantunich Maya Ruins on a 100% private tour from San Ignacio. All fees, lunch & water included. From $115 USD.",
+      "Ride gentle horses along Mopan River jungle trails straight to Xunantunich Mayan Ruins on a 100% private San Ignacio tour. Fees & lunch included. From $115.",
     tagline: "Saddle up on gentle, well-cared-for Belizean horses and ride shaded riverbank trails right to the foothills of Xunantunich Maya Ruins.",
     overview: [
       "Trade pavement for quiet jungle bridle paths on our 100% private Horseback Riding adventure near San Ignacio. Suitable for complete beginners and experienced riders alike, our calm, well-loved horses carry you past tropical pastures, ceiba trees, and sparkling bends of the Mopan River toward the majestic limestone ridge of Xunantunich.",
@@ -936,9 +936,9 @@ export const FLAGSHIP_TOURS: TourItem[] = [
       "/images/hero-river-valley-aerial.webp",
     ],
     imageAlt: "Cascading granite waterfalls and natural swimming pools at Rio On Pools in Mountain Pine Ridge Belize",
-    metaTitle: "Private Mountain Pine Ridge Waterfalls Tour | Big Rock Falls & Rio On Pools",
+    metaTitle: "Mountain Pine Ridge Waterfalls Tour Belize | CMATours",
     metaDescription:
-      "Chase Belize's best inland waterfalls on a 100% private 4x4 tour from San Ignacio: Big Rock Falls, Rio On Pools, Rio Frio Cave & Thousand Foot Falls. Fees, lunch & towels included. From $110 USD.",
+      "Chase Belize’s top waterfalls on a private 4x4 tour from San Ignacio: Big Rock Falls, Rio On Pools, Rio Frio Cave & 1000-Ft Falls. Lunch included. From $110.",
     tagline: "Escape to Belize's cool highland granite canyons: swim beneath 150-foot Big Rock Falls, soak in Rio On Pools, and gaze over Thousand Foot Falls.",
     overview: [
       "Trade tropical humidity for fragrant Caribbean pine breezes and thunderous mountain waterfalls! Just 45 minutes south of San Ignacio, the 106,000-acre Mountain Pine Ridge Forest Reserve feels like a hidden highland sanctuary of granite canyons and crystal swimming holes.",

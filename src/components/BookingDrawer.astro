@@ -109,10 +109,10 @@ const bookingOptions = [
         <div class="form-group">
           <label class="form-label" for="bk-pickup">Pickup Location</label>
           <select id="bk-pickup" class="form-control">
-            <option value="San Ignacio / Santa Elena">San Ignacio / Santa Elena Hotel</option>
+            <option value="San Ignacio Hotel">San Ignacio Hotel</option>
             <option value="Cayo Jungle Lodge">Cayo Jungle Lodge</option>
-            <option value="BZE Airport / Water Taxi">BZE Airport / Water Taxi</option>
-            <option value="Other Belize District">Other District (Custom Quote)</option>
+            <option value="BZE Airport / Ferry">BZE Airport / Ferry</option>
+            <option value="Other Belize District">Other District</option>
           </select>
         </div>
       </div>
@@ -135,12 +135,12 @@ const bookingOptions = [
 
       <div class="estimate-box">
         <div class="estimate-row">
-          <span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; opacity: 0.85;">Estimated Starting Rate</span>
-          <span id="bk-rate-badge" style="font-size: 0.74rem; background: rgba(255,255,255,0.16); padding: 0.2rem 0.55rem; border-radius: 999px;">100% Private</span>
+          <span style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; opacity: 0.85;">Estimated Starting Rate</span>
+          <span id="bk-rate-badge" style="font-size: 0.74rem; background: rgba(255,255,255,0.16); padding: 0.2rem 0.55rem; border-radius: 999px; white-space: nowrap;">100% Private</span>
         </div>
         <div class="estimate-row" style="margin-top: 0.4rem;">
-          <strong id="bk-price-display" style="font-family: var(--font-display); font-size: 1.65rem;">From $145 USD / pp</strong>
-          <span id="bk-total-display" style="font-size: 0.88rem; opacity: 0.9;">Est. from $290 total</span>
+          <strong id="bk-price-display" style="font-family: var(--font-display); font-size: 1.5rem; white-space: nowrap;">From $145 USD/pp</strong>
+          <span id="bk-total-display" style="font-size: 0.86rem; opacity: 0.9; white-space: nowrap;">Est. from $290 (2 guests)</span>
         </div>
         <p id="bk-policy-note" style="font-size: 0.78rem; color: rgba(255,255,255,0.86); margin: 0.55rem 0 0;"></p>
       </div>
@@ -219,15 +219,15 @@ const bookingOptions = [
         rateBadge.textContent = 'Private A/C Vehicle';
         priceDisplay.textContent = `$${s.total} USD flat`;
         totalDisplay.textContent = s.guests <= 4
-          ? `1–4 guests included (+$${s.opt.extraPax}/extra guest)`
-          : `${s.guests} guests ($${s.opt.baseFrom} base + $${(s.guests - 4) * s.opt.extraPax} extra guests)`;
+          ? `1–4 guests (+$${s.opt.extraPax}/extra)`
+          : `${s.guests} guests total`;
         policyNote.textContent = 'Optional Belize Zoo stop along the way for +$45 USD/person (all fees included). Free 48-hr cancellation.';
       } else {
         rateBadge.textContent = s.opt.id === 'atm-cave-tour-belize' ? 'Private Transport · Max-6 Cave' : '100% Private Tour';
-        priceDisplay.textContent = `From $${s.unitRate} USD / person`;
+        priceDisplay.textContent = `From $${s.unitRate} USD/pp`;
         totalDisplay.textContent = s.guests >= 7
-          ? `Custom 7+ group rate · Est. from $${s.total}`
-          : `Est. from $${s.total} USD (${s.guests} guests)${s.credit ? ` incl. -$${s.credit} credit` : ''}`;
+          ? `Custom 7+ rate · From $${s.total}`
+          : `Est. $${s.total} (${s.guests} guests)${s.credit ? ` · -$${s.credit}` : ''}`;
         policyNote.textContent = s.opt.id === 'atm-cave-tour-belize'
           ? `ATM Cave requires advance pre-booking (100% private transport + max-6 cave group) with a 50% refund upon cancellation. All fees, lunch, gear & towels included.`
           : `Prices start at $${s.opt.baseFrom}/person (group & combo rates vary). Includes park entrance fees, Belizean lunch, cold bottled water & gear/towels. Free 48-hr cancel (72 hrs Tikal).`;

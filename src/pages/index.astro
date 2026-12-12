@@ -13,10 +13,28 @@ import { MAINLAND_PACKAGES } from '../data/packages';
 // 6. Birding
 const mostBookedTours = FLAGSHIP_TOURS.slice(0, 6);
 
+const shortHeroLabels: Record<string, string> = {
+  'caracol-maya-ruins-tour': 'Caracol & Waterfalls ($145)',
+  'barton-creek-cave-butterfly-tour': 'Barton Creek & Butterflies ($145)',
+  'xunantunich-maya-ruins-tour': 'Xunantunich & Cahal Pech ($145)',
+  'belize-cave-tubing-zipline-tour': 'Cave Tubing & Zip Line ($170)',
+  'tikal-day-tour-from-san-ignacio': 'Tikal in Guatemala ($165)',
+  'belize-birding-tour-san-ignacio': 'Belize Birding Tour ($95)',
+  'atm-cave-tour-belize': 'ATM Cave — Pre-Book ($160)',
+  'crystal-cave-belize-tour': 'Crystal Cave Expedition ($135)',
+  'san-ignacio-culture-chocolate-tour': 'San Ignacio Culture Day ($115)',
+  'pontoon-boat-river-tour-belize': 'Pontoon Boat River Tour ($135)',
+  'horseback-riding-xunantunich-belize': 'Horseback Riding Tour ($115)',
+  'mountain-pine-ridge-waterfalls-tour': 'Pine Ridge Waterfalls ($110)',
+  '3-day-classic-cayo': '3-Day Belize Escape ($350)',
+  '4-day-maya-caves-explorer': '4-Day Belize Explorer ($510)',
+  '5-day-ultimate-mainland-tikal': '5-Day Belize + Tikal ($675)',
+};
+
 const heroDropdownOptions = [
-  ...FLAGSHIP_TOURS.map((t) => ({ id: t.slug, label: `${t.shortTitle} (From $${t.startingPriceUsd})` })),
-  ...MAINLAND_PACKAGES.map((p) => ({ id: p.id, label: `${p.name} (From $${p.startingPriceUsd})` })),
-  { id: 'bze-airport-transfer', label: 'Private BZE Airport / Water Taxi Transfer ($150 for 1–4)' },
+  ...FLAGSHIP_TOURS.map((t) => ({ id: t.slug, label: shortHeroLabels[t.slug] || `${t.shortTitle} ($${t.startingPriceUsd})` })),
+  ...MAINLAND_PACKAGES.map((p) => ({ id: p.id, label: shortHeroLabels[p.id] || `${p.name} ($${p.startingPriceUsd})` })),
+  { id: 'bze-airport-transfer', label: 'BZE Airport Transfer ($150)' },
 ];
 
 const waDirect = buildWhatsAppUrl(
@@ -25,8 +43,8 @@ const waDirect = buildWhatsAppUrl(
 ---
 
 <BaseLayout
-  title="Private Belize Tours & Mayan Ruins in San Ignacio | Classic Maya Adventure Tours"
-  description="Skip crowded tour buses. Book 100% private Belize tours & excursions from San Ignacio priced like regular group tours—Caracol Mayan ruins, Barton Creek, Xunantunich, Cave Tubing & Zip Line, Tikal, ATM Cave & BZE Airport transfers."
+  title="Private Belize Tours in San Ignacio | CMATours Belize"
+  description="Skip crowded buses. Book 100% private Belize tours from San Ignacio priced like group tours—Caracol, Barton Creek, Cave Tubing, Tikal, ATM Cave & BZE transfers."
   canonicalPath="/"
   transparentHeader={true}
 >
@@ -37,8 +55,8 @@ const waDirect = buildWhatsAppUrl(
         src="/images/hero-san-ignacio-belize-jungle.webp"
         alt="Aerial view of San Ignacio Belize rainforest rivers, Mayan ruins and Cayo private adventure tours"
         class="hero-bg"
-        width="1600"
-        height="1066"
+        width="1440"
+        height="960"
         fetchpriority="high"
       />
       <div class="wander-hero-scrim" aria-hidden="true"></div>
@@ -56,11 +74,9 @@ const waDirect = buildWhatsAppUrl(
             <a href="/packages/#trip-builder" class="btn btn-outline-light">Plan My 3–5 Day Trip</a>
           </div>
           <div class="hero-meta-strip">
-            <span>★ 5.0 Rated on TripAdvisor</span>
-            <span>·</span>
-            <span>✓ BTB Gold Standard Certified</span>
-            <span>·</span>
-            <span>✓ Pay Direct by Card (USD) · No Hidden Fees</span>
+            <span style="white-space: nowrap;">★ 5.0 Rated on TripAdvisor</span>
+            <span style="white-space: nowrap;">✓ BTB Gold Standard Certified</span>
+            <span style="white-space: nowrap;">✓ Pay Direct by Card (USD) · No Hidden Fees</span>
           </div>
         </div>
       </div>
