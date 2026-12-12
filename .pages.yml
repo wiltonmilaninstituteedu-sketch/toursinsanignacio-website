@@ -695,12 +695,18 @@ content:
           - name: country
             label: Country
             type: string
-          - name: mapsUrl
-            label: Google Maps Button Link
+          - name: pinCoords
+            label: Exact Google Map Pin (Latitude, Longitude)
             type: string
+            description: 'Right-click your exact spot on Google Maps, click the numbers at the top (e.g., 17.1612, -89.0645), and paste here to drop an exact red pin on the map AND directions link.'
           - name: mapEmbedUrl
-            label: Google Maps Embed URL
+            label: Official Google Maps Embed Code or URL (Optional — shows your Business Name pin)
+            type: text
+            description: 'Optional: On Google Maps, open your CMATours listing → Share → Embed a map → Copy HTML and paste it right here (takes priority over coordinates).'
+          - name: mapsUrl
+            label: Google Maps Share Link (Optional — for "Open in Google Maps" button)
             type: string
+            description: 'Optional: Paste your Google Maps Share link (e.g., https://maps.app.goo.gl/...). Leave blank to automatically open your exact pin coordinates.'
       - name: secondAddress
         label: Second Office Address (About Us Map & Contact Page)
         type: object
@@ -714,12 +720,18 @@ content:
           - name: note
             label: Short Location Description
             type: text
-          - name: mapsUrl
-            label: Google Maps Button Link
+          - name: pinCoords
+            label: Exact Google Map Pin (Latitude, Longitude)
             type: string
+            description: 'Right-click your exact spot in San Antonio Village / Mt. Pine Ridge Junction on Google Maps, click the coordinates (e.g., 17.0785, -89.0260), and paste here for an exact red pin.'
           - name: mapEmbedUrl
-            label: Google Maps Embed URL
+            label: Official Google Maps Embed Code or URL (Optional — shows your Business Name pin)
+            type: text
+            description: 'Optional: On Google Maps, open your second listing → Share → Embed a map → Copy HTML and paste it here.'
+          - name: mapsUrl
+            label: Google Maps Share Link (Optional — for "Open in Google Maps" button)
             type: string
+            description: 'Optional: Paste your Google Maps Share link. Leave blank to automatically open your exact pin coordinates.'
       - name: hours
         label: Office & Reservations Hours
         type: object

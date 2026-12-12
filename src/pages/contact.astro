@@ -1,6 +1,9 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { SITE, PAGE_HEADERS, buildWhatsAppUrl } from '../data/site';
+import { SITE, PAGE_HEADERS, buildWhatsAppUrl, getOfficeMapUrls } from '../data/site';
+
+const mainMap = getOfficeMapUrls(SITE.address);
+const secondMap = getOfficeMapUrls(SITE.secondAddress);
 
 const waContact = buildWhatsAppUrl(
   "Hi CMATours team! I'm planning a trip to San Ignacio, Belize and would love a custom quote for private tours or airport transfers."
@@ -131,10 +134,10 @@ const waContact = buildWhatsAppUrl(
             <a href={waContact} target="_blank" rel="noopener" class="btn btn-whatsapp btn-block">
               Chat on WhatsApp ({SITE.phoneDisplay})
             </a>
-            <a href={SITE.address.mapsUrl} target="_blank" rel="noopener" class="btn btn-outline btn-block btn-sm">
+            <a href={mainMap.openUrl} target="_blank" rel="noopener" class="btn btn-outline btn-block btn-sm">
               Map: #83 George Price Hwy &rarr;
             </a>
-            <a href={SITE.secondAddress.mapsUrl} target="_blank" rel="noopener" class="btn btn-outline btn-block btn-sm">
+            <a href={secondMap.openUrl} target="_blank" rel="noopener" class="btn btn-outline btn-block btn-sm">
               Map: San Antonio Village &rarr;
             </a>
           </div>

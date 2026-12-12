@@ -1,7 +1,10 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import LeadMagnetBanner from '../components/LeadMagnetBanner.astro';
-import { SITE, PAGE_HEADERS, FOUNDERS, EXTENDED_GUIDES, VERIFIED_REVIEWS } from '../data/site';
+import { SITE, PAGE_HEADERS, FOUNDERS, EXTENDED_GUIDES, VERIFIED_REVIEWS, getOfficeMapUrls } from '../data/site';
+
+const mainMap = getOfficeMapUrls(SITE.address);
+const secondMap = getOfficeMapUrls(SITE.secondAddress);
 
 const galleryItems = [
   { src: '/images/caracol-maya-ruins-belize.webp', alt: 'Caracol Caana Maya temple surrounded by Chiquibul rainforest in Belize' },
@@ -146,7 +149,7 @@ const galleryItems = [
             </p>
             <div class="map-frame-wrap">
               <iframe
-                src={SITE.address.mapEmbedUrl}
+                src={mainMap.embedUrl}
                 title="Google Map — Classic Maya Adventure Tours Main Office at #83 George Price Highway, Santa Elena, Belize"
                 loading="lazy"
                 referrerpolicy="no-referrer-when-downgrade"
@@ -154,7 +157,7 @@ const galleryItems = [
               ></iframe>
             </div>
             <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
-              <a href={SITE.address.mapsUrl} target="_blank" rel="noopener" class="btn btn-primary btn-sm">Open in Google Maps &rarr;</a>
+              <a href={mainMap.openUrl} target="_blank" rel="noopener" class="btn btn-primary btn-sm">Open in Google Maps &rarr;</a>
               <a href={SITE.phoneHref} class="btn btn-outline btn-sm">Call {SITE.phoneDisplay}</a>
             </div>
           </div>
@@ -170,7 +173,7 @@ const galleryItems = [
             </p>
             <div class="map-frame-wrap">
               <iframe
-                src={SITE.secondAddress.mapEmbedUrl}
+                src={secondMap.embedUrl}
                 title="Google Map — Classic Maya Adventure Tours Base at San Antonio Village, Mt. Pine Ridge Junction, Belize"
                 loading="lazy"
                 referrerpolicy="no-referrer-when-downgrade"
@@ -178,7 +181,7 @@ const galleryItems = [
               ></iframe>
             </div>
             <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
-              <a href={SITE.secondAddress.mapsUrl} target="_blank" rel="noopener" class="btn btn-primary btn-sm">Open in Google Maps &rarr;</a>
+              <a href={secondMap.openUrl} target="_blank" rel="noopener" class="btn btn-primary btn-sm">Open in Google Maps &rarr;</a>
               <a href="/contact/" class="btn btn-outline btn-sm">Message Our Team</a>
             </div>
           </div>

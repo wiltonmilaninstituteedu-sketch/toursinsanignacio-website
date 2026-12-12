@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { SITE, PAGE_HEADERS, buildWhatsAppUrl } from '../data/site';
+import { SITE, PAGE_HEADERS, buildWhatsAppUrl, getOfficeMapUrls } from '../data/site';
 import BookingDrawer from '../components/BookingDrawer.astro';
 
 interface Props {
@@ -24,6 +24,7 @@ const {
 const canonicalUrl = new URL(canonicalPath, SITE.domain).toString();
 const ogImageUrl = new URL(ogImage, SITE.domain).toString();
 const currentPath = Astro.url.pathname;
+const mainOfficeMap = getOfficeMapUrls(SITE.address);
 
 const navLinks = [
   { href: '/', label: 'Home' },
@@ -64,8 +65,8 @@ const orgSchema = {
   },
   geo: {
     '@type': 'GeoCoordinates',
-    latitude: SITE.address.lat,
-    longitude: SITE.address.lng,
+    latitude: mainOfficeMap.lat,
+    longitude: mainOfficeMap.lng,
   },
   areaServed: [
     'San Ignacio, Belize',

@@ -20,15 +20,17 @@
     "full": "#83 George Price Highway, Santa Elena, Cayo, Belize",
     "lat": 17.1588,
     "lng": -89.0696,
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=83+George+Price+Highway,+Santa+Elena,+Cayo,+Belize",
-    "mapEmbedUrl": "https://maps.google.com/maps?q=83+George+Price+Highway,+Santa+Elena,+Cayo,+Belize&t=&z=15&ie=UTF8&iwloc=&output=embed"
+    "pinCoords": "",
+    "mapsUrl": "",
+    "mapEmbedUrl": ""
   },
   "secondAddress": {
     "label": "Mountain Pine Ridge Base · San Antonio Village",
     "full": "San Antonio Village, Mt. Pine Ridge Junction, Cayo, Belize",
     "note": "Convenient gateway base right at the Mountain Pine Ridge junction for Caracol, waterfalls, and highland adventures.",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=San+Antonio+Village+Mountain+Pine+Ridge+Junction+Cayo+Belize",
-    "mapEmbedUrl": "https://maps.google.com/maps?q=San+Antonio+Village,+Cayo,+Belize&t=&z=14&ie=UTF8&iwloc=&output=embed"
+    "pinCoords": "",
+    "mapsUrl": "",
+    "mapEmbedUrl": ""
   },
   "hours": {
     "office": "Mon–Sat: 8:00 AM – 5:00 PM (Belize / Central Time)",
