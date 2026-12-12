@@ -29,7 +29,7 @@ import { SITE } from '../data/site';
         <span class="eyebrow">Signature Multi-Day Belize Bundles</span>
         <h2>Door-to-Door Private Itineraries (Tours + Airport Transfers)</h2>
         <p class="lead">
-          Every itinerary is 100% tailored around your flight times, San Ignacio hotel or jungle lodge, and travel pace—and automatically includes your <strong>{SITE.promoSavings} Direct Booking Credit ({SITE.promoCode})</strong>.
+          Every itinerary is 100% tailored around your flight times, San Ignacio hotel or jungle lodge, and travel pace—and unlocks <strong>an exclusive direct-booking discount with code {SITE.promoCode}</strong>.
         </p>
       </div>
 
@@ -92,7 +92,7 @@ import { SITE } from '../data/site';
         <span class="eyebrow">Interactive Belize Trip Builder</span>
         <h2>Build &amp; Price Your Custom Belize Itinerary in 60 Seconds</h2>
         <p class="lead">
-          Select the private tours and airport transfers you want—our live estimator calculates your transparent USD starting total, applies your <strong>{SITE.promoCode} ($25–$50) Direct Savings Credit</strong>, and sends your custom trip straight to our local San Ignacio team.
+          Select the private tours and airport transfers you want—our live estimator calculates your transparent USD starting total, attaches your <strong>{SITE.promoCode} direct-discount code</strong>, and sends your custom trip straight to our local San Ignacio team.
         </p>
       </div>
 
@@ -162,13 +162,13 @@ import { SITE } from '../data/site';
             <span class="eyebrow" style="color: #f4b783;">Your Instant Belize Trip Estimate</span>
             <h3 style="color: #ffffff; margin-bottom: 0.4rem;">Estimated Starting Total</h3>
             <div id="est-total-usd" style="font-family: var(--font-display); font-size: 2.35rem; font-weight: 700; line-height: 1.1;">
-              From $620 USD
+              From $730 USD
             </div>
             <div id="est-per-person" style="font-size: 0.92rem; color: rgba(255,255,255,0.85); margin-top: 0.3rem;">
-              Est. from $310 / person (2 guests)
+              Est. from $365 / person (2 guests)
             </div>
             <div id="est-savings-pill" style="margin-top: 0.85rem; padding: 0.55rem 0.8rem; border-radius: 6px; background: rgba(200, 86, 26, 0.95); font-size: 0.84rem; font-weight: 700;">
-              ✓ $50 DIRECTBELIZE Direct Savings Credit Included!
+              ✓ Code DIRECTBELIZE Unlocked — Exclusive Direct Discount!
             </div>
 
             <div style="margin: 1.25rem 0; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,0.18); font-size: 0.87rem;" id="est-summary-items">
@@ -196,8 +196,8 @@ import { SITE } from '../data/site';
   <section class="section">
     <div class="container">
       <div class="section-header">
-        <span class="eyebrow">Full-Day Combo Packages</span>
-        <h2>Popular 1-Day Private San Ignacio Combos</h2>
+        <span class="eyebrow">Full-Day Combo &amp; Cultural Packages</span>
+        <h2>Popular 1-Day Private San Ignacio Combos &amp; Culture Days</h2>
         <p class="lead">Every 1-day combo includes all entrance fees, authentic Belizean lunch, cold bottled water, and fresh towels for water stops.</p>
       </div>
       <div class="grid-3">
@@ -263,17 +263,17 @@ import { SITE } from '../data/site';
 
       const toursSum = selectedTours.reduce((acc, t) => acc + t.sub, 0);
       const bundleCount = selectedTours.length + (transferCost > 0 ? 1 : 0);
-      const credit = bundleCount >= 3 ? 50 : bundleCount >= 2 ? 25 : 0;
-      const grandTotal = Math.max(0, toursSum + transferCost + zooCost - credit);
+      const unlocked = bundleCount >= 2;
+      const grandTotal = toursSum + transferCost + zooCost;
       const perPerson = guests > 0 ? Math.round(grandTotal / guests) : 0;
 
       totalEl.textContent = `From $${grandTotal} USD`;
       ppEl.textContent = `Est. from $${perPerson} USD / person (${guests >= 8 ? '7–8+' : guests} guests)`;
 
-      if (credit > 0) {
-        savingsEl.textContent = `✓ $${credit} DIRECTBELIZE Direct Bundle Credit Included!`;
+      if (unlocked) {
+        savingsEl.textContent = '✓ Code DIRECTBELIZE Unlocked — Exclusive Direct Discount!';
       } else {
-        savingsEl.textContent = 'Tip: Pick 2+ tours or add a transfer to unlock $25–$50 off!';
+        savingsEl.textContent = 'Tip: Pick 2+ tours or add a transfer to unlock a DIRECTBELIZE discount!';
       }
 
       const lines = [
@@ -289,7 +289,7 @@ import { SITE } from '../data/site';
         `Hi CMATours team! Here is the custom Belize itinerary I built on toursinsanignacio.com:`,
         `• Group Size: ${guests >= 8 ? '7–8+ Guests' : guests + ' Guests'}`,
         ...lines,
-        credit > 0 ? `• Direct Bundle Credit (DIRECTBELIZE): -$${credit} USD` : '',
+        unlocked ? `• Direct Discount Code: DIRECTBELIZE (please unlock our custom bundle discount!)` : '',
         `• Estimated Starting Total: From $${grandTotal} USD (From $${perPerson}/pp)`,
         `Could you confirm availability and send our exact private quote & direct card payment link?`,
       ].filter(Boolean).join('\n');

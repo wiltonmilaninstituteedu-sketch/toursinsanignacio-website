@@ -18,17 +18,18 @@ const shortHeroLabels: Record<string, string> = {
   'barton-creek-cave-butterfly-tour': 'Barton Creek & Butterflies ($145)',
   'xunantunich-maya-ruins-tour': 'Xunantunich & Cahal Pech ($145)',
   'belize-cave-tubing-zipline-tour': 'Cave Tubing & Zip Line ($170)',
-  'tikal-day-tour-from-san-ignacio': 'Tikal in Guatemala ($165)',
+  'tikal-day-tour-from-san-ignacio': 'Tikal in Guatemala ($200)',
   'belize-birding-tour-san-ignacio': 'Belize Birding Tour ($95)',
   'atm-cave-tour-belize': 'ATM Cave — Pre-Book ($160)',
   'crystal-cave-belize-tour': 'Crystal Cave Expedition ($135)',
   'san-ignacio-culture-chocolate-tour': 'San Ignacio Culture Day ($115)',
+  'maya-cooking-class-culture-belize': 'Maya Cooking & Culture ($125)',
   'pontoon-boat-river-tour-belize': 'Pontoon Boat River Tour ($135)',
   'horseback-riding-xunantunich-belize': 'Horseback Riding Tour ($115)',
   'mountain-pine-ridge-waterfalls-tour': 'Pine Ridge Waterfalls ($110)',
   '3-day-classic-cayo': '3-Day Belize Escape ($350)',
   '4-day-maya-caves-explorer': '4-Day Belize Explorer ($510)',
-  '5-day-ultimate-mainland-tikal': '5-Day Belize + Tikal ($675)',
+  '5-day-ultimate-mainland-tikal': '5-Day Belize + Tikal ($710)',
 };
 
 const heroDropdownOptions = [
@@ -62,12 +63,12 @@ const waDirect = buildWhatsAppUrl(
       <div class="wander-hero-scrim" aria-hidden="true"></div>
       <div class="container header-container">
         <div class="wander-hero-content">
-          <span class="wander-hero-kicker">San Ignacio, Belize · Private Mayan Ruins, Caves &amp; Jungle Tours · 15+ Years Experience</span>
+          <span class="wander-hero-kicker">San Ignacio, Belize · Private Mayan Ruins, Caves &amp; Culture Tours · 15+ Years Experience</span>
           <h1>
             Your Next Belize Adventure <span class="script-accent">Awaits</span>
           </h1>
           <p class="wander-hero-sub">
-            Skip the crowded tour buses. Explore ancient Mayan ruins, sacred caves, and jungle waterfalls with your own private local guide and A/C vehicle—priced like a regular group tour, with all park fees, authentic Belizean lunch, cold water, gear, and towels included.
+            Skip the crowded tour buses. Explore ancient Mayan ruins, sacred caves, and authentic Belizean culture with your own private local guide and A/C vehicle—priced like a regular group tour, with all park fees, authentic Belizean lunch, cold water, gear, and towels included.
           </p>
           <div style="display: flex; flex-wrap: wrap; gap: 0.85rem; margin-bottom: 1.5rem;">
             <a href="/tours/" class="btn btn-primary">Explore Our Private Tours &rarr;</a>
@@ -136,7 +137,7 @@ const waDirect = buildWhatsAppUrl(
           </p>
         </div>
         <a href="/tours/" style="font-weight: 800; font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--terracotta);">
-          Explore All 12 Tours &rarr;
+          Explore All 13 Tours &rarr;
         </a>
       </div>
 
@@ -189,8 +190,8 @@ const waDirect = buildWhatsAppUrl(
           <div class="stat-label">Years in Belize Tourism<br /><span style="font-size:0.75rem;opacity:0.8;">Family-Owned · Est. 2019</span></div>
         </div>
         <div>
-          <div class="stat-value">12+</div>
-          <div class="stat-label">Private Belize Tours &amp; Combos<br /><span style="font-size:0.75rem;opacity:0.8;">Mayan Ruins, Caves &amp; Tikal</span></div>
+          <div class="stat-value">13+</div>
+          <div class="stat-label">Private Belize Tours &amp; Combos<br /><span style="font-size:0.75rem;opacity:0.8;">Mayan Ruins, Caves &amp; Culture</span></div>
         </div>
         <div>
           <div class="stat-value">{SITE.tripAdvisorRating} ★</div>
@@ -211,7 +212,7 @@ const waDirect = buildWhatsAppUrl(
         <span class="eyebrow">Private Adventures Built Around You</span>
         <h2>Explore Belize Your Way</h2>
         <p style="font-size: 0.98rem; margin-bottom: 1.5rem;">
-          From climbing towering Mayan pyramids and floating through sparkling caves to swimming under hidden waterfalls and stepping right off your flight into a private A/C SUV—our licensed Belizean guides build every day around your pace, never a crowded bus schedule.
+          From climbing towering Mayan pyramids and floating through sparkling caves to hands-on Maya cooking classes and stepping right off your flight into a private A/C SUV—our licensed Belizean guides build every day around your pace, never a crowded bus schedule.
         </p>
         <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
           <a href="/tours/" class="btn btn-emerald">Explore Our Tours</a>
@@ -236,19 +237,19 @@ const waDirect = buildWhatsAppUrl(
           </div>
         </a>
 
-        <a href="/tours/#waterfalls" class="bento-tile">
-          <img src="/images/mountain-pine-ridge-rio-on-pools.webp" alt="Mountain Pine Ridge Waterfalls, Pontoon Boat and Horseback Riding Belize" decoding="async" />
+        <a href="/tours/#culture" class="bento-tile">
+          <img src="/images/maya-village-culture-day.webp" alt="Belize Culture Tours, Maya Cooking Classes, Chocolate Making and Village Life" decoding="async" />
           <div class="bento-tile-text">
-            <h3 class="bento-tile-title">Waterfalls &amp; Rivers</h3>
-            <span class="bento-tile-sub">Rio On Pools · Pontoon Boats</span>
+            <h3 class="bento-tile-title">Culture Tours</h3>
+            <span class="bento-tile-sub">Maya Cooking · Chocolate · Village Life</span>
           </div>
         </a>
 
         <a href="/belize-airport-transfers/" class="bento-tile">
-          <img src="/images/belize-birding-tour.webp" alt="Belize Birding, San Ignacio Culture Day and Private BZE Airport Transfers" decoding="async" />
+          <img src="/images/belize-birding-tour.webp" alt="Belize Birding, Waterfalls and Private BZE Airport Transfers" decoding="async" />
           <div class="bento-tile-text">
-            <h3 class="bento-tile-title">Birding, Culture &amp; Transfers</h3>
-            <span class="bento-tile-sub">Birding · Chocolate · $150 BZE Transfers</span>
+            <h3 class="bento-tile-title">Birding, Waterfalls &amp; Transfers</h3>
+            <span class="bento-tile-sub">Birding · Rio On Pools · $150 BZE Transfers</span>
           </div>
         </a>
       </div>
@@ -354,10 +355,10 @@ const waDirect = buildWhatsAppUrl(
   <section class="inline-lead-strip">
     <div class="container inline-lead-grid">
       <div>
-        <span class="eyebrow" style="margin-bottom: 0.3rem;">Free 6-Page Local Guide (PDF) + {SITE.promoSavings} Credit</span>
+        <span class="eyebrow" style="margin-bottom: 0.3rem;">Free 6-Page Local Guide (PDF) + Exclusive Direct Discount</span>
         <h3 style="margin: 0 0 0.25rem; font-size: 1.45rem;">Download Our Free 2026 Belize Adventure Planning Guide</h3>
         <p style="margin: 0; font-size: 0.92rem; color: var(--ink-600);">
-          Get our local family&rsquo;s 3–5 day San Ignacio itineraries, ATM Cave &amp; Tikal border cheat sheets, BZE Airport transfer tips &amp; an instant <code>{SITE.promoCode}</code> savings voucher.
+          Get our local family&rsquo;s 3–5 day San Ignacio itineraries, ATM Cave &amp; Tikal border cheat sheets, BZE Airport transfer tips &amp; unlock a direct discount with code <code>{SITE.promoCode}</code>.
         </p>
       </div>
       <div>
@@ -435,7 +436,7 @@ const waDirect = buildWhatsAppUrl(
         } catch (_) {}
       }
       if (pdfMsg) {
-        pdfMsg.innerHTML = `Your PDF download has started! (<a href="/downloads/San-Ignacio-Belize-Insider-Trip-Planner-CMATours.pdf" download style="text-decoration:underline;">Open PDF now</a>) · Use code ${promoCode} for $25–$50 off!`;
+        pdfMsg.innerHTML = `Your PDF download has started! (<a href="/downloads/San-Ignacio-Belize-Insider-Trip-Planner-CMATours.pdf" download style="text-decoration:underline;">Open PDF now</a>) · Mention code <strong>${promoCode}</strong> when booking to unlock your direct discount!`;
         pdfMsg.style.display = 'block';
       }
       const a = document.createElement('a');

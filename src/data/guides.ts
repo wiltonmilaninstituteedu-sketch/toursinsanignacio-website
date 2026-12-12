@@ -102,7 +102,7 @@ export const TRAVEL_GUIDES: TravelGuide[] = [
     title: "Tikal Day Trip from San Ignacio, Belize: Border Crossing Steps, Fees & Insider Tips",
     metaTitle: "Tikal Day Trip from San Ignacio: 2026 Border Guide",
     metaDescription:
-      "Step-by-step guide to visiting Tikal National Park in Guatemala on a $165 private day tour from San Ignacio—passports, $20 exit fee, timing & what to pack.",
+      "Step-by-step guide to visiting Tikal National Park in Guatemala on a $200 private day tour from San Ignacio—passports, $20 exit fee, timing & what to pack.",
     category: "Maya Ruins & Cross-Border",
     readTime: "5 min read",
     publishedDate: "2026-02-04",
@@ -112,7 +112,7 @@ export const TRAVEL_GUIDES: TravelGuide[] = [
     excerpt:
       "San Ignacio sits just 20 minutes from the Guatemala border—making UNESCO World Heritage Tikal an easy, unforgettable day trip when you know how the crossing works.",
     relatedTourSlug: "tikal-day-tour-from-san-ignacio",
-    relatedTourLabel: "View Private Tikal Day Tour (From $165)",
+    relatedTourLabel: "View Private Tikal Day Tour (From $200)",
     sections: [
       {
         heading: "How the Belize–Guatemala Border Crossing Works",
@@ -123,7 +123,7 @@ export const TRAVEL_GUIDES: TravelGuide[] = [
       {
         heading: "Why Go Private Instead of a Shared Tour Bus?",
         paragraphs: [
-          "Shared Tikal buses often wait 45+ minutes at the border for 18 passengers to clear customs, then rush through the ruins in midday heat. With CMATours, our 100% private Tikal day trip starts at $165 USD/person (vs. $245+ private elsewhere)—with Tikal entrance tickets, hot sit-down lunch, cold bottled water, and personal border escort all included.",
+          "Shared Tikal buses often wait 45+ minutes at the border for 18 passengers to clear customs, then rush through the ruins in midday heat. With CMATours, our 100% private Tikal day trip starts at $200 USD/person (vs. $265+ private elsewhere)—with Tikal entrance tickets, hot sit-down lunch, cold bottled water, and personal border escort all included.",
         ],
       },
       {
@@ -198,7 +198,7 @@ export const TRAVEL_GUIDES: TravelGuide[] = [
       {
         heading: "4–5 Days in San Ignacio (Add ATM Cave, Cave Tubing & UNESCO Tikal)",
         paragraphs: [
-          "Adding 1–2 extra nights lets you experience BOTH Caracol and ATM Cave without rushing, plus Cave Tubing & Zip Lining ($170/pp), Dawn Birding ($95/pp), or our private cross-border day trip to Tikal National Park ($165/pp) before heading south to Dangriga, Hopkins, or Placencia.",
+          "Adding 1–2 extra nights lets you experience BOTH Caracol and ATM Cave without rushing, plus Cave Tubing & Zip Lining ($170/pp), Dawn Birding ($95/pp), or our private cross-border day trip to Tikal National Park ($200/pp) before heading south to Dangriga, Hopkins, or Placencia.",
         ],
       },
     ],
@@ -397,7 +397,7 @@ export const TRAVEL_GUIDES: TravelGuide[] = [
           "2. Barton Creek Cave Canoeing & Green Hills Butterfly Ranch ($145/pp package · $115 cave solo): Peaceful subterranean canoeing, optional creek swim break & Blue Morpho butterflies.",
           "3. Maya Day — Xunantunich & Cahal Pech ($145/pp package): Hand-cranked river ferry to 130-ft El Castillo + shaded hilltop royal palaces.",
           "4. Cave Tubing & Rainforest Zip Lining ($170/pp full day · $125 tubing solo): Canopy ziplining + private river cave floating.",
-          "5. Tikal National Park Day Tour in Guatemala ($165/pp): UNESCO World Heritage pyramids just 20 minutes from the border.",
+          "5. Tikal National Park Day Tour in Guatemala ($200/pp): UNESCO World Heritage pyramids just 20 minutes from the border.",
           "6. Dawn Belize Birding ($95/pp) & Pre-Booked ATM Cave ($160/pp): World-class toucans/trogons and National Geographic's #1 sacred cave.",
         ],
       },

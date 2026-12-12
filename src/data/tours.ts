@@ -21,7 +21,7 @@ export interface TourItem {
   slug: string;
   name: string;
   shortTitle: string;
-  category: "Maya Ruins" | "Caving & Underworld" | "Waterfalls & Adventure" | "Birding & Culture";
+  category: "Maya Ruins" | "Caving & Underworld" | "Waterfalls & Adventure" | "Culture & Birding";
   mostBookedRank?: number;
   isSemiPrivate?: boolean;
   privacyBadge: string;
@@ -37,6 +37,7 @@ export interface TourItem {
   pickupArea: string;
   heroImage: string;
   galleryImages: string[];
+  moreImages?: { src: string; alt: string }[];
   imageAlt: string;
   metaTitle: string;
   metaDescription: string;
@@ -52,13 +53,13 @@ export interface TourItem {
   cardPaymentUrl?: string;
 }
 
-// Ordered strictly by owner's Most-Booked priority (1–6) followed by all remaining inland tours (12 dedicated pages).
-// Prices verified 100% against owner's submitted sheet:
+// Ordered strictly by owner's Most-Booked priority (1–6) followed by all remaining inland tours (13 dedicated pages).
+// Prices verified against owner's submitted sheet:
 // 1. Caracol + Rio Frio Cave & Rio On Pools: From $145/pp
 // 2. Barton Creek & Green Hills Butterfly Package: From $145/pp (Barton Creek solo: From $115/pp)
 // 3. Xunantunich & Cahal Pech ("Maya Day"): From $145/pp (Xunantunich solo: $95 · Cahal Pech solo: $90)
 // 4. Cave Tubing & Zip Lining (Full Day): From $170/pp (Cave Tubing solo: $125 · Zip Line +$45 · Belize Zoo +$45)
-// 5. Tikal in Guatemala: From $165/pp
+// 5. Tikal in Guatemala: From $200/pp
 // 6. Birding Tour: From $95/pp (depends on locations & hours)
 // 7. ATM Cave: From $160/pp (Private transport + max-6 pre-booked cave group · 50% refund cancellation)
 // 8. Crystal Cave: From $135/pp
@@ -420,14 +421,14 @@ export const FLAGSHIP_TOURS: TourItem[] = [
     privacyNote:
       "Seamless 100% private cross-border excursion from San Ignacio to UNESCO World Heritage Tikal—personal border escort, private transport, licensed Tikal guide, park tickets & lunch included.",
     cancellationNote: "Free cancellation or rescheduling up to 72 hours before departure (cross-border coordination). 30% card deposit or full payment.",
-    startingPriceUsd: 165,
-    otaTypicalUsd: 245,
+    startingPriceUsd: 200,
+    otaTypicalUsd: 265,
     priceTiers: [
-      { label: "Standard Private Rate (2–4 Guests)", guests: "2–4", perPersonFrom: 165, note: "Includes Tikal entrance ticket, private border escort, lunch & water" },
-      { label: "Private Groups (5+ Guests)", guests: "5+", perPersonFrom: 165, note: "Custom private group discounts available on request" },
+      { label: "Standard Private Rate (2–4 Guests)", guests: "2–4", perPersonFrom: 200, note: "Includes Tikal entrance ticket, private border escort, lunch & water" },
+      { label: "Private Groups (5+ Guests)", guests: "5+", perPersonFrom: 200, note: "Custom private group discounts available on request" },
     ],
     duration: "9–10 Hrs (Full Day)",
-    departureTime: "6:30 AM – 7:00 AM",
+    departureTime: "6:30–7:00 AM",
     difficulty: "Moderate",
     pickupArea: "San Ignacio / Santa Elena (20 min from Guatemala border)",
     heroImage: "/images/tikal-guatemala-day-tour.webp",
@@ -439,14 +440,14 @@ export const FLAGSHIP_TOURS: TourItem[] = [
     imageAlt: "Towering ancient Maya pyramids of Tikal National Park visited on a private day tour from San Ignacio Belize",
     metaTitle: "Private Tikal Day Tour from San Ignacio Belize | CMATours",
     metaDescription:
-      "Visit UNESCO Tikal National Park in Guatemala on a stress-free 100% private day trip from San Ignacio. Park fees, lunch & border escort included. From $165.",
+      "Visit UNESCO Tikal National Park in Guatemala on a stress-free 100% private day trip from San Ignacio. Park fees, lunch & border escort included. From $200.",
     tagline: "Stand above the Petén jungle canopy atop 200-foot Temple IV at UNESCO World Heritage Tikal—just 2 hours from San Ignacio with personal border escort.",
     overview: [
       "Staying in San Ignacio puts you just 20 minutes from the Belize–Guatemala western border—making a day trip to Tikal National Park one of Central America's greatest bucket-list experiences. Towering above emerald rainforest filled with spider monkeys, howler monkeys, and toucans, Tikal's Great Plaza and Temple IV are truly awe-inspiring.",
-      "CMATours removes every bit of border stress: we escort you personally through Belize departure and Guatemala entry, pair you with a dedicated private AC vehicle and licensed Tikal guide, include park entrance tickets, sit-down lunch, and cold bottled water, and return you smoothly to your San Ignacio hotel.",
+      "CMATours removes every bit of border stress: we escort you personally through Belize departure and Guatemala entry, pair you with a dedicated private A/C vehicle and licensed Tikal guide, include park entrance tickets, sit-down lunch, and cold bottled water, and return you smoothly to your San Ignacio hotel.",
     ],
     highlights: [
-      "100% private cross-border tour starting at $165/pp (vs. $245+ on big booking sites)",
+      "100% private cross-border tour starting at $200/pp (vs. $265+ on big booking sites)",
       "Personal step-by-step escort through the Belize–Guatemala border",
       "Climb Temple IV for the iconic panoramic canopy view featured in Star Wars",
       "Explore the Great Plaza (Temples I & II), Mundo Perdido, and Temple V",
@@ -497,7 +498,7 @@ export const FLAGSHIP_TOURS: TourItem[] = [
     slug: "belize-birding-tour-san-ignacio",
     name: "Private Belize Birding Expedition (Custom Locations & Hours)",
     shortTitle: "Belize Birding Tour",
-    category: "Birding & Culture",
+    category: "Culture & Birding",
     mostBookedRank: 6,
     privacyBadge: "100% Private · #6 Most Booked",
     privacyNote:
@@ -719,7 +720,7 @@ export const FLAGSHIP_TOURS: TourItem[] = [
     slug: "san-ignacio-culture-chocolate-tour",
     name: "Private 'San Ignacio Day': Iguana Exhibit, Farmers Market, Maya Chocolate & Culture",
     shortTitle: "San Ignacio Day (Culture & Chocolate)",
-    category: "Birding & Culture",
+    category: "Culture & Birding",
     privacyBadge: "100% Private Local Immersion",
     privacyNote: "100% private cultural day in the heart of San Ignacio—all entrance fees, chocolate workshop, authentic Belizean lunch & bottled water included.",
     cancellationNote: "Free cancellation or rescheduling up to 48 hours before departure.",
@@ -979,7 +980,162 @@ export const FLAGSHIP_TOURS: TourItem[] = [
       },
     ],
   },
+  {
+    slug: "maya-cooking-class-culture-belize",
+    name: "Private Maya Cooking Class & Village Culture Experience",
+    shortTitle: "Maya Cooking Class & Culture",
+    category: "Culture & Birding",
+    privacyBadge: "100% Private Cultural Immersion",
+    privacyNote: "100% private hands-on Maya culinary & village heritage tour—all ingredients, cooking workshop, stone-ground cacao chocolate, family feast & bottled water included.",
+    cancellationNote: "Free cancellation or rescheduling up to 48 hours before departure.",
+    startingPriceUsd: 125,
+    soloNote: "Can be paired with Xunantunich Ruins ($175 combo) or Cahal Pech",
+    otaTypicalUsd: 165,
+    priceTiers: [
+      { label: "Standard Private Rate (2–4 Guests)", guests: "2–4", perPersonFrom: 125, note: "Includes hands-on Maya cooking class, chocolate making, ingredients & feast" },
+      { label: "Cooking Class + Xunantunich Combo", guests: "2+", perPersonFrom: 175, note: "Full-day private Mayan ruins + traditional Maya cooking experience" },
+    ],
+    duration: "4–5 Hours (Half Day)",
+    departureTime: "8:30 AM or 1:00 PM",
+    difficulty: "Easy",
+    pickupArea: "San Ignacio / Santa Elena",
+    heroImage: "/images/maya-village-culture-day.webp",
+    galleryImages: [
+      "/images/maya-village-culture-day.webp",
+      "/images/san-ignacio-chocolate-culture.webp",
+      "/images/about-belize-culture.webp",
+    ],
+    imageAlt: "Hands-on private Maya cooking class and Belizean village cultural experience in San Ignacio",
+    metaTitle: "Private Maya Cooking Class & Culture Tour Belize | CMATours",
+    metaDescription:
+      "Cook handmade corn tortillas on a clay comal, grind Maya chocolate & learn traditional Belizean recipes on a private San Ignacio cultural tour. From $125.",
+    tagline: "Step inside a welcoming Maya family kitchen in Cayo—grind corn by hand, press fresh tortillas on a wood-fired comal, craft chocolate, and share an unforgettable Belizean feast.",
+    overview: [
+      "Want to go deeper than sightseeing and truly connect with the living Maya heritage of Belize? Our 100% private Maya Cooking Class & Village Culture Experience invites you into a warm local Cayo kitchen where traditional recipes have been passed down for generations.",
+      "Guided by local Belizean hosts, you'll harvest or prep fresh local ingredients, grind nixtamalized corn and organic cacao by hand on a volcanic stone metate, press handmade tortillas over a sizzling clay comal, and prepare classic Belizean Maya dishes seasoned with local recado spices—before sitting down together to enjoy the delicious meal you created.",
+    ],
+    highlights: [
+      "100% private hands-on Maya cooking workshop hosted by warm local Belizean families",
+      "Make handmade corn tortillas from scratch over a traditional wood-fired clay comal",
+      "Roast and stone-grind organic Belizean cacao into rich, traditional Maya chocolate",
+      "Learn authentic recado spices, Belizean stews, and family kitchen traditions",
+      "Optional pairing with Xunantunich Mayan Ruins ($175) or San Ignacio Farmers Market",
+    ],
+    itinerary: [
+      { time: "8:30 AM", title: "Private Pickup & Local Market Ingredients", detail: "Meet your guide in San Ignacio and head out toward a traditional Maya village in Cayo District." },
+      { time: "9:15 AM", title: "Hands-On Maya Cooking & Tortilla Making", detail: "Prep fresh local herbs, grind corn and recado spices, and press handmade tortillas over a warm clay comal." },
+      { time: "10:45 AM", title: "Stone-Ground Maya Chocolate Making", detail: "Roast, peel, and grind organic Belizean cacao beans on a traditional stone metate." },
+      { time: "11:45 AM", title: "Traditional Maya Family Feast & Return", detail: "Sit down to enjoy the authentic Belizean meal you cooked together before relaxing on your private drive back to your hotel." },
+    ],
+    included: [
+      "100% private A/C round-trip transport & licensed local Belizean guide",
+      "All fresh market ingredients, cooking workshop & Maya chocolate demonstration",
+      "Authentic Maya family feast lunch & cold bottled water",
+    ],
+    notIncluded: ["Guide & host gratuities (optional)"],
+    whatToBring: ["Comfortable casual clothes, camera, curiosity, and an appetite!"],
+    faqs: [
+      {
+        question: "Can dietary restrictions (vegetarian, gluten-free, dairy-free) be accommodated?",
+        answer: "Yes! Traditional Maya cooking is naturally corn-based and gluten-free, and because your tour is 100% private, our local hosts happily tailor vegetarian, dairy-free, or mild-spice menus with advance notice.",
+      },
+      {
+        question: "Can we combine the Maya Cooking Class with Xunantunich Mayan Ruins?",
+        answer: "Absolutely! Pairing Xunantunich Mayan Ruins in the morning with a hands-on Maya cooking & chocolate lunch is one of our favorite full-day private combos (starting at $175/person).",
+      },
+    ],
+    reviews: [
+      {
+        author: "Colin M.",
+        source: "TripAdvisor · 5.0★ Review",
+        rating: 5,
+        quote: "Guides are amazing, tours are first class, and their knowledge of Belizean culture, traditions, wildlife, and history is exceptional. 100% recommend booking directly with this team.",
+      },
+    ],
+  },
 ];
+
+// Authentic post-FAQ 4-photo highlight strips for every individual tour page
+export const TOUR_EXTRA_PHOTOS: Record<string, { src: string; alt: string }[]> = {
+  "caracol-maya-ruins-tour": [
+    { src: "/images/caracol-caana-temple.webp", alt: "Climbing Caana sky palace temple at Caracol Mayan Ruins Belize" },
+    { src: "/images/tour-guests-maya-temple.webp", alt: "CMATours guests exploring ancient Mayan temples in Belize" },
+    { src: "/images/mountain-pine-ridge-rio-on-pools.webp", alt: "Swimming in Rio On Pools waterfalls after Caracol Mayan Ruins" },
+    { src: "/images/hero-river-valley-aerial.webp", alt: "Lush Cayo rainforest canopy and Mountain Pine Ridge valley" },
+  ],
+  "barton-creek-cave-butterfly-tour": [
+    { src: "/images/barton-creek-paddle.webp", alt: "Paddling silently by canoe inside Barton Creek Cave Belize" },
+    { src: "/images/green-hills-butterfly-ranch.webp", alt: "Vibrant Blue Morpho butterflies at Green Hills Butterfly Ranch" },
+    { src: "/images/barton-creek-cave-canoeing.webp", alt: "Limestone arches and calm river waters of Barton Creek Cave" },
+    { src: "/images/about-belize-culture.webp", alt: "Scenic Cayo countryside and Mennonite village route to Barton Creek" },
+  ],
+  "xunantunich-maya-ruins-tour": [
+    { src: "/images/xunantunich-stucco-frieze.webp", alt: "Intricate ancient Maya stucco frieze atop El Castillo at Xunantunich" },
+    { src: "/images/cahal-pech-maya-ruins.webp", alt: "Shaded royal limestone courtyards at Cahal Pech Mayan Ruins" },
+    { src: "/images/tour-guests-maya-temple.webp", alt: "Private CMATours guests standing before ancient Belize temples" },
+    { src: "/images/xunantunich-maya-ruins.webp", alt: "Panoramic view of El Castillo temple at Xunantunich Belize" },
+  ],
+  "belize-cave-tubing-zipline-tour": [
+    { src: "/images/ziplining-belize-rainforest.webp", alt: "Soaring over lush jungle canopy on Belize rainforest ziplines" },
+    { src: "/images/cave-tubing-river-group.webp", alt: "Private family cave tubing along the Caves Branch River" },
+    { src: "/images/cave-tubing-nohoch-cheen.webp", alt: "Floating beneath cathedral limestone arches at Nohoch Che'en" },
+    { src: "/images/belize-zoo-wildlife.webp", alt: "Optional $45 Belize Zoo wildlife stop paired with Cave Tubing" },
+  ],
+  "tikal-day-tour-from-san-ignacio": [
+    { src: "/images/tikal-temple-pyramids.webp", alt: "Towering Mayan pyramids rising above the Petén rainforest at Tikal" },
+    { src: "/images/tikal-guatemala-day-tour.webp", alt: "Grand Plaza and Temple I on a private Tikal day trip from San Ignacio" },
+    { src: "/images/tour-guests-maya-temple.webp", alt: "Private CMATours guests exploring ancient Mayan temples" },
+    { src: "/images/belize-birding-tour.webp", alt: "Tropical toucans and wildlife spotted along Tikal rainforest trails" },
+  ],
+  "belize-birding-tour-san-ignacio": [
+    { src: "/images/roseate-spoonbill-belize-birds.webp", alt: "Roseate Spoonbill and wading birds photographed on a Belize birding tour" },
+    { src: "/images/belize-birding-tour.webp", alt: "Spotting tropical birds with Agusto Ixtecoc in Cayo District Belize" },
+    { src: "/images/hero-san-ignacio-belize-jungle.webp", alt: "Lush Cayo rainforest river corridor rich in Belize birdlife" },
+    { src: "/images/cahal-pech-maya-ruins.webp", alt: "Forest-edge birding trails around San Ignacio and Cahal Pech" },
+  ],
+  "atm-cave-tour-belize": [
+    { src: "/images/atm-cave-underworld.webp", alt: "Sacred crystalline chambers inside Actun Tunichil Muknal ATM Cave" },
+    { src: "/images/atm-cave-belize-tour.webp", alt: "Wading into the emerald river entrance of ATM Cave Belize" },
+    { src: "/images/jungle-cave-sinkhole.webp", alt: "Limestone rainforest cave formations of the Belizean Underworld" },
+    { src: "/images/hero-river-valley-aerial.webp", alt: "Tapir Mountain Nature Reserve jungle surrounding ATM Cave" },
+  ],
+  "crystal-cave-belize-tour": [
+    { src: "/images/crystal-cave-belize.webp", alt: "Sparkling stalactites and ancient Maya artifacts in Crystal Cave Belize" },
+    { src: "/images/blue-hole-inland-belize.webp", alt: "Cooling off in the turquoise waters of St. Herman's Inland Blue Hole" },
+    { src: "/images/jungle-cave-sinkhole.webp", alt: "Dramatic rainforest cave formations in Blue Hole National Park" },
+    { src: "/images/atm-cave-underworld.webp", alt: "Crystalline subterranean passages explored with local caving guides" },
+  ],
+  "san-ignacio-culture-chocolate-tour": [
+    { src: "/images/san-ignacio-chocolate-culture.webp", alt: "Stone-grinding organic Maya chocolate in San Ignacio Belize" },
+    { src: "/images/green-iguana-san-ignacio.webp", alt: "Meeting endangered Green Iguanas at the San Ignacio conservation project" },
+    { src: "/images/maya-village-culture-day.webp", alt: "Authentic Belizean village culture and heritage in Cayo District" },
+    { src: "/images/cahal-pech-maya-ruins.webp", alt: "Exploring hilltop Cahal Pech Mayan Ruins right above San Ignacio" },
+  ],
+  "pontoon-boat-river-tour-belize": [
+    { src: "/images/pontoon-boat-river-tour.webp", alt: "Cruising emerald jungle cliffs on a private Vaca Lake pontoon boat" },
+    { src: "/images/mountain-pine-ridge-rio-on-pools.webp", alt: "Refreshing freshwater jungle waterfalls in Cayo District Belize" },
+    { src: "/images/hero-river-valley-aerial.webp", alt: "Scenic Macal River valley winding through pristine Belize rainforest" },
+    { src: "/images/belize-birding-tour.webp", alt: "Tropical birds and wildlife along the quiet banks of Vaca Lake" },
+  ],
+  "horseback-riding-xunantunich-belize": [
+    { src: "/images/horseback-riding-cayo.webp", alt: "Gentle Belizean trail horses riding toward Xunantunich Mayan Ruins" },
+    { src: "/images/xunantunich-maya-ruins.webp", alt: "Arriving at majestic El Castillo temple at Xunantunich Belize" },
+    { src: "/images/xunantunich-stucco-frieze.webp", alt: "Carved ancient Maya glyphs and frieze at Xunantunich" },
+    { src: "/images/hero-san-ignacio-belize-jungle.webp", alt: "Shaded Mopan River valley trails outside San Ignacio Belize" },
+  ],
+  "mountain-pine-ridge-waterfalls-tour": [
+    { src: "/images/mountain-pine-ridge-rio-on-pools.webp", alt: "Natural granite rock pools and cascades at Rio On Pools Belize" },
+    { src: "/images/blue-hole-inland-belize.webp", alt: "Crystal-clear jungle swimming holes across Cayo District" },
+    { src: "/images/hero-river-valley-aerial.webp", alt: "Panoramic aerial view of Mountain Pine Ridge canyons and rivers" },
+    { src: "/images/caracol-maya-ruins-belize.webp", alt: "Lush Chiquibul and Pine Ridge forest reserve landscapes" },
+  ],
+  "maya-cooking-class-culture-belize": [
+    { src: "/images/maya-village-culture-day.webp", alt: "Traditional Maya village hospitality and heritage in San Ignacio Belize" },
+    { src: "/images/san-ignacio-chocolate-culture.webp", alt: "Crafting stone-ground organic Maya chocolate from scratch" },
+    { src: "/images/about-belize-culture.webp", alt: "Local Belizean family guides sharing authentic Cayo traditions" },
+    { src: "/images/xunantunich-maya-ruins.webp", alt: "Optional Xunantunich Mayan Ruins pairing with your Maya cooking day" },
+  ],
+};
 
 // Belize Zoo is strictly a +$45/pp Add-On paired with Cave Tubing or Private Transfers (never sold standalone).
 export const BELIZE_ZOO_ADDON = {

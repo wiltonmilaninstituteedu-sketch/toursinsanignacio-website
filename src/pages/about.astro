@@ -85,20 +85,39 @@ const galleryItems = [
 
       <!-- Extended Licensed Guide & ATM Specialist Roster -->
       <div class="section-header centered" style="margin-top: 3.5rem;">
-        <span class="eyebrow">Our Full Licensed Guide Team</span>
-        <h2>Meet Our Dedicated Cayo &amp; ATM Cave Specialist Guides</h2>
+        <span class="eyebrow">Our Full Licensed Belizean Team</span>
+        <h2>Meet Our Guides</h2>
         <p class="lead">
           Every guide on our roster is BTB-licensed, deeply rooted in Belizean culture and archaeology, and trained for safe, personal private adventures.
         </p>
       </div>
       <div class="grid-3">
         {EXTENDED_GUIDES.map((g) => (
-          <div class="value-box">
-            <span class="eyebrow" style="font-size: 0.7rem; margin-bottom: 0.25rem;">{g.specialty}</span>
-            <h3 style="margin-bottom: 0.25rem;">{g.name}</h3>
-            <p style="font-size: 0.84rem; font-weight: 700; color: var(--emerald-800); margin-bottom: 0.55rem;">{g.role}</p>
-            <p style="margin: 0; font-size: 0.91rem;">{g.bio}</p>
-          </div>
+          <article class="card">
+            {g.image ? (
+              <div class="card-media" style="aspect-ratio: 4 / 3;">
+                <img src={g.image} alt={`${g.name} — ${g.role}`} decoding="async" />
+              </div>
+            ) : (
+              <div
+                style="aspect-ratio: 4 / 3; background: linear-gradient(145deg, var(--emerald-900) 0%, var(--emerald-700) 100%); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.55rem; color: #ffffff; text-align: center; padding: 1.25rem;"
+                aria-label={`${g.name} guide portrait coming soon`}
+              >
+                <div style="width: 68px; height: 68px; border-radius: 999px; background: rgba(255,255,255,0.14); border: 2px solid rgba(244,183,131,0.75); display: flex; align-items: center; justify-content: center; font-family: var(--font-display); font-size: 1.45rem; font-weight: 700; color: #f4b783;">
+                  {g.initials}
+                </div>
+                <span style="font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 700; color: rgba(255,255,255,0.82);">
+                  Licensed Belizean Guide · Photo Coming Soon
+                </span>
+              </div>
+            )}
+            <div class="card-body">
+              <span class="eyebrow" style="font-size: 0.7rem; margin-bottom: 0.25rem;">{g.specialty}</span>
+              <h3 class="card-title">{g.name}</h3>
+              <p style="font-size: 0.84rem; font-weight: 700; color: var(--emerald-800); margin-bottom: 0.55rem;">{g.role}</p>
+              <p class="card-excerpt" style="margin-bottom: 0;">{g.bio}</p>
+            </div>
+          </article>
         ))}
       </div>
     </div>

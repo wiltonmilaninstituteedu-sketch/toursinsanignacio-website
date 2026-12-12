@@ -130,7 +130,7 @@ const bookingOptions = [
 
       <div class="form-group">
         <label class="form-label" for="bk-promo">Direct Savings Code (Optional)</label>
-        <input type="text" id="bk-promo" class="form-control" placeholder="Try DIRECTBELIZE for $25–$50 bundle credit" />
+        <input type="text" id="bk-promo" class="form-control" placeholder="Enter DIRECTBELIZE to unlock a direct discount" />
       </div>
 
       <div class="estimate-box">
@@ -208,26 +208,27 @@ const bookingOptions = [
       }
 
       const promoValid = (promoInput?.value || '').trim().toUpperCase() === siteConfig.promoCode;
-      const credit = promoValid && !isTransfer ? (guests >= 4 ? 50 : 25) : 0;
 
-      return { opt, guests, isTransfer, unitRate, total: Math.max(0, total - credit), promoValid, credit };
+      return { opt, guests, isTransfer, unitRate, total, promoValid };
     }
 
     function updateEstimate() {
       const s = getCurrentSelection();
       if (s.isTransfer) {
-        rateBadge.textContent = 'Private A/C Vehicle';
+        rateBadge.textContent = s.promoValid ? '✓ DIRECTBELIZE Unlocked' : 'Private A/C Vehicle';
         priceDisplay.textContent = `$${s.total} USD flat`;
         totalDisplay.textContent = s.guests <= 4
           ? `1–4 guests (+$${s.opt.extraPax}/extra)`
           : `${s.guests} guests total`;
         policyNote.textContent = 'Optional Belize Zoo stop along the way for +$45 USD/person (all fees included). Free 48-hr cancellation.';
       } else {
-        rateBadge.textContent = s.opt.id === 'atm-cave-tour-belize' ? 'Private Transport · Max-6 Cave' : '100% Private Tour';
+        rateBadge.textContent = s.promoValid
+          ? '✓ DIRECTBELIZE Unlocked'
+          : (s.opt.id === 'atm-cave-tour-belize' ? 'Private Transport · Max-6 Cave' : '100% Private Tour');
         priceDisplay.textContent = `From $${s.unitRate} USD/pp`;
         totalDisplay.textContent = s.guests >= 7
           ? `Custom 7+ rate · From $${s.total}`
-          : `Est. $${s.total} (${s.guests} guests)${s.credit ? ` · -$${s.credit}` : ''}`;
+          : `Est. $${s.total} (${s.guests} guests)${s.promoValid ? ' · Discount unlocked!' : ''}`;
         policyNote.textContent = s.opt.id === 'atm-cave-tour-belize'
           ? `ATM Cave requires advance pre-booking (100% private transport + max-6 cave group) with a 50% refund upon cancellation. All fees, lunch, gear & towels included.`
           : `Prices start at $${s.opt.baseFrom}/person (group & combo rates vary). Includes park entrance fees, Belizean lunch, cold bottled water & gear/towels. Free 48-hr cancel (72 hrs Tikal).`;
@@ -245,7 +246,7 @@ const bookingOptions = [
         `• Pickup: ${pickupSel?.value || 'San Ignacio'}`,
         `• Name: ${nameInput?.value || 'Guest'}`,
         `• Email: ${emailInput?.value || 'Not provided'}`,
-        s.promoValid ? `• Savings Code Applied: ${siteConfig.promoCode} (-$${s.credit} bundle credit)` : '',
+        s.promoValid ? `• Direct Discount Code Applied: ${siteConfig.promoCode} (please apply my exclusive direct discount!)` : '',
         `• Estimated Starting Total: From $${s.total} USD`,
       ].filter(Boolean).join('\n');
     }
