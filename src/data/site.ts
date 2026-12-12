@@ -9,6 +9,7 @@ export const SITE = {
   name: 'Classic Maya Adventure Tours',
   shortName: 'CMATours',
   logoImage: '/images/cmatours-logo.png',
+  faviconImage: '/images/favicon-cmatours.png',
   btbBadgeImage: '/images/btb-gold-standard.png',
   footerDescription:
     'Family-owned San Ignacio tour operator with 15+ years in Belize tourism. 100% private Mayan ruins, caves & countrywide transfers—priced like regular group tours.',

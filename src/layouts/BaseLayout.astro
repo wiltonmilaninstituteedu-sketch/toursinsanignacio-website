@@ -96,7 +96,9 @@ const quickWaHref = buildWhatsAppUrl(
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalUrl} />
-    <link rel="icon" type="image/png" href={SITE.logoImage} />
+    <link rel="icon" type="image/png" sizes="192x192" href={SITE.faviconImage} />
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={`${SITE.name} (${SITE.shortName})`} />

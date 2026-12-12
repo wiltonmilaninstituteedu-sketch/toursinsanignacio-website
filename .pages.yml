@@ -645,7 +645,11 @@ content:
       - name: logoImage
         label: Header & Footer Logo Image
         type: image
-        description: 'Updates your logo in the top header, footer, and browser tab icon across every page.'
+        description: 'Updates your logo in the top header and footer across every page.'
+      - name: faviconImage
+        label: Browser Tab Icon (Favicon)
+        type: image
+        description: 'Square icon shown in browser tabs and Google Search results.'
       - name: showBrandText
         label: Show Brand Text Next to Logo (Turn OFF if your logo image already includes your business name)
         type: boolean
