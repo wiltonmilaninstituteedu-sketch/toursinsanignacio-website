@@ -590,29 +590,90 @@ content:
             type: text
 
   - name: settings
-    label: Site Settings & Payment Links
+    label: Header, Footer & Site Settings
     type: file
     path: src/cms/settings.json
     format: json
     fields:
-      - name: name
-        label: Business Name
-        type: string
+      - name: logoImage
+        label: Header & Footer Logo Image
+        type: image
+        description: 'Updates your logo in the top header, footer, and browser tab icon across every page.'
+      - name: btbBadgeImage
+        label: Footer BTB Gold Standard Badge Image
+        type: image
       - name: shortName
-        label: Short Brand Name
+        label: Header Brand Title (e.g., CMATours)
         type: string
+      - name: name
+        label: Full Business Name (Header Subtitle & Footer)
+        type: string
+      - name: footerDescription
+        label: Footer Short About Text
+        type: text
       - name: tagline
         label: Brand Tagline
         type: string
       - name: email
-        label: Display Reservations Email
+        label: Display Reservations Email (Header/Footer/Contact)
         type: string
       - name: phoneDisplay
         label: Display Phone & WhatsApp Number
         type: string
+      - name: phoneHref
+        label: Click-to-Call Link (e.g., tel:+5016738687)
+        type: string
       - name: whatsappNumber
         label: WhatsApp Digits Only (e.g., 5016738687)
         type: string
+      - name: address
+        label: Office Address (Shown in Footer, Contact Page & Google Schema)
+        type: object
+        fields:
+          - name: full
+            label: Full Address Line (Displayed in Footer & Contact Page)
+            type: string
+          - name: street
+            label: Street Address
+            type: string
+          - name: city
+            label: Town / City
+            type: string
+          - name: district
+            label: District
+            type: string
+          - name: country
+            label: Country
+            type: string
+          - name: mapsUrl
+            label: Google Maps Link
+            type: string
+      - name: hours
+        label: Office & Reservations Hours
+        type: object
+        fields:
+          - name: office
+            label: Office Hours
+            type: string
+          - name: reservations
+            label: WhatsApp / Reservations Hours
+            type: string
+      - name: socials
+        label: Social Media & TripAdvisor Links
+        type: object
+        fields:
+          - name: tripadvisor
+            label: TripAdvisor URL
+            type: string
+          - name: instagram
+            label: Instagram URL
+            type: string
+          - name: facebook
+            label: Facebook URL
+            type: string
+          - name: tiktok
+            label: TikTok URL
+            type: string
       - name: promoCode
         label: Direct Booking Discount Code
         type: string

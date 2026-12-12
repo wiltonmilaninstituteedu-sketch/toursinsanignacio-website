@@ -1,6 +1,9 @@
 {
   "name": "Classic Maya Adventure Tours",
   "shortName": "CMATours",
+  "logoImage": "/images/cmatours-logo.png",
+  "btbBadgeImage": "/images/btb-gold-standard.png",
+  "footerDescription": "Family-owned San Ignacio tour operator with 15+ years in Belize tourism. 100% private Mayan ruins, caves & countrywide transfers—priced like regular group tours.",
   "tagline": "Private Family-Guided Belize Tours from San Ignacio — Priced Like Regular Group Tours",
   "domain": "https://www.toursinsanignacio.com",
   "email": "bookings@toursinsanignacio.com",
