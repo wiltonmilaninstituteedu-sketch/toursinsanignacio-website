@@ -1,11 +1,10 @@
 {
-  "name": "Classic Maya Adventure Tours",
-  "shortName": "CMATours",
-  "logoImage": "/images/cmatours-logo.png",
+  "logoImage": "/images/gemini-generated-image-145ehp145ehp145e.png",
   "btbBadgeImage": "/images/btb-gold-standard.png",
+  "shortName": "CMATours",
+  "name": "Classic Maya Adventure Tours",
   "footerDescription": "Family-owned San Ignacio tour operator with 15+ years in Belize tourism. 100% private Mayan ruins, caves & countrywide transfers—priced like regular group tours.",
   "tagline": "Private Family-Guided Belize Tours from San Ignacio — Priced Like Regular Group Tours",
-  "domain": "https://www.toursinsanignacio.com",
   "email": "bookings@toursinsanignacio.com",
   "fallbackEmail": "cmatours.bz@gmail.com",
   "phoneDisplay": "+501 673-8687",
@@ -13,45 +12,38 @@
   "whatsappNumber": "5016738687",
   "address": {
     "label": "Main Office · Santa Elena / San Ignacio",
+    "full": "#83 George Price Highway, Santa Elena, Cayo, Belize",
     "street": "#83 George Price Highway",
     "city": "Santa Elena",
     "district": "Cayo District",
-    "country": "Belize",
-    "full": "#83 George Price Highway, Santa Elena, Cayo, Belize",
-    "lat": 17.1588,
-    "lng": -89.0696,
-    "pinCoords": "",
-    "mapsUrl": "",
-    "mapEmbedUrl": ""
+    "country": "Belize"
   },
   "secondAddress": {
     "label": "Mountain Pine Ridge Base · San Antonio Village",
     "full": "San Antonio Village, Mt. Pine Ridge Junction, Cayo, Belize",
-    "note": "Convenient gateway base right at the Mountain Pine Ridge junction for Caracol, waterfalls, and highland adventures.",
-    "pinCoords": "",
-    "mapsUrl": "",
-    "mapEmbedUrl": ""
+    "note": "Convenient gateway base right at the Mountain Pine Ridge junction for Caracol, waterfalls, and highland adventures."
   },
   "hours": {
     "office": "Mon–Sat: 8:00 AM – 5:00 PM (Belize / Central Time)",
     "reservations": "Daily: 7:00 AM – 9:00 PM (Fast WhatsApp & Email Replies)"
   },
-  "foundedYear": 2019,
-  "yearsExperience": "15+",
-  "tripAdvisorRating": "5.0",
-  "promoCode": "DIRECTBELIZE",
-  "promoSavings": "an Exclusive Direct Discount",
   "socials": {
     "tripadvisor": "https://www.tripadvisor.com/Attraction_Review-g291971-d20160306-Reviews-Classic_Maya_Adventure_Tours_CMATours-San_Ignacio_Cayo.html",
     "instagram": "https://www.instagram.com/cmatours.bz/",
     "facebook": "https://www.facebook.com/CmaTours.bz",
     "tiktok": "https://www.tiktok.com/@cmatours.bz"
   },
+  "promoCode": "DIRECTBELIZE",
+  "yearsExperience": "15+",
+  "tripAdvisorRating": "5.0",
   "integrations": {
-    "defaultCardPaymentUrl": "",
-    "web3formsAccessKey": "",
-    "formspreeEndpoint": "",
     "googleReviewUrl": "https://www.google.com/maps/search/?api=1&query=Classic+Maya+Adventure+Tours+83+George+Price+Highway+Santa+Elena+Belize"
+  },
+  "belizeZooAddon": {
+    "name": "The Belize Zoo Wildlife Stop (Add-On Only)",
+    "priceUsdPerPerson": 45,
+    "image": "/images/belize-zoo-wildlife.webp",
+    "summary": "Meet rescued native jaguars, tapirs, spider monkeys, and toucans at 'The Best Little Zoo in the World.' Offered exclusively as a $45 USD/person add-on paired with either our Cave Tubing tour or your private BZE Airport / Water Taxi transfer (all entrance fees included!)."
   },
   "universalInclusions": [
     "All national park & Mayan ruins entrance fees included",
@@ -66,11 +58,5 @@
     "atmCancel": "ATM Cave requires advance pre-booking and carries a 50% refund upon cancellation, as certified ATM cave guides and daily permits are paid upfront once reserved.",
     "weatherGuarantee": "100% Weather & Cave-Closure Guarantee: If Belize's Institute of Archaeology closes a cave for high water, you choose a free reschedule, tour swap, or full refund.",
     "privateRule": "Every CMATours excursion is 100% private (your own air-conditioned vehicle and dedicated licensed local guide) — except ATM Cave, where your round-trip hotel transportation stays 100% private and you join a small pre-booked cave group capped at 6 guests at the trailhead per park regulations."
-  },
-  "belizeZooAddon": {
-    "name": "The Belize Zoo Wildlife Stop (Add-On Only)",
-    "priceUsdPerPerson": 45,
-    "image": "/images/belize-zoo-wildlife.webp",
-    "summary": "Meet rescued native jaguars, tapirs, spider monkeys, and toucans at 'The Best Little Zoo in the World.' Offered exclusively as a $45 USD/person add-on paired with either our Cave Tubing tour or your private BZE Airport / Water Taxi transfer (all entrance fees included!)."
   }
 }
