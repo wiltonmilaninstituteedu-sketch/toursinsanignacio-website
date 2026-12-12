@@ -646,9 +646,18 @@ content:
         label: Header & Footer Logo Image
         type: image
         description: 'Updates your logo in the top header, footer, and browser tab icon across every page.'
+      - name: showBrandText
+        label: Show Brand Text Next to Logo (Turn OFF if your logo image already includes your business name)
+        type: boolean
+        default: false
       - name: btbBadgeImage
         label: Footer BTB Gold Standard Badge Image
         type: image
+      - name: domain
+        label: Website Domain URL (Do not remove — used for Google SEO & sitemap)
+        type: string
+        default: 'https://www.toursinsanignacio.com'
+        required: true
       - name: shortName
         label: Header Brand Title (e.g., CMATours)
         type: string

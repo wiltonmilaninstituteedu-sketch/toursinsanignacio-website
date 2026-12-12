@@ -3,11 +3,113 @@ import teamData from '../cms/team.json';
 import reviewsData from '../cms/reviews.json';
 import pageHeadersData from '../cms/page-headers.json';
 
-export const SITE = settingsData;
-export const PAGE_HEADERS = pageHeadersData;
-export const FOUNDERS = teamData.founders;
-export const EXTENDED_GUIDES = teamData.extendedGuides;
-export const VERIFIED_REVIEWS = reviewsData;
+const rawSettings = (settingsData || {}) as Record<string, any>;
+
+export const SITE = {
+  name: 'Classic Maya Adventure Tours',
+  shortName: 'CMATours',
+  logoImage: '/images/cmatours-logo.png',
+  btbBadgeImage: '/images/btb-gold-standard.png',
+  footerDescription:
+    'Family-owned San Ignacio tour operator with 15+ years in Belize tourism. 100% private Mayan ruins, caves & countrywide transfers—priced like regular group tours.',
+  tagline: 'Private Family-Guided Belize Tours from San Ignacio — Priced Like Regular Group Tours',
+  domain: 'https://www.toursinsanignacio.com',
+  email: 'bookings@toursinsanignacio.com',
+  fallbackEmail: 'cmatours.bz@gmail.com',
+  phoneDisplay: '+501 673-8687',
+  phoneHref: 'tel:+5016738687',
+  whatsappNumber: '5016738687',
+  foundedYear: 2019,
+  yearsExperience: '15+',
+  tripAdvisorRating: '5.0',
+  promoCode: 'DIRECTBELIZE',
+  promoSavings: 'an Exclusive Direct Discount',
+  ...rawSettings,
+  address: {
+    label: 'Main Office · Santa Elena / San Ignacio',
+    street: '#83 George Price Highway',
+    city: 'Santa Elena',
+    district: 'Cayo District',
+    country: 'Belize',
+    full: '#83 George Price Highway, Santa Elena, Cayo, Belize',
+    lat: 17.1588,
+    lng: -89.0696,
+    pinCoords: '',
+    mapsUrl: '',
+    mapEmbedUrl: '',
+    ...(rawSettings.address || {}),
+  },
+  secondAddress: {
+    label: 'Mountain Pine Ridge Base · San Antonio Village',
+    full: 'San Antonio Village, Mt. Pine Ridge Junction, Cayo, Belize',
+    note: 'Convenient gateway base right at the Mountain Pine Ridge junction for Caracol, waterfalls, and highland adventures.',
+    pinCoords: '',
+    mapsUrl: '',
+    mapEmbedUrl: '',
+    ...(rawSettings.secondAddress || {}),
+  },
+  hours: {
+    office: 'Mon–Sat: 8:00 AM – 5:00 PM (Belize / Central Time)',
+    reservations: 'Daily: 7:00 AM – 9:00 PM (Fast WhatsApp & Email Replies)',
+    ...(rawSettings.hours || {}),
+  },
+  socials: {
+    tripadvisor:
+      'https://www.tripadvisor.com/Attraction_Review-g291971-d20160306-Reviews-Classic_Maya_Adventure_Tours_CMATours-San_Ignacio_Cayo.html',
+    instagram: 'https://www.instagram.com/cmatours.bz/',
+    facebook: 'https://www.facebook.com/CmaTours.bz',
+    tiktok: 'https://www.tiktok.com/@cmatours.bz',
+    ...(rawSettings.socials || {}),
+  },
+  integrations: {
+    defaultCardPaymentUrl: '',
+    web3formsAccessKey: '',
+    formspreeEndpoint: '',
+    googleReviewUrl:
+      'https://www.google.com/maps/search/?api=1&query=Classic+Maya+Adventure+Tours+83+George+Price+Highway+Santa+Elena+Belize',
+    ...(rawSettings.integrations || {}),
+  },
+  universalInclusions: rawSettings.universalInclusions || [],
+  policies: {
+    deposit: 'Pay in full or reserve your dates with a 30% secure card deposit in USD.',
+    standardCancel: 'Free cancellation or rescheduling up to 48 hours before your tour (72 hours for Tikal cross-border trips).',
+    atmCancel:
+      'ATM Cave requires advance pre-booking and carries a 50% refund upon cancellation, as certified ATM cave guides and daily permits are paid upfront once reserved.',
+    weatherGuarantee:
+      "100% Weather & Cave-Closure Guarantee: If Belize's Institute of Archaeology closes a cave for high water, you choose a free reschedule, tour swap, or full refund.",
+    privateRule:
+      'Every CMATours excursion is 100% private (your own air-conditioned vehicle and dedicated licensed local guide) — except ATM Cave, where your round-trip hotel transportation stays 100% private and you join a small pre-booked cave group capped at 6 guests at the trailhead per park regulations.',
+    ...(rawSettings.policies || {}),
+  },
+  belizeZooAddon: {
+    name: 'The Belize Zoo Wildlife Stop (Add-On Only)',
+    priceUsdPerPerson: 45,
+    image: '/images/belize-zoo-wildlife.webp',
+    summary: '',
+    ...(rawSettings.belizeZooAddon || {}),
+  },
+};
+
+export const PAGE_HEADERS = {
+  home: '/images/hero-san-ignacio-belize-jungle.webp',
+  tours: '/images/hero-river-valley-aerial.webp',
+  packages: '/images/caracol-caana-temple.webp',
+  transfers: '/images/belize-airport-private-transfer.webp',
+  groupTours: '/images/cave-tubing-river-group.webp',
+  about: '/images/about-belize-culture.webp',
+  reviews: '/images/tour-guests-maya-temple.webp',
+  guides: '/images/tikal-temple-pyramids.webp',
+  faq: '/images/xunantunich-maya-ruins.webp',
+  contact: '/images/xunantunich-maya-ruins.webp',
+  tripPlanner: '/images/hero-san-ignacio-belize-jungle.webp',
+  terms: '/images/hero-river-valley-aerial.webp',
+  privacy: '/images/hero-river-valley-aerial.webp',
+  ...(pageHeadersData || {}),
+};
+
+export const FOUNDERS = teamData.founders || [];
+export const EXTENDED_GUIDES = teamData.extendedGuides || [];
+export const VERIFIED_REVIEWS = reviewsData || [];
 
 export function buildWhatsAppUrl(message: string): string {
   return `https://wa.me/${SITE.whatsappNumber}?text=${encodeURIComponent(message)}`;
