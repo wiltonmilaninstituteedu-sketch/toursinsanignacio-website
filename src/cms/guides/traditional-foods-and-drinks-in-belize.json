@@ -1,18 +1,18 @@
 {
   "displayOrder": 8,
   "slug": "traditional-foods-and-drinks-in-belize",
-  "title": "Traditional Foods & Drinks in Belize: What Every Traveler Must Try in San Ignacio",
-  "metaTitle": "Traditional Belizean Food & Drinks Guide (2026)",
-  "metaDescription": "Must-try Belizean dishes & drinks—Rice & Beans, Fry Jacks, Tamales, Escabeche, Pupusas & Belikin Beer—plus how every CMATours tour includes local lunch.",
+  "title": "Traditional Foods & Drinks in Belize (2027): What Every Traveler Must Try in San Ignacio",
+  "metaTitle": "Best Food & Alcoholic Drinks in Belize (2027 Guide)",
+  "metaDescription": "Must-try Belizean dishes & drinks—Rice & Beans, Fry Jacks, Tamales, Belikin Beer, Rum Punch & Panty Rippers—plus private Maya cooking & chocolate tours.",
   "category": "Belize Food & Culture",
-  "readTime": "4 min read",
+  "readTime": "5 min read",
   "publishedDate": "2026-03-08",
   "author": "Wilton Ixtecoc",
   "heroImage": "/images/san-ignacio-chocolate-culture.webp",
   "imageAlt": "Authentic Belizean chocolate, cacao, and culinary traditions in San Ignacio",
   "excerpt": "From coconut-simmered Rice & Beans and warm breakfast Fry Jacks to Travelers Rum Punch and unexported Belikin Beer—here's your delicious guide to eating like a local in Belize.",
-  "relatedTourSlug": "san-ignacio-culture-chocolate-tour",
-  "relatedTourLabel": "Taste Local Belize on Our San Ignacio Day Tour ($115)",
+  "relatedTourSlug": "maya-cooking-class-culture-belize",
+  "relatedTourLabel": "Book Private Maya Cooking Class & Village Feast ($125)",
   "sections": [
     {
       "heading": "Must-Try Traditional Belizean Dishes",
@@ -30,9 +30,22 @@
       "imageCaption": "Every CMATours tour includes a freshly prepared Belizean lunch—or try our hands-on Maya Cooking Class!"
     },
     {
-      "heading": "Iconic Belizean Drinks",
+      "heading": "Iconic Belizean Alcoholic & Local Drinks",
       "paragraphs": [
-        "Cool off after a day climbing Caracol or tubing Nohoch Che'en with Belize's two signature drinks: classic Caribbean Rum Punch (made with Belizean Travelers Liquor rum, lime, pineapple, and orange juice) and ice-cold Belikin Beer—Belize's beloved local lager. We don't export our local beer, so make sure to enjoy a cold Belikin while you're here!"
+        "Cool off after a day climbing Caracol or tubing Nohoch Che'en with Belize's signature local drinks—most of which are rarely exported outside the country:"
+      ],
+      "bullets": [
+        "Belikin Beer & Belikin Stout: Belize's beloved national beer—brewed locally and not exported, making an ice-cold Belikin a must-try after jungle adventures.",
+        "Caribbean Rum Punch & Panty Ripper: Belizean Travelers One Barrel or coconut rum shaken with fresh pineapple, orange, and lime juice.",
+        "Local Fruit Wines & Bitters: Small-batch cashew, hibiscus (sorrel), and blackberry wines crafted across Cayo District.",
+        "Fresh Seaweed Shakes & Soursop Smoothies: Creamy spiced Caribbean seaweed drinks and cold-pressed tropical juices sold at the San Ignacio Farmers Market."
+      ]
+    },
+    {
+      "heading": "Cook & Taste Authentic Belize With Local Maya Hosts",
+      "paragraphs": [
+        "Want to go beyond restaurant menus? Join our 100% private Maya Cooking Class & Village Culture Experience ($125/pp)—grind nixtamalized corn and organic cacao on a volcanic stone metate, press fresh tortillas on a wood-fired clay comal, and share a homemade Belizean feast (easily paired with Xunantunich Maya Ruins for $175/pp).",
+        "Prefer a tasting stroll through town? Our private 'San Ignacio Day' Culture & Chocolate Tour ($115/pp) combines the San Ignacio Farmers Market, hands-on Maya chocolate making, the Green Iguana Project, and Cahal Pech—plus every single CMATours ruins and cave tour includes a freshly prepared Belizean lunch!"
       ]
     }
   ],
