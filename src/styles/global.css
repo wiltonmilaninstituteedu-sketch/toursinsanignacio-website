@@ -1,27 +1,32 @@
 /* ==========================================================================
-   Classic Maya Adventure Tours (CMATours) — Editorial Jungle Design System
-   Wanderly-Inspired Editorial Layout · Rainforest Emerald + Warm Limestone + Terracotta
+   Classic Maya Adventure Tours (CMATours) — Official Brand Design System
+   Jungle Canopy (#123E27) · Belize Moss (#6E8032) · Maya Sun Gold (#E5A93B)
+   Scarlet Terracotta (#D64B38) · Limestone Cream (#F6F3EB) · Obsidian Charcoal (#111412)
    ========================================================================== */
 
 :root {
-  --bg-sand: #faf7f2;
-  --bg-stone: #f1ebe0;
-  --bg-sage: #e6efe9;
+  --bg-sand: #f6f3eb;
+  --bg-stone: #ece7d9;
+  --bg-sage: #eef1e3;
   --bg-white: #ffffff;
-  --emerald-950: #0a291f;
-  --emerald-900: #0f3d2e;
-  --emerald-800: #17523f;
-  --emerald-700: #1f6850;
-  --emerald-100: #e5f0eb;
-  --terracotta: #c8561a;
-  --terracotta-hover: #a84411;
-  --terracotta-soft: #f9ebe3;
-  --gold: #c9922c;
-  --ink-900: #161e1a;
-  --ink-700: #36423c;
-  --ink-600: #505e56;
-  --border-warm: #e2d9c9;
-  --border-subtle: rgba(15, 61, 46, 0.11);
+  --emerald-950: #0c2b1b;
+  --emerald-900: #123e27;
+  --emerald-800: #1b5436;
+  --emerald-700: #256a45;
+  --emerald-100: #e8efe8;
+  --moss: #6e8032;
+  --moss-deep: #536222;
+  --moss-soft: #eef2e1;
+  --terracotta: #d64b38;
+  --terracotta-hover: #b83c2b;
+  --terracotta-soft: #fbece9;
+  --gold: #e5a93b;
+  --gold-deep: #c48a1e;
+  --ink-900: #111412;
+  --ink-700: #333a35;
+  --ink-600: #525b55;
+  --border-warm: #ded7c6;
+  --border-subtle: rgba(18, 62, 39, 0.12);
 
   --font-display: 'Fraunces', Georgia, serif;
   --font-script: 'Caveat', cursive;
@@ -30,9 +35,9 @@
   --radius-sm: 8px;
   --radius-md: 14px;
   --radius-lg: 20px;
-  --shadow-sm: 0 2px 12px rgba(10, 41, 31, 0.06);
-  --shadow-md: 0 12px 32px rgba(10, 41, 31, 0.1);
-  --shadow-lg: 0 22px 54px rgba(10, 41, 31, 0.16);
+  --shadow-sm: 0 2px 12px rgba(18, 62, 39, 0.06);
+  --shadow-md: 0 12px 32px rgba(18, 62, 39, 0.1);
+  --shadow-lg: 0 22px 54px rgba(18, 62, 39, 0.16);
 
   --container: 1200px;
   --header-h: 78px;
@@ -148,7 +153,7 @@ p {
 }
 
 .section-emerald .eyebrow {
-  color: #f4b783;
+  color: var(--gold);
 }
 
 .section-header {
@@ -194,12 +199,12 @@ p {
 .btn-primary {
   background: var(--terracotta);
   color: #ffffff;
-  box-shadow: 0 4px 14px rgba(200, 86, 26, 0.28);
+  box-shadow: 0 4px 14px rgba(214, 75, 56, 0.28);
 }
 
 .btn-primary:hover {
   background: var(--terracotta-hover);
-  box-shadow: 0 8px 22px rgba(200, 86, 26, 0.34);
+  box-shadow: 0 8px 22px rgba(214, 75, 56, 0.34);
 }
 
 .btn-emerald {
@@ -258,7 +263,7 @@ p {
   position: sticky;
   top: 0;
   z-index: 95;
-  background: rgba(250, 247, 242, 0.96);
+  background: rgba(246, 243, 235, 0.96);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border-warm);
   transition: background-color 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
@@ -268,7 +273,7 @@ p {
   position: fixed;
   left: 0;
   right: 0;
-  background: linear-gradient(180deg, rgba(10, 41, 31, 0.72) 0%, rgba(10, 41, 31, 0) 100%);
+  background: linear-gradient(180deg, rgba(18, 62, 39, 0.72) 0%, rgba(18, 62, 39, 0) 100%);
   backdrop-filter: none;
   border-bottom-color: transparent;
 }
@@ -284,7 +289,7 @@ p {
 
 .site-header.overlay-hero .nav-link:hover,
 .site-header.overlay-hero .nav-link.active {
-  color: #f4b783;
+  color: var(--gold);
 }
 
 .site-header.overlay-hero .menu-toggle {
@@ -294,7 +299,7 @@ p {
 }
 
 .site-header.overlay-hero.scrolled {
-  background: rgba(250, 247, 242, 0.97);
+  background: rgba(246, 243, 235, 0.97);
   backdrop-filter: blur(12px);
   border-bottom-color: var(--border-warm);
   box-shadow: var(--shadow-sm);
@@ -516,7 +521,7 @@ p {
   position: fixed;
   inset: 0;
   z-index: 120;
-  background: rgba(10, 41, 31, 0.58);
+  background: rgba(18, 62, 39, 0.58);
 }
 
 .mobile-nav.open {
@@ -590,9 +595,9 @@ p {
   inset: 0;
   background: linear-gradient(
     102deg,
-    rgba(10, 38, 28, 0.86) 0%,
-    rgba(10, 38, 28, 0.64) 48%,
-    rgba(10, 38, 28, 0.25) 100%
+    rgba(18, 62, 39, 0.86) 0%,
+    rgba(18, 62, 39, 0.64) 48%,
+    rgba(18, 62, 39, 0.25) 100%
   );
 }
 
@@ -609,7 +614,7 @@ p {
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: #f4b783;
+  color: var(--gold);
   margin-bottom: 0.85rem;
   text-wrap: balance;
 }
@@ -729,7 +734,7 @@ p {
   font-weight: 700;
   font-size: 0.94rem;
   cursor: pointer;
-  box-shadow: 0 6px 18px rgba(200, 86, 26, 0.3);
+  box-shadow: 0 6px 18px rgba(214, 75, 56, 0.3);
   transition: background-color 0.16s ease, transform 0.16s ease;
 }
 
@@ -845,7 +850,7 @@ p {
 /* Wanderly Soft Sage Stats Strip */
 .stats-strip {
   background: var(--bg-sage);
-  border: 1px solid rgba(15, 61, 46, 0.12);
+  border: 1px solid rgba(18, 62, 39, 0.12);
   border-radius: var(--radius-lg);
   padding: 2rem 1.5rem;
   display: grid;
@@ -913,7 +918,7 @@ p {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(10, 41, 31, 0.1) 25%, rgba(10, 41, 31, 0.82) 100%);
+  background: linear-gradient(180deg, rgba(18, 62, 39, 0.14) 22%, rgba(12, 43, 27, 0.88) 100%);
 }
 
 .bento-tile-text {
@@ -990,7 +995,7 @@ p {
 }
 
 .story-dot.active {
-  background: #f4b783;
+  background: var(--gold);
   width: 22px;
   border-radius: 999px;
 }
@@ -1029,7 +1034,7 @@ p {
 /* Wanderly Inline Email / Free Planner Strip */
 .inline-lead-strip {
   background: var(--bg-sage);
-  border-top: 1px solid rgba(15, 61, 46, 0.1);
+  border-top: 1px solid rgba(18, 62, 39, 0.1);
   padding: 2.5rem 0;
 }
 
@@ -1098,7 +1103,7 @@ p {
   position: absolute;
   top: 0.85rem;
   left: 0.85rem;
-  background: rgba(10, 41, 31, 0.92);
+  background: rgba(18, 62, 39, 0.92);
   color: #ffffff;
   font-size: 0.72rem;
   font-weight: 700;
@@ -1208,7 +1213,7 @@ p {
 }
 
 .compare-table th.col-direct { background: var(--terracotta); }
-.compare-table td.col-direct { background: #fdf6f1; font-weight: 600; color: var(--emerald-950); }
+.compare-table td.col-direct { background: #fdf3f1; font-weight: 600; color: var(--emerald-950); }
 .compare-table tr:last-child td { border-bottom: 0; }
 
 /* Value Boxes, Reviews, Lead Banner */
@@ -1238,7 +1243,8 @@ p {
   gap: 0.9rem;
 }
 
-.stars { color: var(--gold); letter-spacing: 0.1em; font-size: 1rem; }
+.stars { color: var(--gold-deep); letter-spacing: 0.1em; font-size: 1rem; }
+.section-emerald .stars, .story-panel .stars { color: var(--gold); }
 .review-quote { font-size: 0.95rem; color: var(--ink-900); line-height: 1.65; margin: 0; }
 .review-author { font-weight: 700; font-size: 0.9rem; color: var(--emerald-950); }
 .review-source { font-size: 0.78rem; color: var(--ink-600); }
@@ -1300,7 +1306,7 @@ p {
 .page-hero p { color: rgba(255, 255, 255, 0.9); max-width: 680px; font-size: 1.06rem; }
 
 .breadcrumbs { display: flex; flex-wrap: wrap; gap: 0.45rem; font-size: 0.82rem; color: rgba(255, 255, 255, 0.78); margin-bottom: 0.9rem; }
-.breadcrumbs a:hover { color: #f4b783; }
+.breadcrumbs a:hover { color: var(--gold); }
 
 .detail-layout { display: grid; grid-template-columns: 1fr; gap: 2.5rem; align-items: start; }
 .quick-facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.85rem; margin: 1.5rem 0 2rem; }
@@ -1318,7 +1324,7 @@ p {
 
 .check-list { list-style: none; padding: 0; margin: 0.75rem 0 1.25rem; }
 .check-list li { position: relative; padding-left: 1.55rem; margin-bottom: 0.5rem; color: var(--ink-700); }
-.check-list li::before { content: "✓"; position: absolute; left: 0; color: var(--emerald-700); font-weight: 800; }
+.check-list li::before { content: "✓"; position: absolute; left: 0; color: var(--moss); font-weight: 800; }
 
 .timeline { border-left: 2px solid var(--border-warm); margin: 1.25rem 0 2rem; padding-left: 1.35rem; }
 .timeline-step { position: relative; padding-bottom: 1.35rem; }
@@ -1355,7 +1361,7 @@ p {
   font-size: 0.78rem;
   text-transform: uppercase;
   letter-spacing: 0.14em;
-  color: #f4b783;
+  color: var(--gold);
   margin-bottom: 0.95rem;
 }
 
@@ -1371,7 +1377,7 @@ p {
   justify-content: space-between;
   gap: 0.75rem;
   font-size: 0.83rem;
-  color: rgba(255, 255, 255, 0.68);
+  color: rgba(255, 255, 255, 0.84);
 }
 
 /* Social Media & Review Platform Icon Buttons */
@@ -1453,7 +1459,7 @@ p {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 0.6rem;
-  box-shadow: 0 -6px 24px rgba(10, 41, 31, 0.12);
+  box-shadow: 0 -6px 24px rgba(18, 62, 39, 0.12);
 }
 
 /* Booking Drawer Modal */
@@ -1461,7 +1467,7 @@ p {
   position: fixed;
   inset: 0;
   z-index: 150;
-  background: rgba(10, 41, 31, 0.62);
+  background: rgba(18, 62, 39, 0.62);
   display: none;
   justify-content: flex-end;
 }
