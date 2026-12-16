@@ -3,6 +3,16 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { SITE, PAGE_HEADERS, VERIFIED_REVIEWS, buildWhatsAppUrl } from '../data/site';
 import { FLAGSHIP_TOURS } from '../data/tours';
 import { MAINLAND_PACKAGES } from '../data/packages';
+import { TRAVEL_GUIDES } from '../data/guides';
+
+const featuredGuideSlugs = [
+  'san-ignacio-farmers-market-guide',
+  'caracol-vs-xunantunich-belize-maya-ruins',
+  'how-to-get-from-belize-airport-to-san-ignacio',
+];
+const featuredGuides = featuredGuideSlugs
+  .map((s) => TRAVEL_GUIDES.find((g) => g.slug === s))
+  .filter((g): g is (typeof TRAVEL_GUIDES)[number] => Boolean(g));
 
 // Owner's exact Most-Booked 6 tours in exact priority order:
 // 1. Caracol + Waterfall + Rio On Pools
@@ -354,7 +364,72 @@ const waDirect = buildWhatsAppUrl(
     </div>
   </section>
 
-  <!-- 7. WANDERLY INLINE FREE BELIZE PLANNER PDF BAR -->
+  <!-- 7. SEO INTERNAL-LINKING STRIP: FEATURED 2027 BELIZE TRAVEL GUIDES -->
+  <section class="section section-stone">
+    <div class="container">
+      <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1rem; margin-bottom: 2rem;">
+        <div style="max-width: 680px;">
+          <span class="eyebrow">Local Belize Travel Guides · Written by Your San Ignacio Guides</span>
+          <h2 style="margin-bottom: 0.3rem;">Plan Smarter Before You Fly to Belize</h2>
+          <p style="margin: 0; font-size: 0.96rem; color: var(--ink-600);">
+            Honest, up-to-date 2027 local answers on San Ignacio&rsquo;s Saturday Market, choosing between Caracol &amp; Xunantunich, and stress-free Belize Airport (BZE) transfers.
+          </p>
+        </div>
+        <a href="/belize-travel-guides/" class="btn btn-outline btn-sm">Read All 12 Guides &rarr;</a>
+      </div>
+
+      <div class="grid-3">
+        {featuredGuides.map((guide) => (
+          <article class="card">
+            <a href={`/belize-travel-guides/${guide.slug}/`} class="card-media">
+              <img src={guide.heroImage} alt={guide.imageAlt} loading="lazy" width="600" height="375" />
+              <span class="card-badge">{guide.category}</span>
+            </a>
+            <div class="card-body">
+              <div class="card-meta"><span>{guide.readTime}</span><span>·</span><span>By {guide.author}</span></div>
+              <h3 class="card-title"><a href={`/belize-travel-guides/${guide.slug}/`}>{guide.title}</a></h3>
+              <p class="card-excerpt">{guide.excerpt}</p>
+              <a href={`/belize-travel-guides/${guide.slug}/`} class="btn btn-outline btn-sm" style="align-self: flex-start;">
+                Read Insider Guide &rarr;
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. FULL-BLEED ROUNDED PHOTO CTA BANNER (VISUAL BREATHER + HIGH-CONVERTING BOOKING CTA) -->
+  <section class="section">
+    <div class="container">
+      <div class="photo-cta-banner">
+        <img
+          src={PAGE_HEADERS.homeCtaBanner}
+          alt="Rio On Pools waterfalls and private San Ignacio Belize adventures with Classic Maya Adventure Tours"
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="photo-cta-scrim" aria-hidden="true"></div>
+        <div class="photo-cta-content">
+          <span class="eyebrow" style="color: var(--gold); margin-bottom: 0.65rem;">100% Private San Ignacio Tours · Direct Card Checkout</span>
+          <h2>Why Wait for Tomorrow?<br />Book Today!</h2>
+          <p>
+            Your private Belize adventure is waiting—lock in your dates directly with our local San Ignacio family team (30% deposit or pay in full) with zero booking-site markups and all fees, lunch, gear &amp; towels included.
+          </p>
+          <div class="photo-cta-actions">
+            <button type="button" class="btn btn-white-pill" data-open-booking>
+              Book Your Private Tour &rarr;
+            </button>
+            <a href={waDirect} target="_blank" rel="noopener" class="btn btn-outline-light">
+              Chat on WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. WANDERLY INLINE FREE BELIZE PLANNER PDF BAR -->
   <section class="inline-lead-strip">
     <div class="container inline-lead-grid">
       <div>
@@ -375,7 +450,7 @@ const waDirect = buildWhatsAppUrl(
   </section>
 </BaseLayout>
 
-<script is:inline define:vars={{ reviews: VERIFIED_REVIEWS, web3Key: SITE.integrations.web3formsAccessKey, promoCode: SITE.promoCode }}>
+<script is:inline define:vars={{ reviews: VERIFIED_REVIEWS, web3Key: SITE.integrations.web3formsAccessKey, inboxEmail: SITE.fallbackEmail || SITE.email, promoCode: SITE.promoCode }}>
   (() => {
     // 1. Default date on Hero Availability Calendar Bar
     const dateEl = document.getElementById('ha-date');
@@ -428,12 +503,29 @@ const waDirect = buildWhatsAppUrl(
         try {
           await fetch('https://api.web3forms.com/submit', {
             method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
             body: JSON.stringify({
               access_key: web3Key,
-              subject: 'Homepage Insider Planner PDF Download',
+              subject: 'Homepage 2027 Belize Planning Guide PDF Download',
               email,
-              message: `Visitor downloaded the 6-Page San Ignacio Insider Planner PDF from the homepage bar. Email: ${email}`,
+              replyto: email,
+              message: `Visitor downloaded the 6-Page 2027 Belize Adventure Planning Guide PDF from the homepage bar. Email: ${email}`,
+            }),
+          });
+        } catch (_) {}
+      } else if (inboxEmail) {
+        try {
+          await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(inboxEmail)}`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify({
+              email,
+              _replyto: email,
+              _subject: 'Homepage 2027 Belize Planning Guide PDF Download',
+              _template: 'table',
+              _captcha: 'false',
+              Source: 'Homepage Inline PDF Bar',
+              Lead_Magnet: '6-Page 2027 Belize Adventure Planning Guide (PDF)',
             }),
           });
         } catch (_) {}

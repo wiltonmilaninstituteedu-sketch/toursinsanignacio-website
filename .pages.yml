@@ -599,6 +599,10 @@ content:
         label: Homepage Top Banner Photo (/)
         type: image
         description: 'Full-width hero photo behind "Your Next Belize Adventure Awaits" on the Homepage.'
+      - name: homeCtaBanner
+        label: Homepage "Book Today" Photo CTA Banner (/)
+        type: image
+        description: 'Full-width rounded scenic photo behind the "Why Wait for Tomorrow? Book Today!" call-to-action banner on your homepage.'
       - name: tours
         label: All Tours Page Header Photo (/tours/)
         type: image

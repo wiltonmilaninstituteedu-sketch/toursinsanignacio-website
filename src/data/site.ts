@@ -93,6 +93,7 @@ export const SITE = {
 
 export const PAGE_HEADERS = {
   home: '/images/hero-san-ignacio-belize-jungle.webp',
+  homeCtaBanner: '/images/mountain-pine-ridge-rio-on-pools.webp',
   tours: '/images/hero-river-valley-aerial.webp',
   packages: '/images/caracol-caana-temple.webp',
   transfers: '/images/belize-airport-private-transfer.webp',
