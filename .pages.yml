@@ -590,7 +590,7 @@ content:
             type: text
 
   - name: page_headers
-    label: Page Header Images
+    label: Page Header & Section Images
     type: file
     path: src/cms/page-headers.json
     format: json
@@ -600,9 +600,24 @@ content:
         type: image
         description: 'Full-width hero photo behind "Your Next Belize Adventure Awaits" on the Homepage.'
       - name: homeCtaBanner
-        label: Homepage "Book Today" Photo CTA Banner (/)
+        label: Homepage "Why Wait for Tomorrow? Book Today!" Photo Banner (/)
         type: image
-        description: 'Full-width rounded scenic photo behind the "Why Wait for Tomorrow? Book Today!" call-to-action banner on your homepage.'
+        description: 'Full-width rounded scenic photo behind the "Why Wait for Tomorrow? Book Today!" call-to-action banner.'
+      - name: homeBentoRuins
+        label: Homepage "Explore Belize Your Way" — Ancient Mayan Ruins Photo
+        type: image
+      - name: homeBentoCaves
+        label: Homepage "Explore Belize Your Way" — Sacred Caves & Underworld Photo
+        type: image
+      - name: homeBentoCulture
+        label: Homepage "Explore Belize Your Way" — Culture Tours Photo
+        type: image
+      - name: homeBentoBirding
+        label: Homepage "Explore Belize Your Way" — Birding, Waterfalls & Transfers Photo
+        type: image
+      - name: homeTestimonialPhoto
+        label: Homepage "Why Travelers Book Direct" Side Photo
+        type: image
       - name: tours
         label: All Tours Page Header Photo (/tours/)
         type: image
@@ -612,15 +627,56 @@ content:
       - name: transfers
         label: Airport Transfers & Shuttles Header Photo (/belize-airport-transfers/)
         type: image
+      - name: transferZooPhoto
+        label: Airport Transfers — Belize Zoo En-Route Stop Photo
+        type: image
+      - name: transferCaveTubingPhoto
+        label: Airport Transfers — Cave Tubing En-Route Stop Photo
+        type: image
       - name: groupTours
         label: Private Group Tours Header Photo (/group-tours-belize/)
         type: image
       - name: about
         label: About Us Page Header Photo (/about/)
         type: image
+      - name: aboutStoryPhoto
+        label: About Us — Our Story Side Photo
+        type: image
+      - name: aboutGallery
+        label: About Us — "Real Photos from Our Inland Tours" Gallery
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{index}. {alt}'
+        fields:
+          - name: src
+            label: Photo
+            type: image
+            required: true
+          - name: alt
+            label: Photo Description (SEO Alt Text)
+            type: string
+            required: true
       - name: reviews
         label: Guest Reviews Page Header Photo (/reviews/)
         type: image
+      - name: reviewsGallery
+        label: Reviews Page — Traveler Photos Strip
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{index}. {alt}'
+        fields:
+          - name: src
+            label: Photo
+            type: image
+            required: true
+          - name: alt
+            label: Photo Description (SEO Alt Text)
+            type: string
+            required: true
       - name: guides
         label: Belize Travel Guides / Blog Header Photo (/belize-travel-guides/)
         type: image

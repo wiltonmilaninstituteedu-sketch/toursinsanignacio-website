@@ -6,17 +6,7 @@ import { SITE, PAGE_HEADERS, FOUNDERS, EXTENDED_GUIDES, VERIFIED_REVIEWS, getOff
 const mainMap = getOfficeMapUrls(SITE.address);
 const secondMap = getOfficeMapUrls(SITE.secondAddress);
 
-const galleryItems = [
-  { src: '/images/caracol-maya-ruins-belize.webp', alt: 'Caracol Caana Maya temple surrounded by Chiquibul rainforest in Belize' },
-  { src: '/images/atm-cave-belize-tour.webp', alt: 'Exploring Actun Tunichil Muknal ATM Cave river entrance in Belize' },
-  { src: '/images/mountain-pine-ridge-rio-on-pools.webp', alt: 'Rio On Pools waterfalls and natural swimming cascades in Mountain Pine Ridge' },
-  { src: '/images/tikal-guatemala-day-tour.webp', alt: 'Tikal Temple I Grand Plaza on a private day tour from San Ignacio' },
-  { src: '/images/cave-tubing-river-group.webp', alt: 'Private family cave tubing along the Caves Branch River at Nohoch Che\'en' },
-  { src: '/images/xunantunich-stucco-frieze.webp', alt: 'Carved ancient Maya stucco frieze atop El Castillo at Xunantunich' },
-  { src: '/images/crystal-cave-belize.webp', alt: 'Ancient Maya pottery and crystal formations inside Crystal Cave Belize' },
-  { src: '/images/blue-hole-inland-belize.webp', alt: 'Swimming in the turquoise waters of St. Herman\'s Inland Blue Hole Belize' },
-  { src: '/images/roseate-spoonbill-belize-birds.webp', alt: 'Roseate Spoonbill and White Ibis spotted on a Belize birding tour' },
-];
+const galleryItems = PAGE_HEADERS.aboutGallery || [];
 ---
 
 <BaseLayout
@@ -58,7 +48,7 @@ const galleryItems = [
           </div>
         </div>
         <div style="border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md);">
-          <img src="/images/tour-guests-maya-temple.webp" alt="CMATours guests exploring ancient Maya temples in Belize" decoding="async" />
+          <img src={PAGE_HEADERS.aboutStoryPhoto} alt="CMATours guests exploring ancient Maya temples in Belize" decoding="async" />
         </div>
       </div>
     </div>
