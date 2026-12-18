@@ -31,7 +31,10 @@ content:
       - name: displayOrder
         label: Display Order (1–6 show on Homepage Most Booked)
         type: number
-        default: 14
+        default: 16
+      - name: mostBookedRank
+        label: Homepage Most-Booked Rank (1–6, optional)
+        type: number
       - name: shortTitle
         label: Short Card Title
         type: string
@@ -122,7 +125,7 @@ content:
         type: image
         list: true
       - name: extraPhotos
-        label: Bottom 4 Highlight Photos (after FAQs)
+        label: Bottom Highlight Photos (4 or 6 photos after FAQs)
         type: object
         list:
           collapsible:
@@ -425,9 +428,8 @@ content:
             type: string
             required: true
           - name: image
-            label: Guide Portrait Photo
+            label: Guide Portrait Photo (Optional — leave blank for styled initials)
             type: image
-            required: true
           - name: specialty
             label: Specialties
             type: string
