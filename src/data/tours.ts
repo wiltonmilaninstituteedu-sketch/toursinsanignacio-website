@@ -36,6 +36,7 @@ export interface TourItem {
   privacyNote: string;
   cancellationNote: string;
   startingPriceUsd: number;
+  priceInquiryLabel?: string;
   soloNote?: string;
   otaTypicalUsd: number;
   priceTiers: PriceTier[];

@@ -5,30 +5,36 @@
   "shortTitle": "Cave Tubing & Zip Lining (Full Day)",
   "category": "Caving & Underworld",
   "mostBookedRank": 4,
-  "privacyBadge": "100% Private · #4 Most Booked",
-  "privacyNote": "100% private guide & AC vehicle—never tied into a 20-person cruise-ship chain! Full-day Cave Tubing ($125) + Zip Lining (+$45) starts at $170/pp—or book Cave Tubing solo from $125/pp or pair with Belize Zoo (+$45/pp).",
+  "privacyBadge": "Private Tubing · Joint Zip Line",
+  "privacyNote": "Your round-trip A/C vehicle and Nohoch Che'en cave tubing float are 100% private with your dedicated local guide (never chained to a 20-person cruise group). The canopy zip lining portion is a joint activity run with certified on-site canopy rangers. Full-day Cave Tubing & Zip Lining starts at $160/pp—or book Cave Tubing solo from $125/pp, or just +$75/pp en route during a private airport transfer!",
   "cancellationNote": "Free cancellation or rescheduling up to 48 hours before departure + 100% Weather/River-Closure Guarantee.",
-  "startingPriceUsd": 170,
-  "soloNote": "Cave Tubing solo from $125 · Zip Line or Belize Zoo +$45",
+  "startingPriceUsd": 160,
+  "soloNote": "Private Tubing + Joint Zip Line $160 · Tubing Solo $125 · En-Route $75",
   "otaTypicalUsd": 215,
   "priceTiers": [
     {
       "label": "Cave Tubing & Zip Lining (Full Day)",
       "guests": "2+",
-      "perPersonFrom": 170,
-      "note": "$125 Cave Tubing + $45 Zip Line — lunch, gear, fees & towels included"
+      "perPersonFrom": 160,
+      "note": "100% private transport & cave tubing + joint zip lining · Lunch, gear, fees & towels included"
     },
     {
       "label": "Cave Tubing Only (Nohoch Che'en)",
       "guests": "2+",
       "perPersonFrom": 125,
-      "note": "All fees, lunch, tubes, gear, towels & water included"
+      "note": "100% private tour from San Ignacio · All fees, lunch, tubes, gear, towels & water included"
+    },
+    {
+      "label": "Cave Tubing En-Route (Transfer Add-On)",
+      "guests": "2+",
+      "perPersonFrom": 75,
+      "note": "Special add-on rate when paired with a private BZE Airport / Water Taxi transfer!"
     },
     {
       "label": "Cave Tubing + The Belize Zoo Add-On",
       "guests": "2+",
       "perPersonFrom": 170,
-      "note": "$125 Cave Tubing + $45 Belize Zoo wildlife stop (fees included!)"
+      "note": "$125 private Cave Tubing + $45 Belize Zoo wildlife stop (fees included!)"
     }
   ],
   "duration": "7 Hours (Full Day w/ Zip Line) · 5–6 Hours (Tubing Only)",
@@ -42,18 +48,18 @@
     "/images/cave-tubing-river-group.webp"
   ],
   "imageAlt": "Crystal turquoise Caves Branch River and wooden entrance stairs for Belize cave tubing at Nohoch Che'en",
-  "metaTitle": "Private Belize Cave Tubing & Zip Lining ($170) | CMATours",
-  "metaDescription": "Full-day private Cave Tubing ($125) & Rainforest Zip Lining (+$45) from San Ignacio for $170/pp, or add The Belize Zoo (+$45). Lunch, fees & towels included.",
+  "metaTitle": "Belize Cave Tubing & Zip Lining ($160) | CMATours",
+  "metaDescription": "Full-day private Cave Tubing & joint Rainforest Zip Lining from San Ignacio starting at $160/pp (or $75/pp en route on transfers). Lunch, fees & towels included.",
   "tagline": "Soar above the jungle canopy on thrilling rainforest ziplines, then drift effortlessly beneath sparkling stalactites in Nohoch Che'en.",
   "overview": [
-    "\"Butts up!\" calls your guide as the spring-fed Caves Branch River carries your tube beneath cathedral limestone arches into the ancient Mayan underworld of Nohoch Che'en. Unlike crowded cruise excursions that chain 20 strangers together, your CMATours experience is 100% private—giving families, kids, and couples an unhurried float with all entrance fees, authentic Belizean lunch, helmets, headlamps, tubes, water, and fresh towels included.",
-    "Our full-day Cave Tubing & Rainforest Zip Lining package combines Cave Tubing ($125/pp) with soaring canopy ziplines (+$45/pp) for $170 USD/pp total—or pair Cave Tubing with a $45/pp wildlife stop at The Belize Zoo right off the highway!"
+    "\"Butts up!\" calls your guide as the spring-fed Caves Branch River carries your tube beneath cathedral limestone arches into the ancient Mayan underworld of Nohoch Che'en. Unlike crowded cruise excursions that chain 20 strangers together, your CMATours transport and cave tubing float are 100% private—giving families, kids, and couples an unhurried float with all entrance fees, authentic Belizean lunch, helmets, headlamps, tubes, water, and fresh towels included.",
+    "Our full-day Cave Tubing & Rainforest Zip Lining combo starts at $160 USD/pp (combining 100% private cave tubing with a thrilling joint canopy zip line course guided by certified on-site rangers). You can also book Cave Tubing solo from San Ignacio ($125/pp), add it en route during a private BZE airport transfer for just $75/pp, or pair Cave Tubing with a $45/pp stop at The Belize Zoo!"
   ],
   "highlights": [
-    "Full-Day Package ($170/pp): Private Cave Tubing ($125) + Rainforest Canopy Zip Lining (+$45)",
-    "Cave Tubing standalone also available starting at $125/pp",
-    "Optional Belize Zoo wildlife add-on (+$45/pp) right off the George Price Highway",
-    "100% private guide & AC transport—zero waiting on big cruise groups",
+    "Full-Day Package ($160/pp): 100% Private Cave Tubing + Joint Rainforest Canopy Zip Lining",
+    "100% private A/C vehicle & private river tubing guide—zero waiting on big cruise groups",
+    "Special En-Route Transfer Rate: Add Private Cave Tubing for just +$75/pp on BZE / Water Taxi transfers",
+    "Cave Tubing standalone from San Ignacio ($125/pp) or paired with Belize Zoo (+$45/pp)",
     "All entrance fees, authentic Belizean lunch, tubes, helmets, headlamps, towels & bottled water included"
   ],
   "itinerary": [
@@ -64,8 +70,8 @@
     },
     {
       "time": "9:15 AM",
-      "title": "Rainforest Canopy Zip Lining",
-      "detail": "Harness up with certified canopy rangers and glide across treetop platforms overlooking the river and limestone cliffs."
+      "title": "Rainforest Canopy Zip Lining (Joint Course)",
+      "detail": "Harness up with certified on-site canopy rangers (joint small-group zip line course) and glide across treetop platforms overlooking the river and limestone cliffs."
     },
     {
       "time": "10:45 AM",
@@ -94,6 +100,14 @@
   ],
   "faqs": [
     {
+      "question": "Are both Cave Tubing and Zip Lining private?",
+      "answer": "Your round-trip A/C vehicle from San Ignacio and your entire Nohoch Che'en cave tubing float are 100% private with your dedicated CMATours guide. The canopy zip lining portion is a joint activity operated with certified on-site park rangers."
+    },
+    {
+      "question": "Can we do Cave Tubing on the way from Belize Airport (BZE) to San Ignacio?",
+      "answer": "Yes! Because Nohoch Che'en sits right along the George Price Highway, we offer a special $75 USD/person en-route Cave Tubing add-on when paired with a private BZE Airport or Water Taxi transfer ($150 flat 1–4 guests)."
+    },
+    {
       "question": "Can we add the Belize Zoo to our Cave Tubing tour?",
       "answer": "Yes! We offer The Belize Zoo specifically as a $45 USD/person add-on paired with either Cave Tubing ($170 total) or a private BZE Airport / Water Taxi transfer."
     },
@@ -118,6 +132,14 @@
   ],
   "extraPhotos": [
     {
+      "src": "/images/guests-ziplining-belize-smiles.webp",
+      "alt": "Smiling guests in orange helmets enjoying rainforest zip lining in Belize"
+    },
+    {
+      "src": "/images/guests-cave-tubing-turquoise-lagoon.webp",
+      "alt": "Travelers floating across crystal-clear turquoise water at Nohoch Che'en Cave Tubing"
+    },
+    {
       "src": "/images/cave-tubing-cavern-portal.webp",
       "alt": "Glowing jungle opening seen from inside the limestone cave system while tubing"
     },
@@ -131,7 +153,7 @@
     },
     {
       "src": "/images/ziplining-happy-family-belize.webp",
-      "alt": "Smiling travelers wearing helmets and harnesses under the thatched zip line deck"
+      "alt": "Smiling family wearing helmets and harnesses under the thatched zip line deck"
     }
   ]
 }

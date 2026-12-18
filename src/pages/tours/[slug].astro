@@ -17,11 +17,14 @@ const relatedTours = FLAGSHIP_TOURS.filter((t) => t.slug !== tour.slug).slice(0,
 const relatedGuides = TRAVEL_GUIDES.filter((g) => g.relatedTourSlug === tour.slug).slice(0, 2);
 const extraPhotos = TOUR_EXTRA_PHOTOS[tour.slug] || [];
 const cardUrl = tour.cardPaymentUrl || SITE.integrations.defaultCardPaymentUrl;
+const hasPrice = tour.startingPriceUsd > 0;
 const waUrl = buildWhatsAppUrl(
-  `Hi CMATours team! I'm interested in booking "${tour.name}" (starting at $${tour.startingPriceUsd}/person). Can you confirm availability and send a direct card payment link?`
+  hasPrice
+    ? `Hi CMATours team! I'm interested in booking "${tour.name}" (starting at $${tour.startingPriceUsd}/person). Can you confirm availability and send a direct card payment link?`
+    : `Hi CMATours team! I'm interested in "${tour.name}". Can you share current pricing and availability for our dates?`
 );
 
-const tripSchema = {
+const tripSchema: Record<string, any> = {
   '@context': 'https://schema.org',
   '@type': 'TouristTrip',
   name: tour.name,
@@ -33,13 +36,17 @@ const tripSchema = {
     name: `${SITE.name} (${SITE.shortName})`,
     url: SITE.domain,
   },
-  offers: {
-    '@type': 'Offer',
-    priceCurrency: 'USD',
-    price: String(tour.startingPriceUsd),
-    availability: 'https://schema.org/InStock',
-    url: `${SITE.domain}/tours/${tour.slug}/`,
-  },
+  ...(hasPrice
+    ? {
+        offers: {
+          '@type': 'Offer',
+          priceCurrency: 'USD',
+          price: String(tour.startingPriceUsd),
+          availability: 'https://schema.org/InStock',
+          url: `${SITE.domain}/tours/${tour.slug}/`,
+        },
+      }
+    : {}),
 };
 
 const faqSchema = {
@@ -88,8 +95,8 @@ const breadcrumbSchema = {
       <div>
         <div class="quick-facts" style="margin-top: 0;">
           <div class="fact-item">
-            <div class="fact-label">Prices Start At</div>
-            <div class="fact-val">${tour.startingPriceUsd} USD / person</div>
+            <div class="fact-label">{hasPrice ? 'Prices Start At' : 'Pricing & Availability'}</div>
+            <div class="fact-val">{hasPrice ? `$${tour.startingPriceUsd} USD / person` : (tour.priceInquiryLabel || 'Inquire for Price')}</div>
           </div>
           <div class="fact-item">
             <div class="fact-label">Duration</div>
@@ -106,7 +113,13 @@ const breadcrumbSchema = {
         </div>
 
         <div class:list={['policy-callout', { emerald: !tour.isSemiPrivate }]}>
-          <strong>{tour.isSemiPrivate ? 'Important ATM Cave Privacy & Pre-Booking Notice:' : '100% Private Experience Guarantee:'}</strong>{' '}
+          <strong>
+            {tour.slug === 'atm-cave-tour-belize'
+              ? 'Important ATM Cave Privacy & Pre-Booking Notice:'
+              : tour.slug === 'belize-cave-tubing-zipline-tour'
+                ? 'Private Cave Tubing · Joint Zip Lining Notice:'
+                : '100% Private Experience Guarantee:'}
+          </strong>{' '}
           {tour.privacyNote}
         </div>
 
@@ -209,14 +222,26 @@ const breadcrumbSchema = {
         <div class="sidebar-card">
           <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap;">
             <div>
-              <div class="price-label">Direct Prices Start At</div>
-              <div class="price-value" style="font-size: 2rem;">
-                ${tour.startingPriceUsd} <span class="price-unit">USD / person</span>
-              </div>
+              <div class="price-label">{hasPrice ? 'Direct Prices Start At' : 'Custom Private Rate'}</div>
+              {hasPrice ? (
+                <div class="price-value" style="font-size: 2rem;">
+                  ${tour.startingPriceUsd} <span class="price-unit">USD / person</span>
+                </div>
+              ) : (
+                <div class="price-value" style="font-size: 1.55rem;">
+                  {tour.priceInquiryLabel || 'Inquire for Price'}
+                </div>
+              )}
             </div>
-            <span style="font-size: 0.78rem; color: var(--terracotta); font-weight: 700;">
-              vs. ~${tour.otaTypicalUsd} on Viator / Booking Sites
-            </span>
+            {hasPrice && tour.otaTypicalUsd > 0 ? (
+              <span style="font-size: 0.78rem; color: var(--terracotta); font-weight: 700;">
+                vs. ~${tour.otaTypicalUsd} on Viator / Booking Sites
+              </span>
+            ) : (
+              <span style="font-size: 0.78rem; color: var(--emerald-800); font-weight: 700;">
+                Subject to Availability
+              </span>
+            )}
           </div>
 
           <p style="font-size: 0.85rem; color: var(--ink-600); margin: 0.5rem 0 0;">
@@ -230,7 +255,7 @@ const breadcrumbSchema = {
                   <strong>{tier.label}</strong>
                   {tier.note && <div style="font-size: 0.76rem; color: var(--ink-600);">{tier.note}</div>}
                 </div>
-                <strong>From ${tier.perPersonFrom}/pp</strong>
+                <strong>{tier.perPersonFrom > 0 ? `From $${tier.perPersonFrom}/pp` : 'Inquire for Price'}</strong>
               </li>
             ))}
             <li class="tier-row">
@@ -246,7 +271,7 @@ const breadcrumbSchema = {
               </a>
             ) : (
               <button type="button" class="btn btn-primary btn-block" data-open-booking data-tour={tour.slug}>
-                Book Your Tour — Check Availability
+                {hasPrice ? 'Book Your Tour — Check Availability' : 'Inquire for Price & Availability'}
               </button>
             )}
             <a href={waUrl} target="_blank" rel="noopener" class="btn btn-whatsapp btn-block">
@@ -281,10 +306,10 @@ const breadcrumbSchema = {
             <h2 style="margin-bottom: 0.15rem;">More Moments from {tour.shortTitle}</h2>
           </div>
           <button type="button" class="btn btn-primary btn-sm" data-open-booking data-tour={tour.slug}>
-            Book Your Tour &rarr;
+            {hasPrice ? 'Book Your Tour' : 'Check Availability'} &rarr;
           </button>
         </div>
-        <div class="grid-4" style="gap: 0.9rem;">
+        <div class={extraPhotos.length === 6 ? 'grid-3' : 'grid-4'} style="gap: 0.9rem;">
           {extraPhotos.map((photo) => (
             <figure style="margin: 0; border-radius: var(--radius-md); overflow: hidden; aspect-ratio: 4 / 3; border: 1px solid var(--border-warm);">
               <img src={photo.src} alt={photo.alt} style="width: 100%; height: 100%; object-fit: cover;" decoding="async" />

@@ -6,7 +6,7 @@ import { MAINLAND_PACKAGES } from '../data/packages';
 const bookingOptions = [
   ...FLAGSHIP_TOURS.map((t) => ({
     id: t.slug,
-    label: `${t.shortTitle} (From $${t.startingPriceUsd}/pp)`,
+    label: t.startingPriceUsd > 0 ? `${t.shortTitle} (From $${t.startingPriceUsd}/pp)` : `${t.shortTitle} (Inquire for Price)`,
     isAtm: Boolean(t.isSemiPrivate),
     tiers: t.priceTiers,
     baseFrom: t.startingPriceUsd,
@@ -220,25 +220,36 @@ const bookingOptions = [
         totalDisplay.textContent = s.guests <= 4
           ? `1–4 guests (+$${s.opt.extraPax}/extra)`
           : `${s.guests} guests total`;
-        policyNote.textContent = 'Optional Belize Zoo stop along the way for +$45 USD/person (all fees included). Free 48-hr cancellation.';
+        policyNote.textContent = 'Optional en-route stops: The Belize Zoo (+$45/person) or Private Cave Tubing (+$75/person) with all entrance fees included. Free 48-hr cancellation.';
+      } else if (!s.opt.baseFrom || s.opt.baseFrom <= 0) {
+        rateBadge.textContent = s.promoValid ? '✓ DIRECTBELIZE Unlocked' : 'Subject to Availability';
+        priceDisplay.textContent = 'Inquire for Price';
+        totalDisplay.textContent = `Custom quote (${s.guests >= 7 ? '7+' : s.guests} guests)`;
+        policyNote.textContent = 'Pricing depends on availability & group size. Submit your preferred date below and our local San Ignacio team will confirm availability and send your exact private quote.';
       } else {
         rateBadge.textContent = s.promoValid
           ? '✓ DIRECTBELIZE Unlocked'
-          : (s.opt.id === 'atm-cave-tour-belize' ? 'Private Transport · Max-6 Cave' : '100% Private Tour');
+          : (s.opt.id === 'atm-cave-tour-belize'
+              ? 'Private Transport · Max-6 Cave'
+              : s.opt.id === 'belize-cave-tubing-zipline-tour'
+                ? 'Private Tubing · Joint Zip Line'
+                : '100% Private Tour');
         priceDisplay.textContent = `From $${s.unitRate} USD/pp`;
         totalDisplay.textContent = s.guests >= 7
           ? `Custom 7+ rate · From $${s.total}`
           : `Est. $${s.total} (${s.guests} guests)${s.promoValid ? ' · Discount unlocked!' : ''}`;
         policyNote.textContent = s.opt.id === 'atm-cave-tour-belize'
           ? `ATM Cave requires advance pre-booking (100% private transport + max-6 cave group) with a 50% refund upon cancellation. All fees, lunch, gear & towels included.`
-          : `Prices start at $${s.opt.baseFrom}/person (group & combo rates vary). Includes park entrance fees, Belizean lunch, cold bottled water & gear/towels. Free 48-hr cancel (72 hrs Tikal).`;
+          : s.opt.id === 'belize-cave-tubing-zipline-tour'
+            ? `Starting at $${s.opt.baseFrom}/person: 100% private AC transport & private cave tubing paired with a joint rainforest zip line course. Fees, lunch, gear & towels included.`
+            : `Prices start at $${s.opt.baseFrom}/person (group & combo rates vary). Includes park entrance fees, Belizean lunch, cold bottled water & gear/towels. Free 48-hr cancel (72 hrs Tikal).`;
       }
     }
 
     function buildSummaryMessage() {
       const s = getCurrentSelection();
       return [
-        `Hi CMATours team! I'd like to check availability & request a direct card payment link:`,
+        `Hi CMATours team! I'd like to check availability & request a direct quote/card link:`,
         `• Tour/Service: ${s.opt.label}`,
         `• Private Group Size: ${s.guests >= 7 ? '7+ Guests' : s.guests + ' Guests'}`,
         `• Start Date: ${dateInput?.value || 'Flexible'}`,
@@ -247,7 +258,7 @@ const bookingOptions = [
         `• Name: ${nameInput?.value || 'Guest'}`,
         `• Email: ${emailInput?.value || 'Not provided'}`,
         s.promoValid ? `• Direct Discount Code Applied: ${siteConfig.promoCode} (please apply my exclusive direct discount!)` : '',
-        `• Estimated Starting Total: From $${s.total} USD`,
+        s.opt.baseFrom > 0 ? `• Estimated Starting Total: From $${s.total} USD` : `• Pricing: Please share current rate & availability`,
       ].filter(Boolean).join('\n');
     }
 

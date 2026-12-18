@@ -7,13 +7,13 @@
   "privacyBadge": "100% Private Local Immersion",
   "privacyNote": "100% private cultural day in the heart of San Ignacio—all entrance fees, chocolate workshop, authentic Belizean lunch & bottled water included.",
   "cancellationNote": "Free cancellation or rescheduling up to 48 hours before departure.",
-  "startingPriceUsd": 115,
-  "otaTypicalUsd": 145,
+  "startingPriceUsd": 120,
+  "otaTypicalUsd": 155,
   "priceTiers": [
     {
       "label": "Standard Private Rate (2–4+ Guests)",
       "guests": "2+",
-      "perPersonFrom": 115,
+      "perPersonFrom": 120,
       "note": "All fees, chocolate making, Iguana Exhibit, lunch & water included"
     }
   ],
@@ -29,7 +29,7 @@
   ],
   "imageAlt": "Woven basket brimming with roasted organic Belizean cacao beans and fresh cacao pods",
   "metaTitle": "San Ignacio Day Tour: Chocolate, Iguanas & Market | CMATours",
-  "metaDescription": "Private San Ignacio culture day: make stone-ground Maya chocolate, explore the Farmers Market, visit the Green Iguana Project & Cahal Pech. From $115 USD.",
+  "metaDescription": "Private San Ignacio Day culture tour: make stone-ground Maya chocolate, explore the Farmers Market, visit the Green Iguana Project & Cahal Pech. From $120 USD.",
   "tagline": "Grind organic cacao on volcanic stone, taste tropical fruits at the San Ignacio Market, meet endangered Green Iguanas, and tour Cahal Pech.",
   "overview": [
     "Belize's heart lives in the flavors, crafts, and traditions of San Ignacio's Maya and Mestizo communities. Our signature 'San Ignacio Day' is the perfect relaxed, 100% private immersion for families, foodies, and travelers wanting a breather between big jungle expeditions.",
@@ -90,6 +90,14 @@
     }
   ],
   "extraPhotos": [
+    {
+      "src": "/images/guests-belize-cacao-tasting.webp",
+      "alt": "Smiling CMATours guests tasting fresh organic cacao inside a Belize cacao grove"
+    },
+    {
+      "src": "/images/guests-san-ignacio-fresh-coconuts.webp",
+      "alt": "Happy travelers sipping fresh cold coconut water at the San Ignacio Farmers Market"
+    },
     {
       "src": "/images/maya-chocolate-metate-grinding.webp",
       "alt": "Maya women stone-grinding roasted cacao on a traditional metate and pouring warm chocolate"

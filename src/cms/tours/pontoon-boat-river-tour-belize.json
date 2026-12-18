@@ -7,13 +7,13 @@
   "privacyBadge": "100% Private River Cruise",
   "privacyNote": "Relaxing 100% private pontoon cruise along scenic Vaca Lake canyon—hidden waterfalls, wildlife spotting, lunch, fees & towels included.",
   "cancellationNote": "Free cancellation or rescheduling up to 48 hours before departure.",
-  "startingPriceUsd": 135,
-  "otaTypicalUsd": 175,
+  "startingPriceUsd": 155,
+  "otaTypicalUsd": 205,
   "priceTiers": [
     {
       "label": "Standard Private Rate (2–4+ Guests)",
       "guests": "2+",
-      "perPersonFrom": 135,
+      "perPersonFrom": 155,
       "note": "All fees, lunch, fresh towels & bottled water included"
     }
   ],
@@ -29,7 +29,7 @@
   ],
   "imageAlt": "Aerial view of the pontoon boat anchored beside a hidden emerald jungle waterfall cove on Vaca Lake",
   "metaTitle": "Private Jungle Pontoon Boat Waterfall Tour Belize | CMATours",
-  "metaDescription": "Cruise serene Vaca Lake canyon on a private pontoon boat from San Ignacio—spot howler monkeys, swim under secluded waterfalls & enjoy lunch. From $135 USD.",
+  "metaDescription": "Cruise serene Vaca Lake canyon on a private pontoon boat from San Ignacio—spot howler monkeys, swim under secluded waterfalls & enjoy lunch. From $155 USD.",
   "tagline": "Glide peacefully through emerald jungle cliffs on Vaca Lake, swim beneath hidden lakeside waterfalls, and enjoy lunch surrounded by nature.",
   "overview": [
     "Looking for a scenic, relaxing waterfall day that's easy on the legs and magical for all ages? Our private Jungle Pontoon Boat Tour winds deep into the lush canyon of Vaca Lake along the Macal River, spotting howler monkeys, spider monkeys, iguanas, and tropical birds perched right along the limestone walls.",

@@ -64,9 +64,23 @@ const galleryItems = PAGE_HEADERS.aboutGallery || [];
       <div class="grid-3">
         {FOUNDERS.map((founder) => (
           <article class="card">
-            <div class="card-media" style="aspect-ratio: 4 / 3;">
-              <img src={founder.image} alt={`${founder.name} — ${founder.role}`} decoding="async" />
-            </div>
+            {founder.image ? (
+              <div class="card-media" style="aspect-ratio: 4 / 3;">
+                <img src={founder.image} alt={`${founder.name} — ${founder.role}`} decoding="async" />
+              </div>
+            ) : (
+              <div
+                style="aspect-ratio: 4 / 3; background: linear-gradient(145deg, var(--emerald-900) 0%, var(--emerald-700) 100%); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.55rem; color: #ffffff; text-align: center; padding: 1.25rem;"
+                aria-label={`${founder.name} portrait coming soon`}
+              >
+                <div style="width: 68px; height: 68px; border-radius: 999px; background: rgba(255,255,255,0.14); border: 2px solid rgba(229,169,59,0.78); display: flex; align-items: center; justify-content: center; font-family: var(--font-display); font-size: 1.45rem; font-weight: 700; color: var(--gold);">
+                  {founder.name.split(' ').map((w: string) => w[0]).join('').slice(0, 2).toUpperCase()}
+                </div>
+                <span style="font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 700; color: rgba(255,255,255,0.82);">
+                  Co-Founder &amp; Licensed Guide · Photo Coming Soon
+                </span>
+              </div>
+            )}
             <div class="card-body">
               <span class="eyebrow" style="font-size: 0.72rem; margin-bottom: 0.25rem;">{founder.specialty}</span>
               <h3 class="card-title">{founder.name}</h3>

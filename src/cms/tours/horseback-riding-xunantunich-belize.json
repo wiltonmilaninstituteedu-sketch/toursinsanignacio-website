@@ -7,14 +7,14 @@
   "privacyBadge": "100% Private Trail Ride",
   "privacyNote": "100% private horseback riding along tranquil Mopan River jungle trails—all entrance fees, authentic Belizean lunch & bottled water included.",
   "cancellationNote": "Free cancellation or rescheduling up to 48 hours before departure.",
-  "startingPriceUsd": 115,
-  "otaTypicalUsd": 150,
+  "startingPriceUsd": 0,
+  "otaTypicalUsd": 0,
   "priceTiers": [
     {
-      "label": "Standard Private Rate (2–4+ Guests)",
+      "label": "Private Horseback Riding Trail Adventure",
       "guests": "2+",
-      "perPersonFrom": 115,
-      "note": "All fees, horses, lunch & bottled water included"
+      "perPersonFrom": 0,
+      "note": "Subject to availability — inquire for current rate (all fees, horses, lunch & water included)"
     }
   ],
   "duration": "4–5 Hours",
@@ -29,7 +29,7 @@
   ],
   "imageAlt": "Private horseback riding along jungle trails toward Xunantunich Maya Ruins in Belize",
   "metaTitle": "Horseback Riding Tour to Xunantunich Belize | CMATours",
-  "metaDescription": "Ride gentle horses along Mopan River jungle trails straight to Xunantunich Mayan Ruins on a 100% private San Ignacio tour. Fees & lunch included. From $115.",
+  "metaDescription": "Ride gentle horses along Mopan River jungle trails toward Xunantunich Mayan Ruins on a 100% private San Ignacio tour. Fees & lunch included. Inquire for availability.",
   "tagline": "Saddle up on gentle, well-cared-for Belizean horses and ride shaded riverbank trails right to the foothills of Xunantunich Maya Ruins.",
   "overview": [
     "Trade pavement for quiet jungle bridle paths on our 100% private Horseback Riding adventure near San Ignacio. Suitable for complete beginners and experienced riders alike, our calm, well-loved horses carry you past tropical pastures, ceiba trees, and sparkling bends of the Mopan River toward the majestic limestone ridge of Xunantunich.",
@@ -100,5 +100,7 @@
       "src": "/images/xunantunich-plaza-panorama.webp",
       "alt": "Sweeping hilltop views over the Xunantunich temples and Mopan River valley"
     }
-  ]
+  ],
+  "priceInquiryLabel": "Inquire for Price",
+  "soloNote": "Subject to ranch & horse availability · Message for current private rate"
 }

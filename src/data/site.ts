@@ -99,6 +99,7 @@ export const PAGE_HEADERS = {
   homeBentoCulture: '/images/maya-village-culture-day.webp',
   homeBentoBirding: '/images/belize-birding-tour.webp',
   homeTestimonialPhoto: '/images/tour-guests-maya-temple.webp',
+  homeGallery: [] as { src: string; alt: string }[],
   tours: '/images/hero-river-valley-aerial.webp',
   packages: '/images/caracol-caana-temple.webp',
   transfers: '/images/belize-airport-private-transfer.webp',

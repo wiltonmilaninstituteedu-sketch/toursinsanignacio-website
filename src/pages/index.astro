@@ -27,23 +27,26 @@ const shortHeroLabels: Record<string, string> = {
   'caracol-maya-ruins-tour': 'Caracol & Waterfalls ($145)',
   'barton-creek-cave-butterfly-tour': 'Barton Creek & Butterflies ($145)',
   'xunantunich-maya-ruins-tour': 'Xunantunich & Cahal Pech ($145)',
-  'belize-cave-tubing-zipline-tour': 'Cave Tubing & Zip Line ($170)',
+  'belize-cave-tubing-zipline-tour': 'Cave Tubing & Zip Line ($160)',
   'tikal-day-tour-from-san-ignacio': 'Tikal in Guatemala ($200)',
   'belize-birding-tour-san-ignacio': 'Belize Birding Tour ($95)',
   'atm-cave-tour-belize': 'ATM Cave — Pre-Book ($160)',
   'crystal-cave-belize-tour': 'Crystal Cave Expedition ($135)',
-  'san-ignacio-culture-chocolate-tour': 'San Ignacio Culture Day ($115)',
-  'maya-cooking-class-culture-belize': 'Maya Cooking & Culture ($125)',
-  'pontoon-boat-river-tour-belize': 'Pontoon Boat River Tour ($135)',
-  'horseback-riding-xunantunich-belize': 'Horseback Riding Tour ($115)',
+  'san-ignacio-culture-chocolate-tour': 'San Ignacio Day ($120)',
+  'maya-cooking-class-culture-belize': 'Maya Cooking & Culture (Inquire)',
+  'pontoon-boat-river-tour-belize': 'Pontoon Boat River Tour ($155)',
+  'horseback-riding-xunantunich-belize': 'Horseback Riding (Inquire)',
   'mountain-pine-ridge-waterfalls-tour': 'Pine Ridge Waterfalls ($110)',
   '3-day-classic-cayo': '3-Day Belize Escape ($350)',
-  '4-day-maya-caves-explorer': '4-Day Belize Explorer ($510)',
-  '5-day-ultimate-mainland-tikal': '5-Day Belize + Tikal ($710)',
+  '4-day-maya-caves-explorer': '4-Day Belize Explorer ($500)',
+  '5-day-ultimate-mainland-tikal': '5-Day Belize + Tikal ($700)',
 };
 
 const heroDropdownOptions = [
-  ...FLAGSHIP_TOURS.map((t) => ({ id: t.slug, label: shortHeroLabels[t.slug] || `${t.shortTitle} ($${t.startingPriceUsd})` })),
+  ...FLAGSHIP_TOURS.map((t) => ({
+    id: t.slug,
+    label: shortHeroLabels[t.slug] || (t.startingPriceUsd > 0 ? `${t.shortTitle} ($${t.startingPriceUsd})` : `${t.shortTitle} (Inquire)`),
+  })),
   ...MAINLAND_PACKAGES.map((p) => ({ id: p.id, label: shortHeroLabels[p.id] || `${p.name} ($${p.startingPriceUsd})` })),
   { id: 'bze-airport-transfer', label: 'BZE Airport Transfer ($150)' },
 ];
@@ -398,6 +401,31 @@ const waDirect = buildWhatsAppUrl(
       </div>
     </div>
   </section>
+
+  <!-- 7.5 AUTHENTIC GUEST & TOUR PHOTO GALLERY STRIP (100% EDITABLE IN PAGES CMS) -->
+  {PAGE_HEADERS.homeGallery && PAGE_HEADERS.homeGallery.length > 0 && (
+    <section class="section" style="padding-bottom: 1.5rem;">
+      <div class="container">
+        <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1rem; margin-bottom: 1.65rem;">
+          <div style="max-width: 680px;">
+            <span class="eyebrow">100% Real Belize Adventures · Zero Stock Photos</span>
+            <h2 style="margin-bottom: 0.25rem;">Real Moments from Our Private Inland Tours</h2>
+            <p style="margin: 0; font-size: 0.96rem; color: var(--ink-600);">
+              From soaring over rainforest rivers and canoeing ancient caves to climbing Maya pyramids and tasting fresh cacao—see what touring privately with our Cayo family feels like.
+            </p>
+          </div>
+          <a href="/reviews/" class="btn btn-outline btn-sm">See Guest Reviews &amp; Photos &rarr;</a>
+        </div>
+        <div class="grid-4" style="gap: 0.85rem;">
+          {PAGE_HEADERS.homeGallery.map((photo: { src: string; alt: string }) => (
+            <figure style="margin: 0; border-radius: var(--radius-md); overflow: hidden; aspect-ratio: 4 / 3; border: 1px solid var(--border-warm);">
+              <img src={photo.src} alt={photo.alt} loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover;" />
+            </figure>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
 
   <!-- 8. FULL-BLEED ROUNDED PHOTO CTA BANNER (VISUAL BREATHER + HIGH-CONVERTING BOOKING CTA) -->
   <section class="section">

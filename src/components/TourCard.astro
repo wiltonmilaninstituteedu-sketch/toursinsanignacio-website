@@ -33,10 +33,21 @@ const { tour } = Astro.props;
     </p>
     <div class="card-footer">
       <div class="price-block">
-        <span class="price-label">Prices start at</span>
-        <span class="price-value">
-          ${tour.startingPriceUsd} <span class="price-unit">USD / pp</span>
-        </span>
+        {tour.startingPriceUsd > 0 ? (
+          <>
+            <span class="price-label">Prices start at</span>
+            <span class="price-value">
+              ${tour.startingPriceUsd} <span class="price-unit">USD / pp</span>
+            </span>
+          </>
+        ) : (
+          <>
+            <span class="price-label">Subject to Availability</span>
+            <span class="price-value" style="font-size: 1.05rem;">
+              {tour.priceInquiryLabel || 'Inquire for Price'}
+            </span>
+          </>
+        )}
       </div>
       <a href={`/tours/${tour.slug}/`} class="btn btn-emerald btn-sm">
         Explore Tour &rarr;

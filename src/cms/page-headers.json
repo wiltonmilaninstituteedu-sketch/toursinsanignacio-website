@@ -32,12 +32,16 @@
       "alt": "Tikal Temple I Grand Jaguar on a private day tour from San Ignacio"
     },
     {
-      "src": "/images/cave-tubing-cavern-portal.webp",
-      "alt": "Sunlight streaming into the limestone cavern on a private Belize cave tubing tour"
+      "src": "/images/guests-cave-tubing-turquoise-lagoon.webp",
+      "alt": "Travelers floating privately on crystal turquoise waters at Nohoch Che'en"
     },
     {
       "src": "/images/xunantunich-stucco-frieze.webp",
       "alt": "Carved ancient Maya stucco frieze atop El Castillo at Xunantunich"
+    },
+    {
+      "src": "/images/guests-ziplining-canopy-glide.webp",
+      "alt": "Guest gliding through the green Belizean rainforest canopy on a zip line"
     },
     {
       "src": "/images/san-antonio-maya-potter-smile.webp",
@@ -50,6 +54,14 @@
     {
       "src": "/images/san-ignacio-farmers-market-produce.webp",
       "alt": "Fresh Belizean tropical fruits and peppers at the San Ignacio Farmers Market"
+    },
+    {
+      "src": "/images/guests-xunantunich-plaza-walk.webp",
+      "alt": "Private tour guests exploring the sunlit Maya plazas of Xunantunich"
+    },
+    {
+      "src": "/images/guests-san-ignacio-market-crafts.webp",
+      "alt": "Traveler browsing handmade Belizean woven crafts at the San Ignacio Market"
     }
   ],
   "reviews": "/images/xunantunich-guests-climbing.webp",
@@ -59,16 +71,32 @@
       "alt": "Private CMATours guests with their local Belizean guide at Caracol Maya Ruins"
     },
     {
-      "src": "/images/cave-tubing-river-group.webp",
-      "alt": "Travelers floating on turquoise river waters beneath limestone caves in Belize"
+      "src": "/images/guests-ziplining-belize-smiles.webp",
+      "alt": "Three smiling travelers in helmets enjoying Belize rainforest zip lining"
     },
     {
       "src": "/images/barton-creek-paddle.webp",
       "alt": "Family smiling while canoeing out of Barton Creek Cave in San Ignacio"
     },
     {
+      "src": "/images/guests-atm-cave-river-smiles.webp",
+      "alt": "Smiling explorers crossing the jungle stream on the way to ATM Cave"
+    },
+    {
+      "src": "/images/guests-cave-tubing-turquoise-lagoon.webp",
+      "alt": "Travelers floating in glowing turquoise cave waters at Nohoch Che'en"
+    },
+    {
+      "src": "/images/guests-belize-cacao-tasting.webp",
+      "alt": "Guests tasting freshly harvested organic Belizean cacao in the rainforest"
+    },
+    {
+      "src": "/images/guests-san-ignacio-fresh-coconuts.webp",
+      "alt": "Travelers sipping fresh coconuts at San Ignacio Farmers Market"
+    },
+    {
       "src": "/images/ziplining-happy-family-belize.webp",
-      "alt": "Happy private tour guests geared up for rainforest zip lining in Belize"
+      "alt": "Happy family geared up under the thatched zip line launch deck in Belize"
     }
   ],
   "guides": "/images/tikal-temple-pyramids.webp",
@@ -76,5 +104,39 @@
   "contact": "/images/cahal-pech-royal-courtyard.webp",
   "tripPlanner": "/images/hero-san-ignacio-belize-jungle.webp",
   "terms": "/images/hero-river-valley-aerial.webp",
-  "privacy": "/images/hero-river-valley-aerial.webp"
+  "privacy": "/images/hero-river-valley-aerial.webp",
+  "homeGallery": [
+    {
+      "src": "/images/guests-ziplining-belize-smiles.webp",
+      "alt": "Smiling guests in helmets ready for rainforest canopy zip lining in Belize"
+    },
+    {
+      "src": "/images/guests-atm-cave-river-smiles.webp",
+      "alt": "Happy travelers wading across the Tapir Mountain jungle river to ATM Cave"
+    },
+    {
+      "src": "/images/guests-cave-tubing-turquoise-lagoon.webp",
+      "alt": "Private group floating on glowing turquoise river water at Nohoch Che'en"
+    },
+    {
+      "src": "/images/barton-creek-paddle.webp",
+      "alt": "Family smiling while canoeing out of Barton Creek Cave in San Ignacio"
+    },
+    {
+      "src": "/images/xunantunich-guests-climbing.webp",
+      "alt": "Private tour guests climbing the limestone steps of El Castillo at Xunantunich"
+    },
+    {
+      "src": "/images/guests-belize-cacao-tasting.webp",
+      "alt": "Travelers tasting fresh organic cacao pods inside a lush Belizean cacao grove"
+    },
+    {
+      "src": "/images/guests-san-ignacio-fresh-coconuts.webp",
+      "alt": "Guests enjoying fresh cold coconut water at the Saturday San Ignacio Market"
+    },
+    {
+      "src": "/images/caracol-rio-frio-cave-guests.webp",
+      "alt": "Private travelers standing beneath the massive 65-foot arch of Rio Frio Cave"
+    }
+  ]
 }

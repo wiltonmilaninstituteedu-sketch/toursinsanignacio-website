@@ -57,9 +57,12 @@ content:
             - Culture & Birding
             - Waterfalls & Adventure
       - name: startingPriceUsd
-        label: Starting Price (USD / person)
+        label: Starting Price (USD / person — set to 0 to show "Inquire for Price")
         type: number
         required: true
+      - name: priceInquiryLabel
+        label: Inquiry Price Text (shown when Starting Price is 0, e.g. "Inquire for Price")
+        type: string
       - name: otaTypicalUsd
         label: Typical Viator / Booking Site Price (USD)
         type: number
@@ -618,6 +621,22 @@ content:
       - name: homeTestimonialPhoto
         label: Homepage "Why Travelers Book Direct" Side Photo
         type: image
+      - name: homeGallery
+        label: Homepage "Real Moments from Our Private Inland Tours" Photo Gallery
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{index}. {alt}'
+        fields:
+          - name: src
+            label: Photo
+            type: image
+            required: true
+          - name: alt
+            label: Photo Description (SEO Alt Text)
+            type: string
+            required: true
       - name: tours
         label: All Tours Page Header Photo (/tours/)
         type: image
