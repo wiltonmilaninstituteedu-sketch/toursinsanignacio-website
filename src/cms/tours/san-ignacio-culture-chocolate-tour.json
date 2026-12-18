@@ -5,7 +5,7 @@
   "shortTitle": "San Ignacio Day (Culture & Chocolate)",
   "category": "Culture & Birding",
   "privacyBadge": "100% Private Local Immersion",
-  "privacyNote": "100% private cultural day in the heart of San Ignacio—all entrance fees, chocolate workshop, authentic Belizean lunch & bottled water included.",
+  "privacyNote": "100% private cultural day in the heart of San Ignacio—all attraction entrance fees, chocolate workshop, private A/C vehicle & cold bottled water included. Lunch is not included, and your guide will gladly take you to a favorite local San Ignacio restaurant to dine.",
   "cancellationNote": "Free cancellation or rescheduling up to 48 hours before departure.",
   "startingPriceUsd": 120,
   "otaTypicalUsd": 155,
@@ -14,7 +14,7 @@
       "label": "Standard Private Rate (2–4+ Guests)",
       "guests": "2+",
       "perPersonFrom": 120,
-      "note": "All fees, chocolate making, Iguana Exhibit, lunch & water included"
+      "note": "All entrance fees, chocolate making, Iguana Exhibit & water included (local restaurant lunch stop optional at own expense)"
     }
   ],
   "duration": "5–6 Hours (Full Culture Day)",
@@ -33,14 +33,14 @@
   "tagline": "Grind organic cacao on volcanic stone, taste tropical fruits at the San Ignacio Market, meet endangered Green Iguanas, and tour Cahal Pech.",
   "overview": [
     "Belize's heart lives in the flavors, crafts, and traditions of San Ignacio's Maya and Mestizo communities. Our signature 'San Ignacio Day' is the perfect relaxed, 100% private immersion for families, foodies, and travelers wanting a breather between big jungle expeditions.",
-    "Sample seasonal tropical fruits at the bustling San Ignacio Farmers Market, roast and stone-grind cacao into traditional Maya chocolate, interact gently with endangered Green Iguanas at the Conservation Project, and explore hilltop Cahal Pech—with all entrance fees, authentic Belizean lunch, and cold bottled water included."
+    "Sample seasonal tropical fruits at the bustling San Ignacio Farmers Market, roast and stone-grind cacao into traditional Maya chocolate, interact gently with endangered Green Iguanas at the Conservation Project, and explore hilltop Cahal Pech—with all entrance fees and cold bottled water included. When you're ready to eat, your private guide will take you to a great local San Ignacio restaurant so you can choose your favorite Belizean dishes for lunch at your own pace."
   ],
   "highlights": [
     "Hands-on Maya bean-to-bar chocolate workshop—roast, grind, and sip organic cacao",
     "Guided tasting stroll through the colorful San Ignacio Farmers Market",
     "Up-close encounter at the Green Iguana Conservation Project (kids adore this!)",
     "Explore shaded Cahal Pech Maya Ruins overlooking San Ignacio",
-    "All entrance fees, authentic Belizean lunch & cold bottled water included"
+    "All attraction entrance fees & cold bottled water included—plus a stop at a great local restaurant for lunch (at your own expense)"
   ],
   "itinerary": [
     {
@@ -60,16 +60,17 @@
     },
     {
       "time": "1:00 PM",
-      "title": "Authentic Belizean Lunch & Cahal Pech",
-      "detail": "Enjoy traditional Belizean cuisine, then wander Cahal Pech's tranquil royal plazas before drop-off."
+      "title": "Local Restaurant Lunch Stop & Cahal Pech",
+      "detail": "Your guide takes you to a favorite local San Ignacio restaurant to order lunch (not included), followed by a relaxed tour of hilltop Cahal Pech before hotel drop-off."
     }
   ],
   "included": [
     "100% private AC vehicle & licensed local Belizean guide",
     "Chocolate workshop, Green Iguana Project & Cahal Pech entrance fees",
-    "Authentic Belizean lunch & cold bottled water"
+    "Cold bottled water throughout the day"
   ],
   "notIncluded": [
+    "Lunch at a local San Ignacio restaurant (your guide takes you to a great local spot to dine)",
     "Market souvenirs & guide gratuities (optional)"
   ],
   "whatToBring": [
@@ -77,8 +78,12 @@
   ],
   "faqs": [
     {
+      "question": "Is lunch included on the San Ignacio Day tour?",
+      "answer": "Lunch is not included on San Ignacio Day so you have the freedom to order whatever you crave—your private guide will take you to a great local San Ignacio restaurant to relax and enjoy lunch between stops!"
+    },
+    {
       "question": "Can we also do a traditional Maya Village Culture Day?",
-      "answer": "Yes! Ask our team about adding a San Antonio Maya Village option where you can make corn tortillas over a hearth and try traditional Maya pottery."
+      "answer": "Yes! Ask our team about our San Antonio Maya Women's Co-op cooking experience (which can also be paired with Xunantunich Maya Ruins) where you prepare a traditional Maya meal and make handmade corn tortillas enjoyed with coconut oil and salt."
     }
   ],
   "reviews": [

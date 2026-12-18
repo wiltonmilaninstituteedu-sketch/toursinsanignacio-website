@@ -1,27 +1,27 @@
 {
   "displayOrder": 13,
   "slug": "maya-cooking-class-culture-belize",
-  "name": "Private Maya Cooking Class & Village Culture Experience",
-  "shortTitle": "Maya Cooking Class & Culture",
+  "name": "Private San Antonio Maya Women's Co-op Cooking & Pottery Culture Tour",
+  "shortTitle": "Maya Cooking & Village Culture",
   "category": "Culture & Birding",
   "privacyBadge": "100% Private Cultural Immersion",
-  "privacyNote": "100% private hands-on Maya culinary & village heritage tour—all ingredients, cooking workshop, stone-ground cacao chocolate, family feast & bottled water included.",
+  "privacyNote": "100% private hands-on Maya cooking & village culture experience with the San Antonio Women's Co-op—formed by nine Mayan women empowering women and inspiring children. All ingredients, cooking session, traditional meal & cold bottled water included.",
   "cancellationNote": "Free cancellation or rescheduling up to 48 hours before departure.",
   "startingPriceUsd": 0,
-  "soloNote": "Subject to availability · Can be paired with Xunantunich or Cahal Pech",
+  "soloNote": "Subject to co-op availability · Also available paired with Xunantunich Ruins",
   "otaTypicalUsd": 0,
   "priceTiers": [
     {
-      "label": "Private Maya Cooking & Culture Experience",
+      "label": "San Antonio Women's Co-op Cooking & Culture",
       "guests": "2+",
       "perPersonFrom": 0,
-      "note": "Subject to availability — inquire for current rate (includes workshop, chocolate & feast)"
+      "note": "Subject to availability — inquire for current rate (hands-on cooking session, traditional meal & water included)"
     },
     {
-      "label": "Cooking Class + Xunantunich Combo",
+      "label": "Xunantunich + Maya Women's Co-op Cooking",
       "guests": "2+",
       "perPersonFrom": 0,
-      "note": "Custom full-day private ruins + traditional Maya cooking quote on request"
+      "note": "Full-day private ruins + San Antonio Women's Co-op cooking session (custom quote on request)"
     }
   ],
   "duration": "4–5 Hours (Half Day)",
@@ -35,46 +35,46 @@
     "/images/san-antonio-maya-pottery-wheel.webp"
   ],
   "imageAlt": "Traditional wooden kitchen table with stone metate, corn masa, and local Belizean ingredients",
-  "metaTitle": "Private Maya Cooking Class & Culture Tour Belize | CMATours",
-  "metaDescription": "Cook handmade corn tortillas on a wood-fired comal, grind Maya chocolate & learn traditional Belizean recipes on a private San Ignacio cultural tour. Inquire for availability.",
-  "tagline": "Step inside a welcoming Maya family kitchen in Cayo—grind corn by hand, press fresh tortillas on a wood-fired comal, craft chocolate, and share an unforgettable Belizean feast.",
+  "metaTitle": "San Antonio Maya Women's Co-op Cooking & Culture | CMATours",
+  "metaDescription": "Join the San Antonio Women's Co-op in Belize for a private Maya cooking session—make handmade corn tortillas with coconut oil & salt and support nine Maya women.",
+  "tagline": "Join the nine Mayan women of the San Antonio Women's Co-op to cook a traditional Maya meal, press handmade corn tortillas with coconut oil and salt, and experience authentic Belizean village culture.",
   "overview": [
-    "Want to go deeper than sightseeing and truly connect with the living Maya heritage of Belize? Our 100% private Maya Cooking Class & Village Culture Experience invites you into a warm local Cayo kitchen where traditional recipes have been passed down for generations.",
-    "Guided by local Belizean hosts, you'll harvest or prep fresh local ingredients, grind nixtamalized corn and organic cacao by hand on a volcanic stone metate, press handmade tortillas over a sizzling clay comal, and prepare classic Belizean Maya dishes seasoned with local recado spices—before sitting down together to enjoy the delicious meal you created."
+    "Want to go deeper than sightseeing and truly connect with the living Maya heritage of Belize? Our 100% private cultural tour brings you into peaceful San Antonio Village to spend time with the San Antonio Women's Co-op—formed by nine Mayan women dedicated to empowering local women, inspiring children, and preserving traditional Maya knowledge for future generations.",
+    "During your active, hands-on cooking session, you'll choose from a couple of traditional Maya menu options and work right beside the women to prepare an authentic meal from scratch. Learn the time-honored art of making fresh handmade corn tortillas over the fire and savor them warm with coconut oil and salt—a beloved local cultural treat! The cooperative also practices traditional Maya pottery, and you can inquire about adding a hands-on pottery demonstration or pairing your cooking session with Xunantunich Maya Ruins."
   ],
   "highlights": [
-    "100% private hands-on Maya cooking workshop hosted by warm local Belizean families",
-    "Make handmade corn tortillas from scratch over a traditional wood-fired clay comal",
-    "Roast and stone-grind organic Belizean cacao into rich, traditional Maya chocolate",
-    "Learn authentic recado spices, Belizean stews, and family kitchen traditions",
-    "Optional custom pairing with Xunantunich Mayan Ruins or San Ignacio Farmers Market"
+    "Active hands-on cooking session at the San Antonio Women's Co-op—choose from traditional Maya menu options and help prepare your meal",
+    "Learn to make fresh handmade corn tortillas and enjoy them warm with coconut oil and salt, a cherished Maya cultural treat",
+    "Meaningful community impact: directly supports the nine Mayan women of the San Antonio Women's Co-op empowering women and inspiring local children",
+    "Optional hands-on traditional Maya pottery session with the cooperative (or pair cooking with Xunantunich Maya Ruins)",
+    "100% private A/C transport, local Belizean guide, cooking session, traditional meal & cold bottled water included"
   ],
   "itinerary": [
     {
       "time": "8:30 AM",
-      "title": "Private Pickup & Local Market Ingredients",
-      "detail": "Meet your guide in San Ignacio and head out toward a traditional Maya village in Cayo District."
+      "title": "Private Pickup & Drive to San Antonio Village",
+      "detail": "Meet your guide in San Ignacio and enjoy a scenic drive into the picturesque Maya village of San Antonio in Cayo District."
     },
     {
       "time": "9:15 AM",
-      "title": "Hands-On Maya Cooking & Tortilla Making",
-      "detail": "Prep fresh local herbs, grind corn and recado spices, and press handmade tortillas over a warm clay comal."
+      "title": "Hands-On Cooking Session with the San Antonio Women's Co-op",
+      "detail": "Select from a couple of traditional Maya menu options, actively join in preparing the dishes, and learn to make fresh handmade corn tortillas enjoyed with coconut oil and salt."
     },
     {
-      "time": "10:45 AM",
-      "title": "Stone-Ground Maya Chocolate Making",
-      "detail": "Roast, peel, and grind organic Belizean cacao beans on a traditional stone metate."
+      "time": "11:15 AM",
+      "title": "Optional Traditional Maya Pottery & Artisan Visit",
+      "detail": "Meet the talented local artisans of the cooperative, see traditional Belizean clay pottery crafted by hand, and browse handmade pieces if you wish."
     },
     {
-      "time": "11:45 AM",
-      "title": "Traditional Maya Family Feast & Return",
-      "detail": "Sit down to enjoy the authentic Belizean meal you cooked together before relaxing on your private drive back to your hotel."
+      "time": "12:00 PM",
+      "title": "Share Your Traditional Maya Meal & Return",
+      "detail": "Sit down together to enjoy the delicious traditional Maya meal you helped cook before relaxing on your private drive back to San Ignacio."
     }
   ],
   "included": [
     "100% private A/C round-trip transport & licensed local Belizean guide",
-    "All fresh market ingredients, cooking workshop & Maya chocolate demonstration",
-    "Authentic Maya family feast lunch & cold bottled water"
+    "Hands-on Maya cooking session & ingredients with the San Antonio Women's Co-op",
+    "Traditional Maya meal you helped prepare & cold bottled water"
   ],
   "notIncluded": [
     "Guide & host gratuities (optional)"
@@ -84,12 +84,16 @@
   ],
   "faqs": [
     {
-      "question": "Can dietary restrictions (vegetarian, gluten-free, dairy-free) be accommodated?",
-      "answer": "Yes! Traditional Maya cooking is naturally corn-based and gluten-free, and because your tour is 100% private, our local hosts happily tailor vegetarian, dairy-free, or mild-spice menus with advance notice."
+      "question": "What makes the San Antonio Women's Co-op special?",
+      "answer": "Formed by nine Mayan women in San Antonio Village, the cooperative empowers local women, supports village artisans, and inspires children by preserving and sharing traditional Maya cooking and pottery knowledge with visitors."
     },
     {
-      "question": "Can we combine the Maya Cooking Class with Xunantunich Mayan Ruins?",
-      "answer": "Absolutely! Pairing Xunantunich Mayan Ruins in the morning with a hands-on Maya cooking & chocolate lunch is one of our favorite full-day private combos—message us with your preferred date and group size for current pricing and availability."
+      "question": "Can dietary restrictions (vegetarian, gluten-free, dairy-free) be accommodated?",
+      "answer": "Yes! Traditional Maya cooking is naturally corn-based and gluten-free, and guests choose from a couple of traditional menu options—just let us know your preferences ahead of time so the co-op hosts can prepare for your group."
+    },
+    {
+      "question": "Can we combine the Maya Women's Co-op Cooking Session with Xunantunich Mayan Ruins?",
+      "answer": "Yes! We offer a dedicated private Xunantunich & Maya Women's Co-op package combining Xunantunich Maya Ruins in the morning with the hands-on cooking session in San Antonio Village—inquire with your preferred date for current pricing and availability."
     }
   ],
   "reviews": [
@@ -107,15 +111,15 @@
     },
     {
       "src": "/images/san-antonio-maya-pottery-wheel.webp",
-      "alt": "Local Maya artisan shaping traditional Belizean red clay pottery on a wheel"
+      "alt": "Local Maya artisan shaping traditional Belizean clay pottery in San Antonio Village"
     },
     {
       "src": "/images/san-antonio-maya-potter-smile.webp",
-      "alt": "Smiling San Antonio Village master potter showcasing handmade clay vessels"
+      "alt": "Smiling San Antonio Village artisan showcasing handmade traditional clay vessels"
     },
     {
-      "src": "/images/maya-chocolate-metate-grinding.webp",
-      "alt": "Traditional Maya cacao stone grinding and organic chocolate crafting demonstration"
+      "src": "/images/san-ignacio-belize-town-sign.webp",
+      "alt": "Colorful San Ignacio Belize welcome landmark in the heart of Cayo District"
     }
   ],
   "priceInquiryLabel": "Inquire for Price"

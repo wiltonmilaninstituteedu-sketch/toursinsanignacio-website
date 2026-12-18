@@ -245,7 +245,9 @@ const breadcrumbSchema = {
           </div>
 
           <p style="font-size: 0.85rem; color: var(--ink-600); margin: 0.5rem 0 0;">
-            Zero hidden fees—park entrance fees, authentic Belizean lunch, cold bottled water &amp; gear/towels all included:
+            {tour.slug === 'san-ignacio-culture-chocolate-tour'
+              ? 'Zero hidden fees—all attraction entrance fees, chocolate workshop, private transport & cold bottled water included (your guide takes you to a favorite local restaurant for lunch):'
+              : 'Zero hidden fees—park entrance fees, authentic Belizean lunch, cold bottled water & gear/towels all included:'}
           </p>
 
           <ul class="tier-list">

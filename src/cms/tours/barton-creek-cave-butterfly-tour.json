@@ -9,9 +9,15 @@
   "privacyNote": "100% private AC transport, personal guide steering your canoe inside Barton Creek Cave, optional refreshing creek swim break (towels provided!), and Green Hills Butterfly Ranch.",
   "cancellationNote": "Free cancellation or rescheduling up to 48 hours before departure + 100% Weather/River-Closure Guarantee.",
   "startingPriceUsd": 145,
-  "soloNote": "Barton Creek Cave solo starts at $115/pp",
+  "soloNote": "Barton Creek + Butterflies $145 · Add Big Rock Falls $165 · Cave Solo $115",
   "otaTypicalUsd": 185,
   "priceTiers": [
+    {
+      "label": "Barton Creek, Green Hills & Big Rock Falls (Full Day)",
+      "guests": "2+",
+      "perPersonFrom": 165,
+      "note": "Finish the afternoon swimming beneath 150-ft Big Rock Falls · Fees, lunch, gear & towels included"
+    },
     {
       "label": "Barton Creek & Green Hills Package (Full Day)",
       "guests": "2+",
@@ -48,7 +54,8 @@
     "Barton Creek Cave standalone also available starting at $115/pp",
     "Zero strenuous hiking—ideal for families, couples, seniors & photography lovers (cameras allowed!)",
     "Take a refreshing swim break in the clear creek either before or after your cave canoe tour (towels provided!)",
-    "Scenic drive through an authentic traditional Mennonite farming village"
+    "Scenic drive through an authentic traditional Mennonite farming village",
+    "Full-Day Upgrade ($165/pp): Finish the afternoon swimming beneath majestic 150-ft Big Rock Falls!"
   ],
   "itinerary": [
     {

@@ -128,18 +128,25 @@
   ],
   "oneDayCombos": [
     {
-      "name": "Authentic Maya Cooking Class & Village Culture Day",
-      "startingPriceUsd": 0,
-      "duration": "Half / Full Day · Subject to Availability",
-      "image": "/images/maya-village-culture-day.webp",
-      "summary": "Learn traditional Maya cooking hands-on with a local family—grind fresh corn for handmade tortillas on a clay comal, craft stone-ground Maya chocolate, prepare classic Belizean stews, and savor the feast you cooked together."
+      "name": "Barton Creek Cave, Green Hills Butterfly Ranch & Big Rock Falls",
+      "startingPriceUsd": 165,
+      "duration": "Full Day · 100% Private",
+      "image": "/images/mountain-pine-ridge-rio-on-pools.webp",
+      "summary": "Canoe 1 mile inside ancient Barton Creek Cave, walk among iridescent Blue Morphos at Green Hills Butterfly Ranch, and finish the afternoon with a refreshing swim beneath 150-ft Big Rock Falls—all fees, lunch, towels & water included."
     },
     {
-      "name": "Maya Cooking Class + Xunantunich Mayan Ruins Combo",
+      "name": "Xunantunich Maya Ruins & San Antonio Maya Women's Co-op",
       "startingPriceUsd": 0,
       "duration": "Full Day · Subject to Availability",
       "image": "/images/maya-cooking-tortillas-fire.webp",
-      "summary": "Pair Belize's richest cultural flavors with ancient history: climb 130-ft El Castillo at Xunantunich in the morning, then roll handmade corn tortillas, stone-grind cacao, and enjoy a traditional Maya family lunch."
+      "summary": "Climb 130-ft El Castillo at Xunantunich in the morning, then join the nine Mayan women of the San Antonio Women's Co-op for a hands-on Maya cooking session—choosing from traditional menu options and making handmade corn tortillas enjoyed with coconut oil and salt."
+    },
+    {
+      "name": "San Antonio Maya Women's Co-op Cooking & Pottery Culture Day",
+      "startingPriceUsd": 0,
+      "duration": "Half / Full Day · Subject to Availability",
+      "image": "/images/maya-village-culture-day.webp",
+      "summary": "Support the nine Mayan women of the San Antonio Women's Co-op as you actively prepare a traditional Maya meal, press handmade corn tortillas enjoyed warm with coconut oil and salt, and explore local Maya pottery traditions."
     },
     {
       "name": "Barton Creek Cave & Green Hills Butterfly Ranch",
