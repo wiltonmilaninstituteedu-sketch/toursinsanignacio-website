@@ -25,9 +25,9 @@
   "galleryImages": [
     "/images/pontoon-boat-river-tour.webp",
     "/images/hero-river-valley-aerial.webp",
-    "/images/mountain-pine-ridge-rio-on-pools.webp"
+    "/images/pontoon-boat-vaca-lake.webp"
   ],
-  "imageAlt": "Private jungle pontoon boat river and waterfall cruise near San Ignacio Belize",
+  "imageAlt": "Aerial view of the pontoon boat anchored beside a hidden emerald jungle waterfall cove on Vaca Lake",
   "metaTitle": "Private Jungle Pontoon Boat Waterfall Tour Belize | CMATours",
   "metaDescription": "Cruise serene Vaca Lake canyon on a private pontoon boat from San Ignacio—spot howler monkeys, swim under secluded waterfalls & enjoy lunch. From $135 USD.",
   "tagline": "Glide peacefully through emerald jungle cliffs on Vaca Lake, swim beneath hidden lakeside waterfalls, and enjoy lunch surrounded by nature.",
@@ -85,20 +85,20 @@
   ],
   "extraPhotos": [
     {
-      "src": "/images/pontoon-boat-river-tour.webp",
-      "alt": "Cruising emerald jungle cliffs on a private Vaca Lake pontoon boat"
+      "src": "/images/pontoon-boat-vaca-lake.webp",
+      "alt": "Shaded double-deck river pontoon boat moored along the lush cliffs of Vaca Lake Belize"
     },
     {
-      "src": "/images/mountain-pine-ridge-rio-on-pools.webp",
-      "alt": "Refreshing freshwater jungle waterfalls in Cayo District Belize"
+      "src": "/images/pontoon-boat-hammock-relax.webp",
+      "alt": "Traveler relaxing in a colorful Belizean woven hammock aboard the river pontoon boat"
     },
     {
-      "src": "/images/hero-river-valley-aerial.webp",
-      "alt": "Scenic Macal River valley winding through pristine Belize rainforest"
+      "src": "/images/pontoon-boat-bbq-lunch.webp",
+      "alt": "Authentic Belizean BBQ chicken grilling fresh aboard the pontoon boat on the river"
     },
     {
-      "src": "/images/belize-birding-tour.webp",
-      "alt": "Tropical birds and wildlife along the quiet banks of Vaca Lake"
+      "src": "/images/pontoon-boat-jungle-waterfall.webp",
+      "alt": "Secluded jungle waterfall cascading into clear swimming waters along the pontoon route"
     }
   ]
 }

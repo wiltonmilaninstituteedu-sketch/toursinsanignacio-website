@@ -38,10 +38,10 @@
   "heroImage": "/images/xunantunich-maya-ruins.webp",
   "galleryImages": [
     "/images/xunantunich-maya-ruins.webp",
-    "/images/xunantunich-stucco-frieze.webp",
-    "/images/cahal-pech-maya-ruins.webp"
+    "/images/cahal-pech-maya-ruins.webp",
+    "/images/xunantunich-stucco-frieze.webp"
   ],
-  "imageAlt": "El Castillo pyramid at Xunantunich and hilltop palaces of Cahal Pech Maya Ruins Belize",
+  "imageAlt": "Towering El Castillo Maya pyramid rising over the emerald plaza at Xunantunich Belize",
   "metaTitle": "Xunantunich & Cahal Pech Ruins (Maya Day $145) | CMATours",
   "metaDescription": "Cross the hand-cranked ferry to Xunantunich Mayan Ruins & explore Cahal Pech ($145 Maya Day, fees & lunch included), or Xunantunich solo from $95 USD.",
   "tagline": "Cross a hand-cranked river ferry to climb 130-foot El Castillo at Xunantunich, then wander the shaded royal hilltop courtyards of Cahal Pech.",
@@ -112,20 +112,20 @@
   ],
   "extraPhotos": [
     {
-      "src": "/images/xunantunich-stucco-frieze.webp",
-      "alt": "Intricate ancient Maya stucco frieze atop El Castillo at Xunantunich"
+      "src": "/images/xunantunich-guests-climbing.webp",
+      "alt": "Small group climbing the ancient limestone staircase of El Castillo at Xunantunich"
     },
     {
-      "src": "/images/cahal-pech-maya-ruins.webp",
-      "alt": "Shaded royal limestone courtyards at Cahal Pech Mayan Ruins"
+      "src": "/images/cahal-pech-mayan-archway.webp",
+      "alt": "Iconic Maya corbelled stone archway inside the royal palace at Cahal Pech"
     },
     {
-      "src": "/images/tour-guests-maya-temple.webp",
-      "alt": "Private CMATours guests standing before ancient Belize temples"
+      "src": "/images/xunantunich-ridge-overlook.webp",
+      "alt": "Travelers walking the hilltop ridge overlooking Xunantunich plazas and Belize hills"
     },
     {
-      "src": "/images/xunantunich-maya-ruins.webp",
-      "alt": "Panoramic view of El Castillo temple at Xunantunich Belize"
+      "src": "/images/cahal-pech-royal-courtyard.webp",
+      "alt": "Shaded limestone courtyards and jungle trees at Cahal Pech Maya Ruins"
     }
   ]
 }

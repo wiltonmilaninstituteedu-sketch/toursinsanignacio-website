@@ -32,9 +32,9 @@
   "galleryImages": [
     "/images/caracol-maya-ruins-belize.webp",
     "/images/caracol-caana-temple.webp",
-    "/images/mountain-pine-ridge-rio-on-pools.webp"
+    "/images/caracol-rio-frio-cave-arch.webp"
   ],
-  "imageAlt": "Caana Sky Palace temple at Caracol Maya Ruins in the Chiquibul Rainforest Belize",
+  "imageAlt": "Sun-lit Caana Sky Palace temple rising into blue skies at Caracol Maya Ruins in Belize",
   "metaTitle": "Caracol Tour from San Ignacio Belize (2027) | CMATours",
   "metaDescription": "Our #1 private Caracol tour from San Ignacio: climb Caana Maya Ruins, walk Rio Frio Cave & swim Rio On Pools. All fees, lunch & towels included. From $145.",
   "tagline": "Climb Caana—still the tallest man-made structure in Belize—deep inside the Chiquibul jungle, then swim beneath Mountain Pine Ridge waterfalls.",
@@ -126,20 +126,20 @@
   ],
   "extraPhotos": [
     {
-      "src": "/images/caracol-caana-temple.webp",
-      "alt": "Climbing Caana sky palace temple at Caracol Mayan Ruins Belize"
+      "src": "/images/caracol-plaza-temples-panorama.webp",
+      "alt": "Wide panoramic view of Caracol main plaza and ancient Maya temples in Chiquibul forest"
     },
     {
-      "src": "/images/tour-guests-maya-temple.webp",
-      "alt": "CMATours guests exploring ancient Mayan temples in Belize"
+      "src": "/images/caracol-rio-frio-cave-guests.webp",
+      "alt": "Travelers standing beneath the giant 65-foot limestone arch of Rio Frio Cave"
     },
     {
       "src": "/images/mountain-pine-ridge-rio-on-pools.webp",
-      "alt": "Swimming in Rio On Pools waterfalls after Caracol Mayan Ruins"
+      "alt": "Refreshing natural granite waterfalls and swimming pools at Rio On Pools"
     },
     {
-      "src": "/images/hero-river-valley-aerial.webp",
-      "alt": "Lush Cayo rainforest canopy and Mountain Pine Ridge valley"
+      "src": "/images/tour-guests-maya-temple.webp",
+      "alt": "Local CMATours guide explaining Maya history to a private small group at Caracol"
     }
   ]
 }

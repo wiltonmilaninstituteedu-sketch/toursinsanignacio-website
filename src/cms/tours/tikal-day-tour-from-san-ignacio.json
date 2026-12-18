@@ -32,9 +32,9 @@
   "galleryImages": [
     "/images/tikal-guatemala-day-tour.webp",
     "/images/tikal-temple-pyramids.webp",
-    "/images/tour-guests-maya-temple.webp"
+    "/images/tikal-grand-plaza-view.webp"
   ],
-  "imageAlt": "Towering ancient Maya pyramids of Tikal National Park visited on a private day tour from San Ignacio Belize",
+  "imageAlt": "Tikal Temple I (Temple of the Great Jaguar) against crisp blue sky on a day tour from San Ignacio",
   "metaTitle": "Private Tikal Day Tour from San Ignacio Belize | CMATours",
   "metaDescription": "Visit UNESCO Tikal in Guatemala on a 100% private day tour from San Ignacio. Park fees, Belize border exit fee, lunch & border escort all included. From $200.",
   "tagline": "Stand above the Petén jungle canopy atop 200-foot Temple IV at UNESCO World Heritage Tikal—just 2 hours from San Ignacio with border exit fee & personal escort included.",
@@ -109,19 +109,19 @@
   "extraPhotos": [
     {
       "src": "/images/tikal-temple-pyramids.webp",
-      "alt": "Towering Mayan pyramids rising above the Petén rainforest at Tikal"
+      "alt": "Golden sunrise over ancient Maya temples rising above the Peten rainforest at Tikal"
     },
     {
-      "src": "/images/tikal-guatemala-day-tour.webp",
-      "alt": "Grand Plaza and Temple I on a private Tikal day trip from San Ignacio"
+      "src": "/images/tikal-grand-plaza-view.webp",
+      "alt": "Elevated panoramic view over Tikal Grand Plaza and North Acropolis pyramids"
     },
     {
-      "src": "/images/tour-guests-maya-temple.webp",
-      "alt": "Private CMATours guests exploring ancient Mayan temples"
+      "src": "/images/tikal-traveler-plaza.webp",
+      "alt": "Traveler admiring Temple I across the historic limestone plaza at Tikal National Park"
     },
     {
-      "src": "/images/belize-birding-tour.webp",
-      "alt": "Tropical toucans and wildlife spotted along Tikal rainforest trails"
+      "src": "/images/tikal-rainforest-canopy-temples.webp",
+      "alt": "Twin Tikal limestone pyramids emerging above the endless green Peten jungle canopy"
     }
   ]
 }

@@ -9,7 +9,7 @@
   "publishedDate": "2026-03-08",
   "author": "Wilton Ixtecoc",
   "heroImage": "/images/san-ignacio-chocolate-culture.webp",
-  "imageAlt": "Authentic Belizean chocolate, cacao, and culinary traditions in San Ignacio",
+  "imageAlt": "Roasted organic Belizean cacao beans, fresh pods, and traditional Maya chocolate basket",
   "excerpt": "From coconut-simmered Rice & Beans and warm breakfast Fry Jacks to Travelers Rum Punch and unexported Belikin Beer—here's your delicious guide to eating like a local in Belize.",
   "relatedTourSlug": "maya-cooking-class-culture-belize",
   "relatedTourLabel": "Book Private Maya Cooking Class & Village Feast ($125)",
@@ -25,9 +25,9 @@
         "Tamales / Bollos: Seasoned corn masa filled with savory spiced chicken or pork, wrapped and steamed in fragrant plantain leaves.",
         "Escabeche & Cochinita Pibil: Tangy Maya onion-and-vinegar poultry soup (Escabeche) and slow pit-roasted achiote pork (Pibil), plus street-side tacos and Salvadoran-style pupusas."
       ],
-      "image": "/images/maya-village-culture-day.webp",
-      "imageAlt": "Authentic Maya cooking and traditional Belizean village heritage in San Ignacio",
-      "imageCaption": "Every CMATours tour includes a freshly prepared Belizean lunch—or try our hands-on Maya Cooking Class!"
+      "image": "/images/maya-cooking-tortillas-fire.webp",
+      "imageAlt": "Handmade Belizean corn tortillas roasting over a wood-fired comal in San Antonio Village",
+      "imageCaption": "Experience authentic hearth-cooked corn tortillas and traditional Maya stews on our private San Antonio cooking class."
     },
     {
       "heading": "Iconic Belizean Alcoholic & Local Drinks",
@@ -51,16 +51,16 @@
   ],
   "galleryImages": [
     {
-      "src": "/images/san-ignacio-chocolate-culture.webp",
-      "alt": "Stone-grinding traditional organic Maya chocolate in Belize"
+      "src": "/images/san-ignacio-market-tropical-fruit.webp",
+      "alt": "Fresh Belizean dragonfruit, pineapples, bananas, and seasonal produce at San Ignacio Market"
     },
     {
-      "src": "/images/about-belize-culture.webp",
-      "alt": "Sharing authentic Belizean food and culture in Cayo District"
+      "src": "/images/maya-chocolate-metate-grinding.webp",
+      "alt": "Stone-grinding roasted cacao nibs into warm Maya drinking chocolate on a metate"
     },
     {
-      "src": "/images/cahal-pech-maya-ruins.webp",
-      "alt": "Exploring ancient Maya history right above San Ignacio Town"
+      "src": "/images/maya-village-culture-day.webp",
+      "alt": "Traditional Maya kitchen ingredients and corn masa prepared fresh in Cayo District"
     }
   ]
 }

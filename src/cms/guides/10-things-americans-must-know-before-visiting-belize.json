@@ -9,7 +9,7 @@
   "publishedDate": "2026-03-20",
   "author": "Wilton Ixtecoc",
   "heroImage": "/images/hero-river-valley-aerial.webp",
-  "imageAlt": "Lush Belize river valley and tropical landscape in Cayo District",
+  "imageAlt": "Sweeping aerial view of the winding emerald Belize jungle river valley in Cayo District",
   "excerpt": "First time flying to Belize from the United States? Here are the 10 practical facts about currency, language, weather, time zones, and smart tour booking that make your trip effortless.",
   "relatedTourSlug": "xunantunich-maya-ruins-tour",
   "relatedTourLabel": "Start Planning Your Inland Belize Adventures",
@@ -28,23 +28,23 @@
         "6. Pre-Book ATM Cave Early: Daily archaeological permits are strictly capped—lock ATM dates before you fly.",
         "7. Book Direct & Go Private: Booking directly with licensed local San Ignacio operators like CMATours gets you 100% private tours with lunch, fees & towels included for nearly shared-bus prices!"
       ],
-      "image": "/images/hero-river-valley-aerial.webp",
-      "imageAlt": "Emerald Macal River valley and San Ignacio rainforest in western Belize",
-      "imageCaption": "English-speaking, USD-friendly, and just a quick 2–3 hour direct flight from major US hubs."
+      "image": "/images/san-ignacio-belize-town-sign.webp",
+      "imageAlt": "Colorful San Ignacio welcome sign in Belize's Cayo District",
+      "imageCaption": "English is Belize's official language and US dollars are accepted everywhere at a fixed 2:1 BZD rate."
     }
   ],
   "galleryImages": [
     {
-      "src": "/images/xunantunich-maya-ruins.webp",
-      "alt": "Easy-to-reach Xunantunich Mayan Ruins near San Ignacio"
+      "src": "/images/xunantunich-guests-climbing.webp",
+      "alt": "American travelers climbing El Castillo temple at Xunantunich in Belize"
     },
     {
       "src": "/images/pontoon-boat-river-tour.webp",
-      "alt": "Relaxing jungle pontoon boat cruise on Vaca Lake"
+      "alt": "Aerial view of a private pontoon boat tucked inside a jungle waterfall cove"
     },
     {
-      "src": "/images/blue-hole-inland-belize.webp",
-      "alt": "Turquoise swimming waters at St. Herman’s Inland Blue Hole"
+      "src": "/images/cave-tubing-nohoch-cheen.webp",
+      "alt": "Glowing turquoise river entrance to Belize's famous Nohoch Che'en cave tubing park"
     }
   ]
 }

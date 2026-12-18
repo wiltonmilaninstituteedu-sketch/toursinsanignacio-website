@@ -9,7 +9,7 @@
   "publishedDate": "2026-02-04",
   "author": "Damian Ixtecoc",
   "heroImage": "/images/tikal-guatemala-day-tour.webp",
-  "imageAlt": "Tikal Temple I in the Grand Plaza visited on a day trip from San Ignacio Belize",
+  "imageAlt": "Tikal Temple I (Temple of the Great Jaguar) against blue skies on a private day trip from San Ignacio",
   "excerpt": "San Ignacio sits just 20 minutes from the Guatemala border—making UNESCO World Heritage Tikal an easy, unforgettable day trip when you know how the crossing works.",
   "relatedTourSlug": "tikal-day-tour-from-san-ignacio",
   "relatedTourLabel": "View Private Tikal Day Tour (From $200)",
@@ -20,8 +20,8 @@
         "Many American travelers hesitate to book Tikal because they worry about crossing an international land border. With an experienced local escort, it takes 15–25 minutes. You depart San Ignacio around 6:45 AM, walk through Belize departure immigration with your Belize border exit fee already included in your CMATours price, receive your Guatemala entry stamp (no visa needed for US/Canadian citizens), and transfer straight into your private Guatemalan tourist vehicle for the scenic 1.5-hour drive to Tikal."
       ],
       "image": "/images/tikal-temple-pyramids.webp",
-      "imageAlt": "Towering Mayan pyramids rising above the Petén rainforest canopy at Tikal",
-      "imageCaption": "Panoramic views atop Temple IV at UNESCO World Heritage Tikal National Park in Guatemala."
+      "imageAlt": "Golden sunrise illuminating ancient Maya temple roof combs above the Tikal rainforest",
+      "imageCaption": "Departing San Ignacio early lets you cross the Belize-Guatemala border smoothly and reach Tikal ahead of the midday crowds."
     },
     {
       "heading": "Why Go Private Instead of a Shared Tour Bus?",
@@ -44,16 +44,16 @@
   ],
   "galleryImages": [
     {
-      "src": "/images/tikal-guatemala-day-tour.webp",
-      "alt": "Great Plaza and Temple I visited on a private Tikal day trip from San Ignacio"
+      "src": "/images/tikal-grand-plaza-view.webp",
+      "alt": "Sweeping view across Tikal Grand Plaza and ancient stone acropolis"
     },
     {
-      "src": "/images/tour-guests-maya-temple.webp",
-      "alt": "CMATours guests exploring ancient Mayan temples"
+      "src": "/images/tikal-traveler-plaza.webp",
+      "alt": "Traveler taking in the scale of Temple I in Tikal National Park Guatemala"
     },
     {
-      "src": "/images/belize-birding-tour.webp",
-      "alt": "Tropical rainforest birds and wildlife along Tikal’s jungle trails"
+      "src": "/images/tikal-rainforest-canopy-temples.webp",
+      "alt": "Twin pyramids towering above the endless green Peten jungle canopy"
     }
   ]
 }

@@ -8,8 +8,8 @@
   "readTime": "5 min read",
   "publishedDate": "2026-03-05",
   "author": "Wilton Ixtecoc",
-  "heroImage": "/images/maya-village-culture-day.webp",
-  "imageAlt": "Colorful local Belizean culture and fresh market stalls in San Ignacio Cayo District",
+  "heroImage": "/images/san-ignacio-farmers-market-produce.webp",
+  "imageAlt": "Colorful tropical fruits, habaneros, limes, and fresh harvest at the San Ignacio Farmers Market",
   "excerpt": "Open daily along the Macal River—and exploding with color every Saturday morning—the San Ignacio Farmers Market is Cayo's ultimate spot for fresh tropical fruits, pupusas, and handmade Mayan crafts.",
   "relatedTourSlug": "san-ignacio-culture-chocolate-tour",
   "relatedTourLabel": "Book Private 'San Ignacio Day' Market & Chocolate Tour ($115)",
@@ -19,9 +19,9 @@
       "paragraphs": [
         "Located right alongside the Macal River in downtown San Ignacio, the market operates every day of the week, but Saturday morning (6:30 AM – 11:30 AM) is the main event! Farmers, Mennonite families, and Maya artisans travel from villages all across the Cayo District to sell fresh harvest, spices, honey, hot sauces, carved slate, and woven crafts."
       ],
-      "image": "/images/san-ignacio-chocolate-culture.webp",
-      "imageAlt": "Fresh organic Belizean cacao and Maya chocolate crafting in San Ignacio",
-      "imageCaption": "Pair your Saturday morning San Ignacio Market stroll with hands-on Maya chocolate making and Cahal Pech Ruins."
+      "image": "/images/san-ignacio-belize-town-sign.webp",
+      "imageAlt": "Iconic colorful San Ignacio Belize welcome sign in downtown Cayo District",
+      "imageCaption": "Saturday morning in downtown San Ignacio pairs effortlessly with Maya chocolate making and Cahal Pech Ruins."
     },
     {
       "heading": "What to Eat & Buy at the Market",
@@ -45,16 +45,16 @@
   ],
   "galleryImages": [
     {
-      "src": "/images/maya-village-culture-day.webp",
-      "alt": "Traditional Maya village crafts and cultural traditions in Cayo"
+      "src": "/images/san-ignacio-market-stalls.webp",
+      "alt": "Bustling wooden produce stalls along the Macal River at San Ignacio Farmers Market"
+    },
+    {
+      "src": "/images/san-ignacio-market-hammocks-crafts.webp",
+      "alt": "Handmade Belizean woven hammocks and colorful artisan textiles at the market"
     },
     {
       "src": "/images/green-iguana-san-ignacio.webp",
-      "alt": "Meeting endangered Green Iguanas in San Ignacio Town"
-    },
-    {
-      "src": "/images/about-belize-culture.webp",
-      "alt": "Warm local Belizean hospitality in San Ignacio and Santa Elena"
+      "alt": "Close-up of a Belizean Green Iguana at the San Ignacio Conservation Project"
     }
   ]
 }

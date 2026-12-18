@@ -26,9 +26,9 @@
   "galleryImages": [
     "/images/atm-cave-belize-tour.webp",
     "/images/atm-cave-underworld.webp",
-    "/images/jungle-cave-sinkhole.webp"
+    "/images/atm-cave-river-crossing.webp"
   ],
-  "imageAlt": "Exploring the ancient Mayan underworld river entrance on an ATM Cave tour from San Ignacio Belize",
+  "imageAlt": "Glowing emerald river entrance of Actun Tunichil Muknal (ATM Cave) in Belize",
   "metaTitle": "ATM Cave Tour from San Ignacio, Belize | CMATours",
   "metaDescription": "Pre-book your ATM Cave tour from San Ignacio: 100% private hotel transport + small max-6 cave group. All fees, lunch, gear & towels included. From $160 USD.",
   "tagline": "Journey into Xibalba—the sacred Maya cave ranked #1 by National Geographic—with private hotel transport and small-group max-6 cave access.",
@@ -111,20 +111,20 @@
   ],
   "extraPhotos": [
     {
-      "src": "/images/atm-cave-underworld.webp",
-      "alt": "Sacred crystalline chambers inside Actun Tunichil Muknal ATM Cave"
+      "src": "/images/atm-cave-rainforest-hike.webp",
+      "alt": "Private travelers hiking the lush Tapir Mountain rainforest trail toward Actun Tunichil Muknal"
     },
     {
-      "src": "/images/atm-cave-belize-tour.webp",
-      "alt": "Wading into the emerald river entrance of ATM Cave Belize"
+      "src": "/images/atm-cave-river-crossing.webp",
+      "alt": "Travelers in helmets and life vests wading across the Tapir Mountain jungle river"
     },
     {
-      "src": "/images/jungle-cave-sinkhole.webp",
-      "alt": "Limestone rainforest cave formations of the Belizean Underworld"
+      "src": "/images/atm-cave-jungle-group.webp",
+      "alt": "Small group smiling in safety gear on the lush jungle trail to ATM Cave"
     },
     {
-      "src": "/images/hero-river-valley-aerial.webp",
-      "alt": "Tapir Mountain Nature Reserve jungle surrounding ATM Cave"
+      "src": "/images/atm-cave-entrance-sign.webp",
+      "alt": "Thatched Actun Tunichil Muknal Archaeological Reserve welcome sign in Belize"
     }
   ]
 }

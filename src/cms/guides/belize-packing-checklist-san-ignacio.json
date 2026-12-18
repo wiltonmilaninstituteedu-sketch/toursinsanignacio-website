@@ -9,7 +9,7 @@
   "publishedDate": "2026-03-11",
   "author": "Wilton Ixtecoc",
   "heroImage": "/images/cave-tubing-river-group.webp",
-  "imageAlt": "Travelers geared up with water shoes and helmets for Belize cave adventures",
+  "imageAlt": "Travelers floating in helmets and water shoes through crystal turquoise cave waters in Belize",
   "excerpt": "Packing for Belize's Cayo jungle is very different from packing for a beach resort. Use our local guide checklist—and skip packing bulky towels, because CMATours provides them!",
   "relatedTourSlug": "atm-cave-tour-belize",
   "relatedTourLabel": "Check ATM Cave Mandatory Gear & Rates ($160)",
@@ -25,9 +25,9 @@
         "Quick-dry hiking shorts, lightweight breathable shirts & a swimsuit.",
         "Leave bulky beach towels at home—CMATours provides fresh towels on every water, cave, river & waterfall tour!"
       ],
-      "image": "/images/cave-tubing-river-group.webp",
-      "imageAlt": "Travelers equipped with helmets, headlamps and water gear on a private Belize cave tour",
-      "imageCaption": "Travel light! CMATours provides all caving helmets, headlamps, life jackets, cold water, and fresh towels."
+      "image": "/images/atm-cave-jungle-group.webp",
+      "imageAlt": "Guests wearing quick-dry shirts, water shoes, and helmets for a Belize cave expedition",
+      "imageCaption": "Pack quick-dry athletic wear, sturdy closed-toe water shoes, and extra socks—we supply helmets, headlamps, life vests, and towels."
     },
     {
       "heading": "Documents, Money & Jungle Gear",
@@ -44,16 +44,16 @@
   ],
   "galleryImages": [
     {
-      "src": "/images/atm-cave-belize-tour.webp",
-      "alt": "Closed-toe trail shoes and socks ready for ATM Cave in Belize"
+      "src": "/images/atm-cave-river-crossing.webp",
+      "alt": "Wading across clear Tapir Mountain jungle streams in closed-toe shoes"
     },
     {
       "src": "/images/mountain-pine-ridge-rio-on-pools.webp",
-      "alt": "Swimwear and water shoes at Mountain Pine Ridge waterfalls"
+      "alt": "Swimming at Rio On Pools waterfalls in Mountain Pine Ridge Belize"
     },
     {
-      "src": "/images/xunantunich-maya-ruins.webp",
-      "alt": "Lightweight sun-friendly layers for climbing Mayan ruins"
+      "src": "/images/xunantunich-ridge-overlook.webp",
+      "alt": "Breathable sun hats and daypacks while exploring hilltop Maya ruins in Cayo"
     }
   ]
 }

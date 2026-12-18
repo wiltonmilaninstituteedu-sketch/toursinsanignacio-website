@@ -9,7 +9,7 @@
   "publishedDate": "2026-02-20",
   "author": "Wilton Ixtecoc",
   "heroImage": "/images/hero-san-ignacio-belize-jungle.webp",
-  "imageAlt": "Aerial view of Cayo rainforest rivers and jungle adventures near San Ignacio Belize",
+  "imageAlt": "Red canoe gliding across emerald waters beneath Barton Creek Cave in San Ignacio Belize",
   "excerpt": "Most Americans split Belize between inland jungle and the Caribbean coast. Here's how to maximize 3, 4, or 5 unforgettable inland days in San Ignacio with zero wasted driving.",
   "relatedTourSlug": "caracol-maya-ruins-tour",
   "relatedTourLabel": "Explore Most-Booked San Ignacio Tours",
@@ -24,9 +24,9 @@
         "Day 2: Private Caracol + Rio Frio Cave & Rio On Pools ($145/pp) OR pre-booked ATM Cave ($160/pp).",
         "Day 3: Barton Creek & Green Hills Butterfly ($145/pp) or Maya Day ($145/pp) → private transfer straight to the Belize City Water Taxi ($150 flat 1–4)."
       ],
-      "image": "/images/barton-creek-cave-canoeing.webp",
-      "imageAlt": "Private canoeing inside ancient Barton Creek Cave in Cayo District Belize",
-      "imageCaption": "Balancing active days (Caracol or ATM Cave) with relaxed days (Barton Creek & Maya Cooking) makes the ideal Cayo stay."
+      "image": "/images/caracol-maya-ruins-belize.webp",
+      "imageAlt": "Caana Sky Palace towering above the jungle at Caracol Maya Ruins in Belize",
+      "imageCaption": "Combine one iconic Maya ruins expedition, one sacred cave day, and one relaxed cultural day for the ideal 3-to-5-day Cayo itinerary."
     },
     {
       "heading": "4–5 Days in San Ignacio (Add ATM Cave, Cave Tubing & UNESCO Tikal)",
@@ -37,16 +37,16 @@
   ],
   "galleryImages": [
     {
-      "src": "/images/caracol-maya-ruins-belize.webp",
-      "alt": "Caracol Mayan Ruins surrounded by Chiquibul rainforest"
+      "src": "/images/caracol-rio-frio-cave-arch.webp",
+      "alt": "Soaring limestone arch of Rio Frio Cave visited on the Caracol full-day route"
     },
     {
-      "src": "/images/cave-tubing-river-group.webp",
-      "alt": "Family cave tubing through Nohoch Che’en river caves"
+      "src": "/images/cave-tubing-nohoch-cheen.webp",
+      "alt": "Turquoise Caves Branch River at Nohoch Che'en Cave Tubing Park"
     },
     {
-      "src": "/images/maya-village-culture-day.webp",
-      "alt": "Authentic Maya village culture and cooking in San Ignacio"
+      "src": "/images/maya-cooking-tortillas-fire.webp",
+      "alt": "Hands-on Maya tortilla making over a wood-fired hearth in San Antonio Village"
     }
   ]
 }

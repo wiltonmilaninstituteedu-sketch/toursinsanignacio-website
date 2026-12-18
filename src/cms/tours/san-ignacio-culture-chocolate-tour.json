@@ -24,10 +24,10 @@
   "heroImage": "/images/san-ignacio-chocolate-culture.webp",
   "galleryImages": [
     "/images/san-ignacio-chocolate-culture.webp",
-    "/images/maya-village-culture-day.webp",
-    "/images/green-iguana-san-ignacio.webp"
+    "/images/green-iguana-san-ignacio.webp",
+    "/images/san-ignacio-farmers-market-produce.webp"
   ],
-  "imageAlt": "Hands-on traditional Maya bean-to-bar chocolate making and San Ignacio Day cultural tour in Belize",
+  "imageAlt": "Woven basket brimming with roasted organic Belizean cacao beans and fresh cacao pods",
   "metaTitle": "San Ignacio Day Tour: Chocolate, Iguanas & Market | CMATours",
   "metaDescription": "Private San Ignacio culture day: make stone-ground Maya chocolate, explore the Farmers Market, visit the Green Iguana Project & Cahal Pech. From $115 USD.",
   "tagline": "Grind organic cacao on volcanic stone, taste tropical fruits at the San Ignacio Market, meet endangered Green Iguanas, and tour Cahal Pech.",
@@ -91,20 +91,20 @@
   ],
   "extraPhotos": [
     {
-      "src": "/images/san-ignacio-chocolate-culture.webp",
-      "alt": "Stone-grinding organic Maya chocolate in San Ignacio Belize"
+      "src": "/images/maya-chocolate-metate-grinding.webp",
+      "alt": "Maya women stone-grinding roasted cacao on a traditional metate and pouring warm chocolate"
     },
     {
-      "src": "/images/green-iguana-san-ignacio.webp",
-      "alt": "Meeting endangered Green Iguanas at the San Ignacio conservation project"
+      "src": "/images/baby-green-iguana-belize.webp",
+      "alt": "Bright emerald baby green iguana resting gently in a visitor hands in San Ignacio"
     },
     {
-      "src": "/images/maya-village-culture-day.webp",
-      "alt": "Authentic Belizean village culture and heritage in Cayo District"
+      "src": "/images/belize-cacao-grove-tour.webp",
+      "alt": "Local Maya chocolatier showing fresh cacao pods inside a lush Belizean cacao grove"
     },
     {
-      "src": "/images/cahal-pech-maya-ruins.webp",
-      "alt": "Exploring hilltop Cahal Pech Mayan Ruins right above San Ignacio"
+      "src": "/images/cahal-pech-palace-aerial.webp",
+      "alt": "Aerial view of the hilltop ancient Maya royal chambers at Cahal Pech in San Ignacio"
     }
   ]
 }

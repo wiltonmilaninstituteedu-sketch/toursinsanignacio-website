@@ -38,10 +38,10 @@
   "heroImage": "/images/cave-tubing-nohoch-cheen.webp",
   "galleryImages": [
     "/images/cave-tubing-nohoch-cheen.webp",
-    "/images/cave-tubing-river-group.webp",
-    "/images/ziplining-belize-rainforest.webp"
+    "/images/ziplining-belize-rainforest.webp",
+    "/images/cave-tubing-river-group.webp"
   ],
-  "imageAlt": "Private Belize cave tubing and rainforest ziplining adventure at Nohoch Che'en",
+  "imageAlt": "Crystal turquoise Caves Branch River and wooden entrance stairs for Belize cave tubing at Nohoch Che'en",
   "metaTitle": "Private Belize Cave Tubing & Zip Lining ($170) | CMATours",
   "metaDescription": "Full-day private Cave Tubing ($125) & Rainforest Zip Lining (+$45) from San Ignacio for $170/pp, or add The Belize Zoo (+$45). Lunch, fees & towels included.",
   "tagline": "Soar above the jungle canopy on thrilling rainforest ziplines, then drift effortlessly beneath sparkling stalactites in Nohoch Che'en.",
@@ -118,20 +118,20 @@
   ],
   "extraPhotos": [
     {
-      "src": "/images/ziplining-belize-rainforest.webp",
-      "alt": "Soaring over lush jungle canopy on Belize rainforest ziplines"
+      "src": "/images/cave-tubing-cavern-portal.webp",
+      "alt": "Glowing jungle opening seen from inside the limestone cave system while tubing"
     },
     {
-      "src": "/images/cave-tubing-river-group.webp",
-      "alt": "Private family cave tubing along the Caves Branch River"
+      "src": "/images/ziplining-river-crossing-belize.webp",
+      "alt": "Guest soaring on a rainforest zip line cable high across the Belize river"
     },
     {
-      "src": "/images/cave-tubing-nohoch-cheen.webp",
-      "alt": "Floating beneath cathedral limestone arches at Nohoch Che'en"
+      "src": "/images/cave-tubing-jungle-float.webp",
+      "alt": "Small group floating gently into a dark limestone cavern surrounded by jungle"
     },
     {
-      "src": "/images/belize-zoo-wildlife.webp",
-      "alt": "Optional $45 Belize Zoo wildlife stop paired with Cave Tubing"
+      "src": "/images/ziplining-happy-family-belize.webp",
+      "alt": "Smiling travelers wearing helmets and harnesses under the thatched zip line deck"
     }
   ]
 }

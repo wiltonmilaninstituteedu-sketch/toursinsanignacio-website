@@ -32,10 +32,10 @@
   "heroImage": "/images/barton-creek-cave-canoeing.webp",
   "galleryImages": [
     "/images/barton-creek-cave-canoeing.webp",
-    "/images/barton-creek-paddle.webp",
-    "/images/green-hills-butterfly-ranch.webp"
+    "/images/green-hills-butterfly-ranch.webp",
+    "/images/barton-creek-cave-mouth.webp"
   ],
-  "imageAlt": "Private canoeing inside Barton Creek Cave paired with Green Hills Butterfly Ranch in Belize",
+  "imageAlt": "Private CMATours guests paddling canoes out of Barton Creek Cave in San Ignacio Belize",
   "metaTitle": "Barton Creek Cave & Butterfly Ranch ($145) | CMATours",
   "metaDescription": "Private Barton Creek Cave canoeing & Green Hills Butterfly Ranch package ($145, fees & lunch included), or cave solo from $115 with optional creek swim.",
   "tagline": "Glide silently by canoe through ancient Maya cave chambers with an optional creek swim break, paired with Belize's Blue Morpho butterfly sanctuary.",
@@ -113,19 +113,19 @@
   "extraPhotos": [
     {
       "src": "/images/barton-creek-paddle.webp",
-      "alt": "Paddling silently by canoe inside Barton Creek Cave Belize"
+      "alt": "Smiling family paddling a canoe across crystal turquoise water at Barton Creek Cave"
     },
     {
-      "src": "/images/green-hills-butterfly-ranch.webp",
-      "alt": "Vibrant Blue Morpho butterflies at Green Hills Butterfly Ranch"
+      "src": "/images/butterfly-ranch-hand-perch.webp",
+      "alt": "Tropical butterfly gently perched on a guest hand at Green Hills Butterfly Ranch"
     },
     {
-      "src": "/images/barton-creek-cave-canoeing.webp",
-      "alt": "Limestone arches and calm river waters of Barton Creek Cave"
+      "src": "/images/barton-creek-jungle-canoes.webp",
+      "alt": "Two canoes gliding under hanging jungle vines outside Barton Creek Cave"
     },
     {
-      "src": "/images/about-belize-culture.webp",
-      "alt": "Scenic Cayo countryside and Mennonite village route to Barton Creek"
+      "src": "/images/belize-blue-morpho-butterfly.webp",
+      "alt": "Vibrant iridescent Blue Morpho butterfly in the Green Hills Butterfly enclosure"
     }
   ]
 }

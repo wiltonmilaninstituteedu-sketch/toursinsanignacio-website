@@ -8,8 +8,8 @@
   "readTime": "5 min read",
   "publishedDate": "2026-02-12",
   "author": "Agusto Ixtecoc",
-  "heroImage": "/images/caracol-maya-ruins-belize.webp",
-  "imageAlt": "Caracol Maya Ruins Caana pyramid deep in the Belize rainforest",
+  "heroImage": "/images/caracol-plaza-temples-panorama.webp",
+  "imageAlt": "Wide panoramic view of Caracol Maya Ruins plaza and jungle temples in Belize",
   "excerpt": "Short on days in Cayo? Here's our honest local comparison between Belize's massive jungle metropolis (Caracol) and its iconic hilltop temple (Xunantunich).",
   "relatedTourSlug": "caracol-maya-ruins-tour",
   "relatedTourLabel": "Book Private Caracol + Waterfalls Tour (From $145)",
@@ -19,9 +19,9 @@
       "paragraphs": [
         "Located just 15 minutes from San Ignacio across a hand-cranked river ferry, Xunantunich (from $95/pp solo, or $145/pp combined with hilltop Cahal Pech in our signature 'Maya Day' package) is unbeatable for easy access, dramatic stucco carvings, and sweeping views from 130-foot El Castillo."
       ],
-      "image": "/images/xunantunich-stucco-frieze.webp",
-      "imageAlt": "Carved ancient Maya stucco frieze atop El Castillo temple at Xunantunich",
-      "imageCaption": "Xunantunich sits just 20 minutes from San Ignacio and pairs easily with Cahal Pech for our $145 Maya Day."
+      "image": "/images/xunantunich-maya-ruins.webp",
+      "imageAlt": "El Castillo temple rising above the lush green courtyard at Xunantunich Belize",
+      "imageCaption": "Xunantunich sits just 20 minutes from San Ignacio and rewards climbers with 360-degree views into Guatemala."
     },
     {
       "heading": "Choose Caracol + Rio Frio Cave & Rio On Pools for Raw Jungle Scale + Waterfalls",
@@ -39,15 +39,15 @@
   "galleryImages": [
     {
       "src": "/images/caracol-caana-temple.webp",
-      "alt": "Climbing Caana sky palace at Caracol Mayan Ruins in Belize"
+      "alt": "Panoramic summit view from atop Caana Sky Palace looking across Caracol and the Chiquibul rainforest"
     },
     {
-      "src": "/images/mountain-pine-ridge-rio-on-pools.webp",
-      "alt": "Swimming in Rio On Pools waterfalls after touring Caracol"
+      "src": "/images/xunantunich-stucco-frieze.webp",
+      "alt": "Detailed ancient Maya stucco frieze along the upper facade of El Castillo at Xunantunich"
     },
     {
       "src": "/images/cahal-pech-maya-ruins.webp",
-      "alt": "Shaded limestone courtyards at Cahal Pech Mayan Ruins"
+      "alt": "Tree-shaded limestone plazas and hilltop temples at Cahal Pech Maya Ruins"
     }
   ]
 }
