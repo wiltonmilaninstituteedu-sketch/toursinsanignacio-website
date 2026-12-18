@@ -1,0 +1,116 @@
+{
+  "displayOrder": 15,
+  "slug": "xunantunich-green-hills-barton-creek-tour",
+  "name": "Private Xunantunich Ruins, Green Hills Butterfly Ranch & Barton Creek Cave (3-in-1)",
+  "shortTitle": "Xunantunich, Butterflies & Barton Creek",
+  "category": "Maya Ruins",
+  "privacyBadge": "100% Private · 3-in-1 Full Day",
+  "privacyNote": "100% private triple-highlight Cayo adventure—your own A/C vehicle and licensed Belizean guide all day so you can experience Xunantunich Maya Ruins, Green Hills Butterfly Ranch, and Barton Creek Cave without rushing or waiting on a tour bus.",
+  "cancellationNote": "Free cancellation or rescheduling up to 48 hours before departure. 30% card deposit or full payment.",
+  "startingPriceUsd": 275,
+  "soloNote": "3 iconic Cayo highlights in 1 seamless private day · All fees, lunch & towels included",
+  "otaTypicalUsd": 345,
+  "priceTiers": [
+    {
+      "label": "3-in-1 Private Full-Day Rate (2+ Guests)",
+      "guests": "2+",
+      "perPersonFrom": 275,
+      "note": "Includes Xunantunich Ruins, Green Hills Butterfly Ranch, Barton Creek Cave canoeing, all fees, lunch, gear, towels & water"
+    }
+  ],
+  "duration": "8–9 Hours (Full Day · 3-in-1)",
+  "departureTime": "7:30 AM",
+  "difficulty": "Easy",
+  "pickupArea": "San Ignacio / Santa Elena",
+  "heroImage": "/images/xunantunich-plaza-panorama.webp",
+  "galleryImages": [
+    "/images/xunantunich-plaza-panorama.webp",
+    "/images/green-hills-butterfly-ranch.webp",
+    "/images/barton-creek-cave-mouth.webp"
+  ],
+  "imageAlt": "Panoramic view of Xunantunich Maya Ruins, Green Hills Butterfly Ranch, and Barton Creek Cave 3-in-1 private Belize tour",
+  "metaTitle": "Xunantunich, Butterfly Ranch & Barton Creek Tour ($275) | CMATours",
+  "metaDescription": "Experience 3 Cayo highlights in one private day: climb Xunantunich Maya Ruins, visit Green Hills Butterfly Ranch & canoe Barton Creek Cave. Lunch & fees included. From $275.",
+  "tagline": "Short on days in San Ignacio? Pack three of Belize's top bucket-list highlights—Xunantunich Maya Ruins, Blue Morpho butterflies, and Barton Creek Cave canoeing—into one unforgettable private day.",
+  "overview": [
+    "Want to experience Cayo's ultimate combination of ancient Maya archaeology, tropical wildlife, and sacred river caving in a single seamless day? Our 3-in-1 private full-day adventure links Xunantunich Maya Ruins, Green Hills Butterfly Ranch, and Barton Creek Cave—a huge value compared to booking three separate excursions.",
+    "Start early crossing the classic hand-cranked Mopan River ferry to climb 130-foot El Castillo at Xunantunich before the midday heat, stroll through the sunlit flight enclosure of Green Hills Butterfly Ranch surrounded by iridescent Blue Morphos, and finish your afternoon peacefully canoeing a full mile inside Barton Creek Cave with an optional refreshing creek swim—with all park entrance fees, authentic Belizean lunch, cold bottled water, canoe gear, and fresh towels included."
+  ],
+  "highlights": [
+    "3 iconic San Ignacio experiences in 1 seamless private day—ideal for travelers maximizing a short stay in Cayo",
+    "Cross the hand-cranked Mopan River ferry & climb 130-ft El Castillo at Xunantunich Maya Ruins",
+    "Walk among vibrant Blue Morpho & tropical butterflies at Belize's premier Green Hills Butterfly Ranch",
+    "Glide 1 mile by canoe beneath glowing stalactites inside Barton Creek Cave (+ optional creek swim with fresh towels!)",
+    "100% private A/C vehicle, licensed local guide, all entrance fees, authentic Belizean lunch & cold bottled water included"
+  ],
+  "itinerary": [
+    {
+      "time": "7:30 AM",
+      "title": "Private Hotel Pickup & Xunantunich Maya Ruins",
+      "detail": "Depart early to beat the crowds, cross the hand-cranked Mopan River ferry, admire the carved stucco frieze, and climb El Castillo for 360-degree views into Guatemala."
+    },
+    {
+      "time": "10:45 AM",
+      "title": "Green Hills Butterfly Ranch",
+      "detail": "Step inside a lush tropical flight enclosure teeming with iridescent Blue Morphos and native Belizean butterflies, plus hummingbird feeders along the garden veranda."
+    },
+    {
+      "time": "12:15 PM",
+      "title": "Authentic Belizean Lunch",
+      "detail": "Recharge with a freshly prepared Belizean lunch and cold bottled water before heading into the peaceful Barton Creek valley."
+    },
+    {
+      "time": "1:30 PM",
+      "title": "Barton Creek Cave Canoeing & Optional Creek Swim",
+      "detail": "Paddle quietly by spotlight beneath cathedral limestone arches inside Barton Creek Cave, take a refreshing swim break (fresh towels provided!), and return to San Ignacio around 4:30 PM."
+    }
+  ],
+  "included": [
+    "100% private A/C vehicle & licensed local Belizean guide all day",
+    "All entrance fees for Xunantunich, Green Hills Butterfly Ranch & Barton Creek Cave",
+    "Canoe, paddles, life vests, helmets, spotlights & fresh towels",
+    "Authentic Belizean lunch & cold bottled water"
+  ],
+  "notIncluded": [
+    "Guide gratuities (optional)"
+  ],
+  "whatToBring": [
+    "Comfortable walking shoes for Xunantunich, swimsuit & water shoes if swimming at Barton Creek (towels provided!), sunscreen, bug spray & camera"
+  ],
+  "faqs": [
+    {
+      "question": "Is doing all three stops in one day rushed?",
+      "answer": "Not at all! Because your vehicle and local guide are 100% private and we depart early at 7:30 AM, we avoid tour-bus delays and time every stop smoothly—giving you plenty of unhurried time at Xunantunich, the Butterfly Ranch, and Barton Creek Cave."
+    },
+    {
+      "question": "Is this 3-in-1 tour suitable for families with kids or older travelers?",
+      "answer": "Yes! It's one of our most family-friendly full-day combinations: climbing El Castillo is optional, Green Hills Butterfly Ranch is flat and shaded, and Barton Creek Cave is a peaceful seated canoe ride guided for you."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Bruce H.",
+      "source": "TripAdvisor · 5.0★ Review",
+      "rating": 5,
+      "quote": "Barton Creek Cave, Xunantunich, and our days with CMATours were unbelievable. Having our own private local guide made combining multiple stops completely effortless!"
+    }
+  ],
+  "extraPhotos": [
+    {
+      "src": "/images/xunantunich-guests-climbing.webp",
+      "alt": "Private CMATours guests climbing the limestone steps of El Castillo at Xunantunich"
+    },
+    {
+      "src": "/images/belize-blue-morpho-butterfly.webp",
+      "alt": "Iridescent Blue Morpho butterfly photographed at Green Hills Butterfly Ranch in Belize"
+    },
+    {
+      "src": "/images/barton-creek-paddle.webp",
+      "alt": "Smiling family paddling a canoe across crystal turquoise water at Barton Creek Cave"
+    },
+    {
+      "src": "/images/butterfly-ranch-hand-perch.webp",
+      "alt": "Tropical butterfly gently perched on a guest hand at Green Hills Butterfly Ranch"
+    }
+  ]
+}
