@@ -135,18 +135,18 @@
       "summary": "Canoe 1 mile inside ancient Barton Creek Cave, walk among iridescent Blue Morphos at Green Hills Butterfly Ranch, and finish the afternoon with a refreshing swim beneath 150-ft Big Rock Falls—all fees, lunch, towels & water included."
     },
     {
-      "name": "Xunantunich Maya Ruins & San Antonio Maya Women's Co-op",
-      "startingPriceUsd": 0,
-      "duration": "Full Day · Subject to Availability",
-      "image": "/images/maya-cooking-tortillas-fire.webp",
-      "summary": "Climb 130-ft El Castillo at Xunantunich in the morning, then join the nine Mayan women of the San Antonio Women's Co-op for a hands-on Maya cooking session—choosing from traditional menu options and making handmade corn tortillas enjoyed with coconut oil and salt."
+      "name": "Barton Creek Cave & San Antonio Maya Women's Co-op",
+      "startingPriceUsd": 215,
+      "duration": "Full Day · 100% Private",
+      "image": "/images/barton-creek-womens-coop-cover.webp",
+      "summary": "Canoe peacefully inside Barton Creek Cave in the morning, then join the nine Mayan women of the San Antonio Women's Co-op for a hands-on Maya cooking session & lunch—choosing from traditional menu options and making handmade corn tortillas enjoyed with coconut oil and salt."
     },
     {
       "name": "San Antonio Maya Women's Co-op Cooking & Pottery Culture Day",
-      "startingPriceUsd": 0,
-      "duration": "Half / Full Day · Subject to Availability",
+      "startingPriceUsd": 155,
+      "duration": "Half / Full Day · 100% Private",
       "image": "/images/maya-village-culture-day.webp",
-      "summary": "Support the nine Mayan women of the San Antonio Women's Co-op as you actively prepare a traditional Maya meal, press handmade corn tortillas enjoyed warm with coconut oil and salt, and explore local Maya pottery traditions."
+      "summary": "Support the nine Mayan women of the San Antonio Women's Co-op as you actively prepare a traditional Maya lunch, press handmade corn tortillas enjoyed warm with coconut oil and salt, and experience authentic local Maya pottery—all fees & lunch included."
     },
     {
       "name": "Barton Creek Cave & Green Hills Butterfly Ranch",

@@ -10,8 +10,8 @@ const waCustom = buildWhatsAppUrl("Hi CMATours team! I'm browsing your private B
 ---
 
 <BaseLayout
-  title="All 13 Private Belize Tours from San Ignacio | CMATours"
-  description="Browse all 13 private Belize tours from San Ignacio: Caracol Mayan ruins, Barton Creek, Maya Cooking Class, Cave Tubing, Tikal & ATM Cave. Fees included."
+  title="All 14 Private Belize Tours from San Ignacio | CMATours"
+  description="Browse all 14 private Belize tours from San Ignacio: Caracol Mayan ruins, Barton Creek, Maya Women's Co-op Cooking, Cave Tubing, Tikal & ATM Cave. Fees included."
   canonicalPath="/tours/"
   ogImage={PAGE_HEADERS.tours}
 >
@@ -19,9 +19,9 @@ const waCustom = buildWhatsAppUrl("Hi CMATours team! I'm browsing your private B
     <img src={PAGE_HEADERS.tours} alt="Cayo District jungle rivers and private Belize adventure tours from San Ignacio" class="hero-bg" />
     <div class="container">
       <div class="breadcrumbs"><a href="/">Home</a> <span>/</span> <span>Private Belize Tours</span></div>
-      <h1>All 13 Private Belize Tours &amp; Excursions from San Ignacio</h1>
+      <h1>All 14 Private Belize Tours &amp; Excursions from San Ignacio</h1>
       <p>
-        Skip the crowded buses and hidden fees. Every excursion includes your own private A/C vehicle, licensed Belizean guide, park entrance fees, authentic Belizean lunch, cold bottled water, gear, and fresh towels—priced like a regular group tour.
+        Skip the crowded buses and hidden fees. Every excursion includes your own private A/C vehicle, licensed Belizean guide, park entrance fees, authentic Belizean lunch (local restaurant lunch stop on San Ignacio Day), cold bottled water, gear, and fresh towels—priced like a regular group tour.
       </p>
     </div>
   </section>
@@ -29,7 +29,7 @@ const waCustom = buildWhatsAppUrl("Hi CMATours team! I'm browsing your private B
   <section class="section">
     <div class="container">
       <div class="policy-callout emerald" style="margin-top: 0; margin-bottom: 2rem;">
-        <strong>Good to Know About ATM Cave:</strong> Every tour below is <strong>100% private</strong> except <strong>ATM Cave</strong>, which requires advance pre-booking and includes <strong>100% private round-trip transportation</strong> plus a small capped group (max 6 guests) inside the cave per Belize Institute of Archaeology rules (50% refund upon cancellation).
+        <strong>Good to Know About ATM Cave:</strong> Every tour below is <strong>100% private</strong> except <strong>ATM Cave</strong> (private transport + max-6 cave group) and the canopy zip line portion of Cave Tubing &amp; Zip Lining (private tubing + joint zip line).
       </div>
 
       <div class="filter-bar" id="tour-filters" role="tablist" aria-label="Filter tours by category">
@@ -52,9 +52,32 @@ const waCustom = buildWhatsAppUrl("Hi CMATours team! I'm browsing your private B
     </div>
   </section>
 
-  <!-- Belize Zoo Add-On Callout (Strictly Add-On Only, Never Standalone) -->
-  <section class="section section-stone">
+  <!-- Custom Tour Combinations & Guest Preferences Section -->
+  <section class="section section-stone" id="custom-combinations">
     <div class="container">
+      <div class="value-box" style="background: var(--emerald-900); color: #ffffff; border-color: var(--emerald-900); padding: 2.25rem; margin-bottom: 2.25rem;">
+        <div class="grid-2" style="align-items: center; gap: 2rem;">
+          <div>
+            <span class="eyebrow" style="color: var(--gold);">Mix, Match &amp; Make It Yours · 100% Private Flexibility</span>
+            <h2 style="color: #ffffff; margin-bottom: 0.65rem;">Want to Combine Tours or Customize Your Own Day?</h2>
+            <p style="color: rgba(255,255,255,0.9); margin-bottom: 0;">
+              Because your vehicle and licensed Belizean guide are 100% private, you are never stuck with a rigid cookie-cutter itinerary. Most inland tours can be combined into one seamless day—or tailored around your exact interests, fitness level, start time, and kids&rsquo; pace. Tell us what&rsquo;s on your Belize wishlist and we&rsquo;ll build your perfect day!
+            </p>
+          </div>
+          <div style="display: grid; gap: 0.75rem;">
+            <ul class="check-list" style="margin: 0; color: rgba(255,255,255,0.92); font-size: 0.92rem;">
+              <li style="color: rgba(255,255,255,0.92);">Combine Mayan ruins with caves, waterfalls, or local Maya cooking &amp; pottery</li>
+              <li style="color: rgba(255,255,255,0.92);">Add en-route stops like The Belize Zoo (+$45) or Cave Tubing (+$75) on transfer days</li>
+              <li style="color: rgba(255,255,255,0.92);">Request custom start times, slower pacing, birding detours, or family-friendly swaps</li>
+            </ul>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 0.35rem;">
+              <button type="button" class="btn btn-primary btn-sm" data-open-booking>Request a Custom Combo &rarr;</button>
+              <a href={waCustom} target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">Chat Your Wishlist on WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <div class="card">
         <div class="grid-2" style="gap: 0; align-items: center;">
           <div class="card-media" style="aspect-ratio: auto; min-height: 260px;">
