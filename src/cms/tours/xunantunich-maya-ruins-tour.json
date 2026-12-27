@@ -6,10 +6,10 @@
   "category": "Maya Ruins",
   "mostBookedRank": 3,
   "privacyBadge": "100% Private · #3 Most Booked",
-  "privacyNote": "100% private local guide and AC vehicle. Our signature 'Maya Day' combo (Xunantunich + Cahal Pech) starts at $145/pp with lunch & all fees included—or book Xunantunich solo from $95/pp or Cahal Pech solo from $90/pp.",
+  "privacyNote": "100% private local guide and AC vehicle. Our signature 'Maya Day' combo (Xunantunich + Cahal Pech) starts at $145/pp with lunch & all fees included—or book Xunantunich only from $115/pp (no lunch) or Cahal Pech solo from $90/pp.",
   "cancellationNote": "Free cancellation or rescheduling up to 48 hours before departure.",
   "startingPriceUsd": 145,
-  "soloNote": "Xunantunich solo from $95 · Cahal Pech solo from $90",
+  "soloNote": "Xunantunich only $115 (no lunch) · Cahal Pech solo $90",
   "otaTypicalUsd": 185,
   "priceTiers": [
     {
@@ -21,8 +21,8 @@
     {
       "label": "Xunantunich Maya Ruins Only",
       "guests": "2+",
-      "perPersonFrom": 95,
-      "note": "Includes entrance fees, lunch & bottled water"
+      "perPersonFrom": 115,
+      "note": "Includes entrance fees, private transport & bottled water (no lunch)"
     },
     {
       "label": "Cahal Pech Maya Ruins Only",
@@ -43,17 +43,17 @@
   ],
   "imageAlt": "Towering El Castillo Maya pyramid rising over the emerald plaza at Xunantunich Belize",
   "metaTitle": "Xunantunich & Cahal Pech Ruins (Maya Day $145) | CMATours",
-  "metaDescription": "Cross the hand-cranked ferry to Xunantunich Mayan Ruins & explore Cahal Pech ($145 Maya Day, fees & lunch included), or Xunantunich solo from $95 USD.",
+  "metaDescription": "Cross the hand-cranked ferry to Xunantunich Mayan Ruins & explore Cahal Pech ($145 Maya Day, fees & lunch included), or Xunantunich only $115 USD (no lunch).",
   "tagline": "Cross a hand-cranked river ferry to climb 130-foot El Castillo at Xunantunich, then wander the shaded royal hilltop courtyards of Cahal Pech.",
   "overview": [
     "Perched high above the Mopan River just 15 minutes from San Ignacio, Xunantunich ('Maiden of the Rock') begins with a charming crossing on Belize's historic hand-cranked wooden ferry before ascending into ancient plazas crowned by 130-foot El Castillo and its iconic carved stucco astronomical friezes.",
-    "While you can visit Xunantunich ($95/pp) or hilltop Cahal Pech ($90/pp) individually, Cahal Pech is mainly booked alongside Xunantunich in our signature $145 USD 'Maya Day' Private Package—tracing 2,000+ years of Maya history in one unhurried day with all entrance fees, authentic Belizean lunch, and cold bottled water included."
+    "While you can visit Xunantunich only ($115/pp, no lunch) or hilltop Cahal Pech ($90/pp) individually, Cahal Pech is mainly booked alongside Xunantunich in our signature $145 USD 'Maya Day' Private Package—tracing 2,000+ years of Maya history in one unhurried day with all entrance fees, authentic Belizean lunch, and cold bottled water included."
   ],
   "highlights": [
     "Signature $145 'Maya Day' Package: Xunantunich + Cahal Pech with lunch & all fees included",
     "Cross the iconic hand-cranked Mopan River cable ferry in San Jose Succotz",
     "Climb El Castillo (130 ft) for sweeping 360° views across Belize and Guatemala",
-    "Solo options available: Xunantunich from $95/pp · Cahal Pech from $90/pp",
+    "Solo options available: Xunantunich only $115/pp (no lunch) · Cahal Pech $90/pp",
     "Flexible morning or afternoon departures tailored to your schedule"
   ],
   "itinerary": [
@@ -69,7 +69,7 @@
     },
     {
       "time": "11:30 AM",
-      "title": "Authentic Belizean Lunch",
+      "title": "Authentic Belizean Lunch (Maya Day Combo)",
       "detail": "Sit down for fresh traditional Belizean cuisine and cold drinks."
     },
     {
@@ -81,10 +81,11 @@
   "included": [
     "100% private AC vehicle & licensed local Belizean guide",
     "All Xunantunich (& Cahal Pech on Maya Day package) entrance fees",
-    "Authentic Belizean lunch & cold bottled water",
+    "Authentic Belizean lunch (on Maya Day package) & cold bottled water",
     "San Ignacio / Santa Elena hotel pickup & drop-off"
   ],
   "notIncluded": [
+    "Lunch on Xunantunich-only option (lunch is included on the $145 Maya Day package)",
     "Guide gratuities (optional)"
   ],
   "whatToBring": [
