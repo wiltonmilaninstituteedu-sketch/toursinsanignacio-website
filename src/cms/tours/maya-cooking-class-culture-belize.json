@@ -1,40 +1,45 @@
 {
   "displayOrder": 13,
-  "slug": "maya-cooking-class-culture-belize",
-  "name": "Private San Antonio Maya Women's Co-op Cooking & Pottery Culture Tour",
   "shortTitle": "Maya Cooking & Village Culture",
+  "name": "Private San Antonio Maya Women's Co-op Cooking & Pottery Culture Tour",
+  "slug": "maya-cooking-class-culture-belize",
   "category": "Culture & Birding",
-  "privacyBadge": "100% Private Cultural Immersion",
-  "privacyNote": "100% private hands-on Maya cooking & pottery culture tour with the San Antonio Women's Co-op—formed by nine Mayan women empowering women and inspiring children. All ingredients, cooking session, traditional Maya lunch, pottery & cold bottled water included.",
-  "cancellationNote": "Free cancellation or rescheduling up to 48 hours before departure.",
-  "startingPriceUsd": 155,
-  "soloNote": "Includes hands-on cooking, traditional Maya lunch & pottery · Pair w/ Barton Creek ($215)",
+  "startingPriceUsd": 0,
   "otaTypicalUsd": 195,
-  "priceTiers": [
-    {
-      "label": "San Antonio Women's Co-op Cooking & Pottery",
-      "guests": "2+",
-      "perPersonFrom": 155,
-      "note": "Hands-on cooking session, traditional Maya lunch, pottery visit, private transport & bottled water included"
-    },
-    {
-      "label": "Barton Creek Cave & Maya Women's Co-op (Full Day)",
-      "guests": "2+",
-      "perPersonFrom": 215,
-      "note": "Full-day Barton Creek Cave canoeing + hands-on Maya cooking session & lunch (all fees & towels included)"
-    }
-  ],
+  "soloNote": "Includes hands-on cooking, traditional Maya lunch & pottery · Pair w/ Barton Creek ($215)",
   "duration": "4–5 Hours (Half Day)",
   "departureTime": "8:30 AM or 1:00 PM",
   "difficulty": "Easy",
   "pickupArea": "San Ignacio / Santa Elena",
+  "privacyBadge": "100% Private Cultural Immersion",
+  "isSemiPrivate": false,
+  "privacyNote": "100% private hands-on Maya cooking & pottery culture tour with the San Antonio Women's Co-op—formed by nine Mayan women empowering women and inspiring children. All ingredients, cooking session, traditional Maya lunch, pottery & cold bottled water included.",
+  "cancellationNote": "Free cancellation or rescheduling up to 48 hours before departure.",
   "heroImage": "/images/maya-village-culture-day.webp",
+  "imageAlt": "Traditional wooden kitchen table with stone metate, corn masa, and local Belizean ingredients",
   "galleryImages": [
     "/images/maya-village-culture-day.webp",
     "/images/maya-cooking-tortillas-fire.webp",
     "/images/san-antonio-maya-pottery-wheel.webp"
   ],
-  "imageAlt": "Traditional wooden kitchen table with stone metate, corn masa, and local Belizean ingredients",
+  "extraPhotos": [
+    {
+      "src": "/images/maya-cooking-tortillas-fire.webp",
+      "alt": "Hands pressing and roasting fresh corn tortillas on a wood-fired comal in San Antonio Village"
+    },
+    {
+      "src": "/images/san-antonio-maya-pottery-wheel.webp",
+      "alt": "Local Maya artisan shaping traditional Belizean clay pottery in San Antonio Village"
+    },
+    {
+      "src": "/images/san-antonio-maya-potter-smile.webp",
+      "alt": "Smiling San Antonio Village artisan showcasing handmade traditional clay vessels"
+    },
+    {
+      "src": "/images/san-ignacio-belize-town-sign.webp",
+      "alt": "Colorful San Ignacio Belize welcome landmark in the heart of Cayo District"
+    }
+  ],
   "metaTitle": "San Antonio Maya Women's Co-op Cooking & Culture | CMATours",
   "metaDescription": "Join the San Antonio Women's Co-op in Belize for a private Maya cooking & pottery tour—make handmade corn tortillas with coconut oil & salt. Lunch included. From $155.",
   "tagline": "Join the nine Mayan women of the San Antonio Women's Co-op to cook a traditional Maya meal, press handmade corn tortillas with coconut oil and salt, and experience authentic Belizean village culture.",
@@ -48,6 +53,20 @@
     "Hands-on traditional Maya pottery experience with the cooperative artisans",
     "Meaningful community impact: directly supports the nine Mayan women of the San Antonio Women's Co-op empowering women and inspiring local children",
     "100% private A/C transport, local Belizean guide, cooking session, traditional Maya lunch & cold bottled water included"
+  ],
+  "priceTiers": [
+    {
+      "label": "San Antonio Women's Co-op Cooking & Pottery",
+      "guests": "2+",
+      "perPersonFrom": 155,
+      "note": "Hands-on cooking session, traditional Maya lunch, pottery visit, private transport & bottled water included"
+    },
+    {
+      "label": "Barton Creek Cave & Maya Women's Co-op (Full Day)",
+      "guests": "2+",
+      "perPersonFrom": 215,
+      "note": "Full-day Barton Creek Cave canoeing + hands-on Maya cooking session & lunch (all fees & towels included)"
+    }
   ],
   "itinerary": [
     {
@@ -102,24 +121,6 @@
       "source": "TripAdvisor · 5.0★ Review",
       "rating": 5,
       "quote": "Guides are amazing, tours are first class, and their knowledge of Belizean culture, traditions, wildlife, and history is exceptional. 100% recommend booking directly with this team."
-    }
-  ],
-  "extraPhotos": [
-    {
-      "src": "/images/maya-cooking-tortillas-fire.webp",
-      "alt": "Hands pressing and roasting fresh corn tortillas on a wood-fired comal in San Antonio Village"
-    },
-    {
-      "src": "/images/san-antonio-maya-pottery-wheel.webp",
-      "alt": "Local Maya artisan shaping traditional Belizean clay pottery in San Antonio Village"
-    },
-    {
-      "src": "/images/san-antonio-maya-potter-smile.webp",
-      "alt": "Smiling San Antonio Village artisan showcasing handmade traditional clay vessels"
-    },
-    {
-      "src": "/images/san-ignacio-belize-town-sign.webp",
-      "alt": "Colorful San Ignacio Belize welcome landmark in the heart of Cayo District"
     }
   ]
 }
